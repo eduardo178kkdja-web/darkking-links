@@ -1,6 +1,18 @@
 {
   "movies": [
     {
+      "titulo": "El niño",
+      "poster": "https://image.tmdb.org/t/p/w500/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",
+      "rating": "7.3",
+      "anio": 2026,
+      "duracion": "1h 44min",
+      "genero": "Drama",
+      "descripcion": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
+      "director": "Mariano Barroso",
+      "reparto": "Belén Cuesta, Karra Elejalde, Pep Ambròs, Raquel Ferri, Joan Solé Martí, Iñigo Azpitarte, Karlos Aurrekoetxea, Tania Medina, Ainhoa Artetxe, Karmele Larrinaga, Joaquín Notario, Helena Dueñas",
+      "embedUrl": "https://bysetayico.com/e/c06mwyy2b0yb/el-niño-2026"
+    },
+    {
       "titulo": "Whalefall",
       "poster": "https://image.tmdb.org/t/p/w500/jmGVSLOrH9IxtcffbldrEHX4IfB.jpg",
       "rating": "6.5",
