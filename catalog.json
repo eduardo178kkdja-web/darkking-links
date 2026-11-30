@@ -1,6 +1,42 @@
 {
   "movies": [
     {
+      "titulo": "Whalefall",
+      "poster": "https://image.tmdb.org/t/p/w500/jmGVSLOrH9IxtcffbldrEHX4IfB.jpg",
+      "rating": "6.5",
+      "anio": 2026,
+      "duracion": "1h 46min",
+      "genero": "Suspense",
+      "descripcion": "Tras la muerte de su padre, Jay Gardiner se sumerge en la costa central de California en busca de sus restos, pero es tragado por una ballena. Atrapado en su interior con solo una hora de oxígeno restante, Jay se da cuenta de que las lecciones que su padre le enseñó pueden ser la clave para escapar.",
+      "director": "Brian Duffield",
+      "reparto": "Austin Abrams, Josh Brolin, Elisabeth Shue, John Ortiz, Jane Levy, Emily Rudd, Kamy D. Bruder, Mark Meloro Jr., Sam Franich, Nicholas Gould, Laurel Lane Bowen, Sam Skolnik",
+      "embedUrl": "https://bysetayico.com/e/v5l0a6djiqvg/whalefall-2026"
+    },
+    {
+      "titulo": "Centella El Reno que Cambió la Navidad",
+      "poster": "https://image.tmdb.org/t/p/w500/q0B2ezKvwFKUIKKKDjzUR5v04e.jpg",
+      "rating": "6.0",
+      "anio": 2026,
+      "duracion": "0h 44min",
+      "genero": "Animación, Aventura, Comedia, Familia, Fantasía",
+      "descripcion": "Dasher es la reno más rápida del mundo, pero vive bajo el sol de un circo ambulante y sueña con la nieve del Polo Norte. Una noche de tormenta, escapa en busca del hogar que imagina y se embarca en una aventura que cambiará la Navidad para siempre. Por el camino, descubrirá qué significa sentirse en casa.",
+      "director": "Damien O'Connor",
+      "reparto": "Vera Deodato, Maurice Dean Wint, Geoffrey Pounsett, Matthew Harmantas, Jonathan Tan, Adam Sanders, Peter Fernandes, Athan Giazitzidis",
+      "embedUrl": "https://bysetayico.com/e/p0fbro36lc8t/centella-el-reno-que-cambio-la-navidad-2026"
+    },
+    {
+      "titulo": "Street Fighter",
+      "poster": "https://image.tmdb.org/t/p/w500/rmTVgrYx06UuXirxQgDYYvJ8pwq.jpg",
+      "rating": "6.5",
+      "anio": 2026,
+      "duracion": "2h 0min",
+      "genero": "Acción, Fantasía",
+      "descripcion": "En 1993, los distanciados luchadores callejeros Ryu y Ken Masters se ven arrastrados de nuevo al combate cuando la misteriosa Chun-Li los recluta para el próximo Torneo World Warrior: un enfrentamiento brutal de puños, destino y furia. Sin embargo, tras esta gran batalla se esconde una conspiración mortal que los obliga a enfrentarse tanto entre sí como a los demonios de su pasado. Y si no lo logran... ¡será el fin de la partida!",
+      "director": "Kitao Sakurai",
+      "reparto": "Andrew Koji, Noah Centineo, Callina Liang, David Dastmalchian, Andrew Schulz, Cody Rhodes, Mel Jarnson, Roman Reigns, Jason Momoa, Eric André, 50 Cent, Don Lee",
+      "embedUrl": "https://bysetayico.com/e/vqg13z5ms5co/street-fighter-2026"
+    },
+    {
       "titulo": "Noche de paz",
       "poster": "https://image.tmdb.org/t/p/w500/piA9ny345UyIMGp0lKYtPJ3RKCa.jpg",
       "rating": "7.2",
