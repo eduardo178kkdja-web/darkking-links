@@ -1,6 +1,78 @@
 {
   "movies": [
     {
+      "titulo": "El precio de la red",
+      "poster": "https://image.tmdb.org/t/p/w500/6OOJvaYJnXNEVnbZAJBHcMqbY3q.jpg",
+      "rating": "6.8",
+      "anio": 2026,
+      "duracion": "1h 53min",
+      "genero": "Drama, Suspense",
+      "descripcion": "Explora las prácticas internas de Facebook, la difusión de información falsa, el impacto en la salud mental de los adolescentes y la conexión con los eventos del 6 de enero en el Capitolio.",
+      "director": "Aaron Sorkin",
+      "reparto": "Mikey Madison, Jeremy Allen White, Jeremy Strong, Betty Gilpin, Wunmi Mosaku, Billy Magnussen, Bill Burr, Gbenga Akinnagbe, Nelson Franklin, Joseph Brooks, Portia Doubleday, Patrick Fischler",
+      "embedUrl": "https://vimeos.net/embed-ezm46w74rtva.html?tt=6U8CpKUOKvC1Zs8G8v7B0kUrB6dgGebCtdrnGUvkhcAIlxqK8J3YqSajoeL5x56HBlIZfKrj7VgPr7GDoFAIIQ%3D%3D"
+    },
+    {
+      "titulo": "La última semana de Jesús",
+      "poster": "https://image.tmdb.org/t/p/w500/vyydLcjP4KJqeQENYmcajZ2bfIN.jpg",
+      "rating": "6.3",
+      "anio": 2026,
+      "duracion": "1h 21min",
+      "genero": "Drama",
+      "descripcion": "Un retrato íntimo y profundamente humano de la última semana de Jesús en Jerusalén, siguiendo los acontecimientos desde su llegada triunfal hasta los días que condujeron a su crucifixión.",
+      "director": "Nicolás Di Blasi",
+      "reparto": "Marc Clotet, Sonya Smith, Carlos Acosta-Milian, Arap Bethke, Juan Pablo Llano, Yelena Maciel, Juan Carlos García, Gabriel López, Douglas Olivo, Francisco Porras",
+      "embedUrl": "https://bysetayico.com/e/r7ek4bdha7ej/la-ultima-semana-de-jesus-2026"
+    },
+    {
+      "titulo": "Sentido y sensibilidad",
+      "poster": "https://image.tmdb.org/t/p/w500/9BvQHFAQ3BhKk5NSYxtYSMn5lrb.jpg",
+      "rating": "7.2",
+      "anio": 2026,
+      "duracion": "2h 12min",
+      "genero": "Drama, Romance",
+      "descripcion": "Una historia de amor, familia y hermandad basada en *Sentido y sensibilidad* de Jane Austen.",
+      "director": "Georgia Oakley",
+      "reparto": "Daisy Edgar-Jones, Esmé Creed-Miles, Caitríona Balfe, Frank Dillane, Herbert Nordrum, George MacKay, Fiona Shaw, Bodhi Rae Breathnach, Stacy Martin, Tom Brooke, Turlough Convery, Chloe Pirrie",
+      "embedUrl": "https://bysetayico.com/e/3e00rdal2bgv/sentido-y-sensibilidad-2026"
+    },
+    {
+      "titulo": "En Ruta de Escape",
+      "poster": "https://image.tmdb.org/t/p/w500/27mH567ddebuOOGGsDB8zvGf0x5.jpg",
+      "rating": "8.1",
+      "anio": 2026,
+      "duracion": "1h 27min",
+      "genero": "Acción, Crimen, Suspense",
+      "descripcion": "Un veterano de guerra adicto convertido en conductor de viajes compartidos intenta ayudar a un pasajero aterrorizado a escapar de una red de trata de personas que atiende a clientes adinerados.",
+      "director": "Lauren Bond",
+      "reparto": "Michael Jai White, Dan Bakkedahl, Jim Carlson, Jennifer Bond, Kate Duffy, Todd Jenkins, Cale Schultz, James Logan, Leanna Tallmeister, Chandler Ryan, David Goryl, Justin Parks",
+      "embedUrl": "https://vimeos.net/embed-tddip9s2miz9.html?tt=JaImarOrXW5ie4fHBII46jelHX3rNWN7mS5Jfz9F%2BUgnOH08wrO5t6FIQWtSOs7eRMmJ6QhTkPIouS5egKkHRw%3D%3D"
+    },
+    {
+      "titulo": "En busca del saco mágico",
+      "poster": "https://image.tmdb.org/t/p/w500/1mgZyHcwrUwS8MjhL4YllbAysTe.jpg",
+      "rating": "6.0",
+      "anio": 2026,
+      "duracion": "1h 54min",
+      "genero": "Familia, Comedia, Acción, Fantasía",
+      "descripcion": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
+      "director": "Adam Shankman",
+      "reparto": "Alan Ritchson, Arnold Schwarzenegger, Awkwafina, Michael Cyril Creighton, Liza Koshy, Kyle Mooney, Berkeley James, Jesmille Darbouze, Jane Krakowski, Ken Jeong, Roger Bart, Adam Shankman",
+      "embedUrl": "https://vimeos.net/embed-hruec7kvjwq5.html?tt=TgbtKNGgTw9Gzd1e6v3frN4HEkmaHcoOGhTkLWEwT2aCHYzZSq%2Fl09jXnuZlZ5uLOxaPstq8a5p2AslKqVnVSQ%3D%3D"
+    },
+    {
+      "titulo": "Territorio salvaje",
+      "poster": "https://image.tmdb.org/t/p/w500/8xwEJ5BGQz5CNS07RGjmQmiIoAS.jpg",
+      "rating": "6.3",
+      "anio": 2026,
+      "duracion": "1h 36min",
+      "genero": "Acción, Suspense",
+      "descripcion": "El dueño de un club nocturno está a punto de dejar atrás su peligroso pasado para volver a vivir con su novia. Cuando unos pistoleros enmascarados le roban y se ve acorralado por despiadados cárteles, llega un misterioso hombre interesado en comprar el negocio. Con el peligro acechándole por todos lados, deberá atravesar una mortífera red de engaños, poder y supervivencia, de la que escapar puede que ya no sea una opción.",
+      "director": "Derrick Borte",
+      "reparto": "Russell Crowe, Luke Evans, Teresa Palmer, Daniel Zovatto, Josh McConville, Benedict Hardie, Nina Dobrev, Aaron Paul, Kartiah Vergara, Steffi Gil, Nikki Shiels, Tennyson Crowe",
+      "embedUrl": "https://vimeos.net/embed-xr6axo2ea5r0.html?tt=qpzkU2KvVbRPv94n3b7thJRifJ5UeCJjFCqOzBIbQ6BsRmP1fPBxLLdF2g4YVgZnoSFK93%2Bp5Mf7rrlKULKyxQ%3D%3D"
+    },
+    {
       "titulo": "El niño",
       "poster": "https://image.tmdb.org/t/p/w500/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",
       "rating": "7.3",
