@@ -1,6 +1,18 @@
 {
   "movies": [
     {
+      "titulo": "Aniquilación",
+      "poster": "https://image.tmdb.org/t/p/w500/bKq74yT1Gca4JCd7E6IAHPLWBg0.jpg",
+      "rating": "5.8",
+      "anio": 2026,
+      "duracion": "1h 32min",
+      "genero": "Acción, Terror, Suspense",
+      "descripcion": "Una francotiradora del ejército utiliza sus habilidades para proteger a su hija de un escuadrón de máquinas asesinas que escapó de una base militar secreta, mientras unos mercenarios intentan contenerla.",
+      "director": "Adam Wingard",
+      "reparto": "Adria Arjona, Dan Stevens, Eric Wareheim, Reginald VelJohnson, Michael Biehn, Blake Kennedy, Alex Pereira, Drew Starkey, Rebecca Hall, Jacob Scipio, Leon M. Brown, Dave Campbell",
+      "embedUrl": "https://bysetayico.com/e/26d7rf3hfsu8/aniquilacion-2026"
+    },
+    {
       "titulo": "El precio de la red",
       "poster": "https://image.tmdb.org/t/p/w500/6OOJvaYJnXNEVnbZAJBHcMqbY3q.jpg",
       "rating": "6.8",
@@ -11281,6 +11293,12 @@
               "nombre": "Nuevos sentimientos en Corea",
               "duracion": "48 min",
               "embedUrl": "https://bysesukior.com/e/1m2d1xpacknm"
+            },
+            {
+              "numero": 9,
+              "nombre": "Prueba de amor",
+              "duracion": "45 min",
+              "embedUrl": "https://bysetayico.com/e/nuio3hu5pkf8/amor-dulce-amor-epi-9"
             }
           ]
         }
