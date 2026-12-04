@@ -1,6 +1,66 @@
 {
   "movies": [
     {
+      "titulo": "Reporte de un asesino",
+      "poster": "https://image.tmdb.org/t/p/w500/pj9thZDvYYTXO7JeofXyg4EF0Rf.jpg",
+      "rating": "7.2",
+      "anio": 2025,
+      "duracion": "1h 47min",
+      "genero": "Drama, Suspense",
+      "descripcion": "La historia de un asesino en serie, Yeong-Hoon, que asesinó a 11 personas, ofreciendo una entrevista exclusiva a Seon-Joo, una reportera veterana desesperada por conseguir una gran exclusiva.",
+      "director": "Cho Young-jun",
+      "reparto": "Cho Yeo-jeong, 정성일, 황지아, 김태한, 최수임, 최광일, 권오중, 박주영",
+      "embedUrl": "https://cdn.vids.st/video203735/TXVyZGVyIFJlcG9ydC4yMDI1.LAT.mp4"
+    },
+    {
+      "titulo": "Los Fraguel: Un regalo navideño",
+      "poster": "https://image.tmdb.org/t/p/w500/lCOJ4ZqBAkwlz3uCtIn0mOUgfxS.jpg",
+      "rating": "",
+      "anio": 2026,
+      "duracion": "0h 35min",
+      "genero": "Comedia, Familia, Música",
+      "descripcion": "Es la época navideña en Fraggle Rock y Dudo intenta contagiar su alegría, pero cuando el espíritu festivo decae, Dudo se propone descubrir qué hace que esas fechas sean especiales.",
+      "director": "John Tartaglia",
+      "reparto": "Nicole Scherzinger, Donna Kimball, John Tartaglia, Dave Goelz, Karen Prell, Jordan Lockhart, Lilli Cooper",
+      "embedUrl": "https://cdn.vids.st/video210199/RnJhZ2dsZSBSb2NrIEEgSG9saWRheSBHaWZ0LjIwMjY-.LAT.mp4"
+    },
+    {
+      "titulo": "Dead Eyes",
+      "poster": "https://image.tmdb.org/t/p/w500/o7MYJveV146pg2HQbQuv2LFK09y.jpg",
+      "rating": "5.0",
+      "anio": 2026,
+      "duracion": "1h 21min",
+      "genero": "Terror",
+      "descripcion": "Después de la muerte de su hermana, Sean y sus amigos se aventuran en un bosque remoto para buscar a su padre desaparecido, solo para descubrir sus oscuros secretos, donde el dolor se ha convertido en un puente entre los vivos y los muertos",
+      "director": "Richard E. Williams",
+      "reparto": "Rijen Laine, Ana Thu Nguyen, Charles Cottier, Alea O'Shea, Mischa Heywood, Stephen Phillips, Freya Callaghan",
+      "embedUrl": "https://cdn.vids.st/video204444/RGVhZCBFeWVzLjIwMjY-.d.VOSE.mp4"
+    },
+    {
+      "titulo": "Anaconda",
+      "poster": "https://image.tmdb.org/t/p/w500/9a7URTaq1Eimlg2ZujPX9FdOeGK.jpg",
+      "rating": "7.1",
+      "anio": 2024,
+      "duracion": "1h 24min",
+      "genero": "Aventura, Terror",
+      "descripcion": "Un equipo de circo en apuros es engañado por un ex socio, mientras se embarca en una gira por Tailandia. Durante el viaje a través de una selva tropical del sudeste asiático, se enfrenta al ataque de una pitón gigante. Conocen a un hombre misterioso llamado Jeff que se ofrece a ayudar, pero pronto se dan cuenta de que es un cazador furtivo. Mientras buscan el barco de Jeff, se enfrentan a vida o muerte con la pitón y el propio Jeff.",
+      "director": "Xiang Qiuliang",
+      "reparto": "尹子維, 夏若妍, 王星辰, Wang Gang, Wang Zirun, 徐绍航, 駱達華, 吴豪, 車保羅, 九孔, 王洪千, 华琶",
+      "embedUrl": "https://cdn.vids.st/video206596/QW5hY29uZGEuMjAyNA-.LAT.mp4"
+    },
+    {
+      "titulo": "Masha y el oso",
+      "poster": "https://image.tmdb.org/t/p/w500/8bIrHHzOizxWHzgzmXXp2UnOjWI.jpg",
+      "rating": "7.0",
+      "anio": 2025,
+      "duracion": "1h 19min",
+      "genero": "Aventura, Fantasía",
+      "descripcion": "Masha tiene que salvar a su hermano, que ha caído bajo el hechizo de los espíritus malignos del bosque y se ha convertido en una cabra. Para romper la terrible maldición, la niña tiene que unir fuerzas con los héroes de cuento de hadas que conoce desde la infancia: los tres osos.",
+      "director": "Антонина Руже",
+      "reparto": "Виталия Корниенко, Людмила Артемьева, Снежана Самохина, Мирон Проворов, Зоя Бербер, Артём Гайдуков, Александр Жуков, Михаил Орлов, Павел Подкользин, Глеб Богданович, Анна Изотова, Георгий Пахомов",
+      "embedUrl": "https://cdn.vids.st/video209700/TWFzaGEgYW5kIHRoZSBCZWFycy4yMDI1.LAT.mp4"
+    },
+    {
       "titulo": "Las locuras de mi novia feminista",
       "poster": "https://image.tmdb.org/t/p/w500/5VLYSm8Hsi3aT37YfCgD68vofeF.jpg",
       "rating": "6.5",
@@ -5730,6 +5790,66 @@
   ],
   "series": [
     {
+      "titulo": "La chica enmascarada",
+      "poster": "https://image.tmdb.org/t/p/w500/mKRIwsjNRoGes1hVZxU192EQZZL.jpg",
+      "rating": "7.4",
+      "anio": 2023,
+      "genero": "Drama, Comedia, Misterio, Crimen",
+      "descripcion": "Una oficinista acomplejada por su aspecto se convierte en una popular streamer enmascarada por las noches... hasta que unos sucesos fatídicos dan un vuelco a su vida.",
+      "creador": "김용훈",
+      "reparto": "고현정, 나나, 이한별, 안재홍, Yeom Hye-ran, 김가희, 신예서, 문숙, 김민서, 김하늘",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2023,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "Kim Mo-mi",
+              "duracion": "50 min",
+              "embedUrl": "https://cdn.vids.st/video203767/TWFzayBHaXJsLjIwMjM-.1x01.LAT.mp4"
+            },
+            {
+              "numero": 2,
+              "nombre": "Ju Oh-nam",
+              "duracion": "1 h 4 min",
+              "embedUrl": "https://cdn.vids.st/video203769/TWFzayBHaXJsLjIwMjM-.1x02.LAT.mp4"
+            },
+            {
+              "numero": 3,
+              "nombre": "Kim Kyung-ja",
+              "duracion": "1 h 2 min",
+              "embedUrl": "https://cdn.vids.st/video203772/TWFzayBHaXJsLjIwMjM-.1x03.LAT.mp4"
+            },
+            {
+              "numero": 4,
+              "nombre": "Kim Chun-ae",
+              "duracion": "1 h 4 min",
+              "embedUrl": "https://cdn.vids.st/video203775/TWFzayBHaXJsLjIwMjM-.1x04.LAT.mp4"
+            },
+            {
+              "numero": 5,
+              "nombre": "Kim Mi-mo",
+              "duracion": "51 min",
+              "embedUrl": "https://cdn.vids.st/video203777/TWFzayBHaXJsLjIwMjM-.1x05.LAT.mp4"
+            },
+            {
+              "numero": 6,
+              "nombre": "Kim Mo-mi",
+              "duracion": "57 min",
+              "embedUrl": "https://cdn.vids.st/video203782/TWFzayBHaXJsLjIwMjM-.1x06.LAT.mp4"
+            },
+            {
+              "numero": 7,
+              "nombre": "Mo-mi y Mi-mo",
+              "duracion": "1 h 2 min",
+              "embedUrl": "https://cdn.vids.st/video203790/TWFzayBHaXJsLjIwMjM-.1x07.LAT.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "titulo": "Orgullo y Prejuicio",
       "poster": "https://image.tmdb.org/t/p/w500/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
       "rating": "5.3",
@@ -7272,6 +7392,12 @@
               "nombre": "Solo hay que conectar",
               "duracion": "45 min",
               "embedUrl": "https://bysetayico.com/e/ow688e9gscpt/nocturno-epi-6"
+            },
+            {
+              "numero": 7,
+              "nombre": "Cielos grises",
+              "duracion": "40 min",
+              "embedUrl": "https://cdn.vids.st/video210232/Tm9jdHVybmUuMjAyNg-.1x07.LAT.mp4"
             }
           ]
         }
