@@ -1,6 +1,18 @@
 {
   "movies": [
     {
+      "titulo": "Las locuras de mi novia feminista",
+      "poster": "https://image.tmdb.org/t/p/w500/5VLYSm8Hsi3aT37YfCgD68vofeF.jpg",
+      "rating": "6.5",
+      "anio": 2026,
+      "duracion": "1h 39min",
+      "genero": "Romance, Comedia",
+      "descripcion": "La exnovia de un hombre que aún sigue enamorado se vuelve feminista y se enfrenta a él en torno al amor y los derechos.",
+      "director": "小林啓一",
+      "reparto": "永野芽郁, 木戸大聖, 戸塚純貴, 野波麻帆, 田中壮太郎, 今野浩喜, 比嘉愛未, 麻生祐未, Asuka Saito",
+      "embedUrl": "https://cdn.vids.st/video209488/TXkgQ3JhenkgRmVtaW5pc3QgR2lybGZyaWVuZC4yMDI2.LAT.mp4"
+    },
+    {
       "titulo": "Man of War",
       "poster": "https://image.tmdb.org/t/p/w500/vt0RqHlqfUzeiBEVQvp43yY2076.jpg",
       "rating": "6.5",
