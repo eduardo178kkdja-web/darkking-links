@@ -5730,6 +5730,60 @@
   ],
   "series": [
     {
+      "titulo": "Orgullo y Prejuicio",
+      "poster": "https://image.tmdb.org/t/p/w500/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
+      "rating": "5.3",
+      "anio": 2026,
+      "genero": "Drama",
+      "descripcion": "En esta adaptación fiel pero original de la novela clásica, las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy.",
+      "creador": "Dolly Alderton",
+      "reparto": "Emma Corrin, Jack Lowden, Olivia Colman, Rufus Sewell, Fiona Shaw, Louis Partridge, Jasmine Blackborow, Daryl McCormack, Jamie Demetriou, Ella Smith, Freya Mavor, Siena Kelly",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2026,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "El orgullo de Darcy",
+              "duracion": "54 min",
+              "embedUrl": "https://cdn.vids.st/video210138/UHJpZGUgYW5kIFByZWp1ZGljZS4yMDI2.1x01.LAT.mp4"
+            },
+            {
+              "numero": 2,
+              "nombre": "Una propuesta inesperada",
+              "duracion": "53 min",
+              "embedUrl": "https://cdn.vids.st/video210141/UHJpZGUgYW5kIFByZWp1ZGljZS4yMDI2.1x02.LAT.mp4"
+            },
+            {
+              "numero": 3,
+              "nombre": "Un reencuentro inesperado",
+              "duracion": "55 min",
+              "embedUrl": "https://cdn.vids.st/video210143/UHJpZGUgYW5kIFByZWp1ZGljZS4yMDI2.1x03.LAT.mp4"
+            },
+            {
+              "numero": 4,
+              "nombre": "Los encantos de Derbyshire",
+              "duracion": "53 min",
+              "embedUrl": "https://cdn.vids.st/video210157/UHJpZGUgYW5kIFByZWp1ZGljZS4yMDI2.1x04.LAT.mp4"
+            },
+            {
+              "numero": 5,
+              "nombre": "El escándalo de Lydia",
+              "duracion": "47 min",
+              "embedUrl": "https://cdn.vids.st/video210148/UHJpZGUgYW5kIFByZWp1ZGljZS4yMDI2.1x05.LAT.mp4"
+            },
+            {
+              "numero": 6,
+              "nombre": "Un amor para siempre",
+              "duracion": "55 min",
+              "embedUrl": "https://cdn.vids.st/video210151/UHJpZGUgYW5kIFByZWp1ZGljZS4yMDI2.1x06.LAT.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "titulo": "Manipulado",
       "poster": "https://image.tmdb.org/t/p/w500/fdpONR4YTmyOF0Q32zaXQSD5nM7.jpg",
       "rating": "8.4",
