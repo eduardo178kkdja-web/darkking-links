@@ -5790,6 +5790,60 @@
   ],
   "series": [
     {
+      "titulo": "Las llamas del poder",
+      "poster": "https://image.tmdb.org/t/p/w500/lGfdmmjT8HEVNhaXm1AvWLvdlii.jpg",
+      "rating": "7.0",
+      "anio": 2026,
+      "genero": "Drama",
+      "descripcion": "Una princesa destronada quiere recuperar el trono que le han usurpado a su linaje. En un reino infestado de traición, viste su honra de venganza, lista para derramar la sangre de los que han faltado a su lealtad.",
+      "creador": "",
+      "reparto": "พิมพ์ชนก ลือวิเศษไพบูลย์, นริลญา กุลมงคลเพชร, เขมนิจ จามิกรณ์, ปริญ สุภารัตน์, Pakorn Chatborirak, Amanda Chalisa Obdam",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2026,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "El nuevo heredero",
+              "duracion": "1h 8 min",
+              "embedUrl": "https://cdn.vids.st/video210227/RW1wcmVzcyBvZiBGbGFtZXMuMjAyNg-.1x01.LAT.mp4"
+            },
+            {
+              "numero": 2,
+              "nombre": "Semilla de venganza",
+              "duracion": "59 min",
+              "embedUrl": "https://cdn.vids.st/video210229/RW1wcmVzcyBvZiBGbGFtZXMuMjAyNg-.1x02.LAT.mp4"
+            },
+            {
+              "numero": 3,
+              "nombre": "El precio de la lealtad",
+              "duracion": "54 min",
+              "embedUrl": "https://cdn.vids.st/video210237/RW1wcmVzcyBvZiBGbGFtZXMuMjAyNg-.1x03.LAT.mp4"
+            },
+            {
+              "numero": 4,
+              "nombre": "La caída de un rey",
+              "duracion": "1h 7 min",
+              "embedUrl": "https://cdn.vids.st/video210243/RW1wcmVzcyBvZiBGbGFtZXMuMjAyNg-.1x04.LAT.mp4"
+            },
+            {
+              "numero": 5,
+              "nombre": "El arte de la guerra",
+              "duracion": "49 min",
+              "embedUrl": "https://cdn.vids.st/video210265/RW1wcmVzcyBvZiBGbGFtZXMuMjAyNg-.1x05.LAT.mp4"
+            },
+            {
+              "numero": 6,
+              "nombre": "Nacido en la ruina",
+              "duracion": "1h 1min",
+              "embedUrl": "https://cdn.vids.st/video210249/RW1wcmVzcyBvZiBGbGFtZXMuMjAyNg-.1x06.LAT.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "titulo": "La chica enmascarada",
       "poster": "https://image.tmdb.org/t/p/w500/mKRIwsjNRoGes1hVZxU192EQZZL.jpg",
       "rating": "7.4",
