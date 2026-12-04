@@ -1,6 +1,18 @@
 {
   "movies": [
     {
+      "titulo": "Man of War",
+      "poster": "https://image.tmdb.org/t/p/w500/vt0RqHlqfUzeiBEVQvp43yY2076.jpg",
+      "rating": "6.5",
+      "anio": 2026,
+      "duracion": "1h 51min",
+      "genero": "Acción, Suspense, Bélica",
+      "descripcion": "Un operador de fuerzas especiales estadounidenses se ve atrapado en un dilema moral mientras intenta rescatar a su hija, retenida por fuerzas rusas en Ucrania, junto a un contratista militar privado. La película de acción y thriller Man of War, dirigida por William Kaufman y protagonizada por LaMonica Garrett, Andrew Howard y Linds Edwards, se estrena en Estados Unidos en 2026. La trama destaca por la tensión constante entre salvar vidas civiles y cumplir su misión personal, ofreciendo un relato bélico intenso y de alto voltaje",
+      "director": "William Kaufman",
+      "reparto": "LaMonica Garrett, Andrew Howard, Linds Edwards, Rosmary Yaneva, Daniel Bernhardt, Jason Patric, Greg Burridge, Max Kraus, François Coetzer, Antoni Davidov, Boyan Anev, Karyna Karnaukh",
+      "embedUrl": "https://cdn.vids.st/video206589/TWFuIG9mIFdhci4yMDI2.LAT.mp4"
+    },
+    {
       "titulo": "Aniquilación",
       "poster": "https://image.tmdb.org/t/p/w500/bKq74yT1Gca4JCd7E6IAHPLWBg0.jpg",
       "rating": "5.8",
