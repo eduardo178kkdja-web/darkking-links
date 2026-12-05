@@ -1,6 +1,18 @@
 {
   "movies": [
     {
+      "titulo": "Breeder",
+      "poster": "https://image.tmdb.org/t/p/w500/oq7U5ll7FG16WbVecLckJeE3FNG.jpg",
+      "rating": "7.0",
+      "anio": 2026,
+      "duracion": "1h 37min",
+      "genero": "Terror, Suspense",
+      "descripcion": "Una excéntrica criadora de caniches atrae a una estudiante universitaria arruinada a su remoto rancho con la promesa de financiar su investigación. Pero, como pronto descubre, hay un problema",
+      "director": "Alex Goyette",
+      "reparto": "Daniel Doheny, Dot-Marie Jones, Maddie Phillips, Tanaya Beatty, Lillian Doucet-Roche, Isla Spencer, Paige McGarvin, John Murphy, Rochelle Greenwood, Carmen Moore, Kathleen Duborg, Matthew Abrey",
+      "embedUrl": "https://cdn.vids.st/video210724/QnJlZWRlci4yMDI2.LAT.mp4"
+    },
+    {
       "titulo": "Reporte de un asesino",
       "poster": "https://image.tmdb.org/t/p/w500/pj9thZDvYYTXO7JeofXyg4EF0Rf.jpg",
       "rating": "7.2",
@@ -6528,6 +6540,12 @@
               "nombre": "El nuevo jefe",
               "duracion": "1h",
               "embedUrl": "https://bysesukior.com/e/28q7cr0yythn"
+            },
+            {
+              "numero": 4,
+              "nombre": "Celos en la oficina",
+              "duracion": "1h",
+              "embedUrl": "https://cdn.vids.st/video210766/TmluZSB0byBTaXguMjAyNg-.1x04.LAT.mp4"
             }
           ]
         }
