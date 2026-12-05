@@ -1,6 +1,78 @@
 {
   "movies": [
     {
+      "titulo": "Calcinación",
+      "poster": "https://image.tmdb.org/t/p/w500/xYZHsSPPBZzURHWce6T83vupNb8.jpg",
+      "rating": "",
+      "anio": 2026,
+      "duracion": "1h 30min",
+      "genero": "Suspense, Drama, Romance",
+      "descripcion": "La vida de Álvaro ha perdido sentido, diluyéndose en una apatía que lo mantiene a la deriva. Cuando una chica irrumpe en su vida y parece devolverle la esperanza, una inquietante tensión comienza a crecer a su alrededor.",
+      "director": "Luis Navarrete",
+      "reparto": "Javier Hernández, Vanessa Pámpano, Pablo Liñares, Antonia San Juan, Bernabé Fernández, Teresa Gareche, María Alfonsa Rosso, África Esparducer, Juan Luis Valle, Arturo Venegas, Marta Martín, Valeria García",
+      "embedUrl": "https://cdn.vids.st/video211088/Q2FsY2luYWNpw7NuLjIwMjY-.CAST.mp4"
+    },
+    {
+      "titulo": "On the Last Day of Christmas",
+      "poster": "https://image.tmdb.org/t/p/w500/1IfozMOp09BtUVLhEQ5wpaU6iig.jpg",
+      "rating": "2.0",
+      "anio": 2026,
+      "duracion": "1h 48min",
+      "genero": "Terror, Comedia",
+      "descripcion": "En Nochebuena, una madre y su hijo adolescente luchan por sobrevivir cuando unas criaturas demoníacas invaden su edificio de apartamentos en Baton Rouge. Mientras los vecinos comienzan a caer, descubren que las criaturas están buscando algo o a alguien en particular, y harán lo que sea necesario para encontrarlo",
+      "director": "Kevin Arbouet",
+      "reparto": "Tanyell Waivers, Ellis Hobbs IV, David Jensen, Brandon Gilpin, Royce Johnson, Kenneth Sikes, Erica Michelle Singleton, Martin Bats Bradford, Davonte Burse, Jared Bankens, Helena Wang, Taprena Michelle Augustine",
+      "embedUrl": "https://cdn.vids.st/video204190/T24gdGhlIExhc3QgRGF5IG9mIENocmlzdG1hcy4yMDI2.g.VOSE.mp4"
+    },
+    {
+      "titulo": "The Night Driver",
+      "poster": "https://image.tmdb.org/t/p/w500/56zHwAljfyon2gQk2q1Ha3p8LsT.jpg",
+      "rating": "8.0",
+      "anio": 2026,
+      "duracion": "1h 23min",
+      "genero": "Acción, Suspense, Terror",
+      "descripcion": "Un vendedor ambulante está desesperado por regresar a casa después de sobrevivir a un encontronazo con un asesino psicótico, solo para ser acosado implacablemente por él por todo el país e incriminado por varios asesinatos en el camino. Kirk interpreta a Max, una mamá camarera soltera en apuros con un pasado oscuro que tiene un breve encuentro con el vendedor que cambia su vida para siempre",
+      "director": "Jeremy Weiss",
+      "reparto": "Josh Lucas, Alyssa Milano, David Arquette, Charlotte Kirk, Eileen Dietz, Danielle Vasinova, Gina La Piana, Katie Kay, Jacob Lynn, Joanna Kay, Luce Rains, Ника Балина",
+      "embedUrl": "https://cdn.vids.st/video205072/VGhlIE5pZ2h0IERyaXZlci4yMDI2.g.VOSE.mp4"
+    },
+    {
+      "titulo": "El lobo de Wall Street",
+      "poster": "https://image.tmdb.org/t/p/w500/uthRoUeTtiep5HCoySlOjQSPCbJ.jpg",
+      "rating": "8.0",
+      "anio": 2013,
+      "duracion": "3h 0min",
+      "genero": "Crimen, Drama, Comedia",
+      "descripcion": "Película basada en hechos reales del corredor de bolsa neoyorquino Jordan Belfort. A mediados de los años 80, Belfort era un joven honrado que perseguía el sueño americano, pero pronto en la agencia de valores aprendió que lo más importante no era hacer ganar a sus clientes, sino ser ambicioso y ganar una buena comisión. Su enorme éxito y fortuna le valió el mote de \"El lobo de Wall Street\". Dinero. Poder. Mujeres. Drogas. Las tentaciones abundaban y el temor a la ley era irrelevante. Jordan y su manada de lobos consideraban que la discreción era una cualidad anticuada; nunca se conformaban con lo que tenían.",
+      "director": "Martin Scorsese",
+      "reparto": "Leonardo DiCaprio, Jonah Hill, Margot Robbie, Matthew McConaughey, Kyle Chandler, Rob Reiner, Jon Bernthal, Jon Favreau, Jean Dujardin, Joanna Lumley, Cristin Milioti, Christine Ebersole",
+      "embedUrl": "https://cdn.vids.st/video211069/VGhlIFdvbGYgb2YgV2FsbCBTdHJlZXQuMjAxMw-.LAT.mp4"
+    },
+    {
+      "titulo": "Wonka",
+      "poster": "https://image.tmdb.org/t/p/w500/6eHcR7zwvNSvkOl9jbctU0lvZQ1.jpg",
+      "rating": "7.0",
+      "anio": 2023,
+      "duracion": "1h 57min",
+      "genero": "Comedia, Familia, Fantasía",
+      "descripcion": "Basada en el personaje que protagoniza \"Charlie y la fábrica de chocolate\", el libro infantil más emblemático de Roald Dahl y uno de los más vendidos de todos los tiempos, \"Wonka\" cuenta la historia de cómo el mayor inventor, mago y chocolatero del mundo se convirtió en el querido Willy Wonka que conocemos hoy en día.",
+      "director": "Paul King",
+      "reparto": "Timothée Chalamet, Calah Lane, Keegan-Michael Key, Hugh Grant, Paterson Joseph, Olivia Colman, Tom Davis, Jim Carter, Rowan Atkinson, Matt Lucas, Mathew Baynton, Natasha Rothwell",
+      "embedUrl": "https://cdn.vids.st/video211085/V29ua2EuMjAyMw-.LAT.mp4"
+    },
+    {
+      "titulo": "Holiday Ever After: Un deseo de Navidad en Disney",
+      "poster": "https://image.tmdb.org/t/p/w500/1Fgnu9qD4sshTWdow5TCxLpU0oh.jpg",
+      "rating": "7.3",
+      "anio": 2026,
+      "duracion": "1h 25min",
+      "genero": "Romance, Comedia, Película de TV",
+      "descripcion": "Tras una desastrosa cita a ciegas, Lindsey y Philip se reencuentran en Walt Disney World Resort, donde un deseo navideño los hace pasar del \"jamás\" al \"para siempre\".",
+      "director": "Ryan Landels",
+      "reparto": "Lacey Chabert, Travis Van Winkle, Christy Carlson Romano, Richard Kind, Bryce Durfee, Taegen Burns, Asher Alexander, Justin Bruening, Levi Sternshein, Holly Robinson Peete, Jodi Benson, Nikki DeLoach",
+      "embedUrl": "https://cdn.vids.st/video203712/SG9saWRheSBFdmVyIEFmdGVyIEEgRGlzbmV5IFdvcmxkIFdpc2g-.LAT.mp4"
+    },
+    {
       "titulo": "Secretos",
       "poster": "https://image.tmdb.org/t/p/w500/4q7iYt7RkGFv8DtEsTV05sHAxYn.jpg",
       "rating": "7.2",
