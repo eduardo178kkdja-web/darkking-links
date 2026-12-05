@@ -1,6 +1,30 @@
 {
   "movies": [
     {
+      "titulo": "Tiempo de victoria",
+      "poster": "https://image.tmdb.org/t/p/w500/byKFPj2xvKkqMKQ4i0Ayq6N7Z9E.jpg",
+      "rating": "7.7",
+      "anio": 2026,
+      "duracion": "1h 41min",
+      "genero": "Suspense, Historia, Bélica",
+      "descripcion": "Quedan 72 horas para el Día D y todo está listo salvo un elemento clave: el tiempo. El capitán James Stagg, jefe del servicio meteorológico británico, recibe el encargo de elaborar el pronóstico más trascendental de la historia. Unas condiciones climáticas adversas podrían arruinar la mayor invasión marítima de la historia, mientras que cualquier retraso podría suponer que los servicios de inteligencia alemanes descubran sus intenciones. El general Dwight D. Eisenhower deberá tomar la decisión que determine el destino de la Segunda Guerra Mundial.",
+      "director": "Anthony Maras",
+      "reparto": "Andrew Scott, Brendan Fraser, Kerry Condon, Chris Messina, Damian Lewis, Tamsin Topolski, Jojo Macari, Con O'Neill, Alexander Hanson, Robert Portal, Joshua Hill, Toby Williams",
+      "embedUrl": "https://bysedikamoum.com/e/n804ag352kk8"
+    },
+    {
+      "titulo": "Los hermanos demolición",
+      "poster": "https://image.tmdb.org/t/p/w500/ttEESBvVrO8ngZr19qp6eBMVS9F.jpg",
+      "rating": "7.1",
+      "anio": 2026,
+      "duracion": "2h 5min",
+      "genero": "Acción, Comedia, Crimen, Misterio",
+      "descripcion": "Un improbable dúo de hermanastros, uno un impulsivo detective y el otro un disciplinado, se ven atraídos por el asesinato de su padre en Hawai, lo que les lleva a un peligroso viaje para desenmascarar una conspiración de largo alcance.",
+      "director": "Ángel Manuel Soto",
+      "reparto": "Dave Bautista, Jason Momoa, Temuera Morrison, Morena Baccarin, Roimata Fox, Frankie Adams, Claes Bang, Jacob Batalon, Maia Kealoha, Stephen Root, Josua Tuivaralagi, MIYAVI",
+      "embedUrl": "https://bysedikamoum.com/e/2pmhe0axe9i9"
+    },
+    {
       "titulo": "Breeder",
       "poster": "https://image.tmdb.org/t/p/w500/oq7U5ll7FG16WbVecLckJeE3FNG.jpg",
       "rating": "7.0",
@@ -1522,7 +1546,7 @@
       "descripcion": "Los refuerzos se han desviado para combatir los incendios forestales y se han cortado todas las comunicaciones. El jefe del puesto policial de Hope, Bum-seok, y la agente Sung-ae luchan por defender un pueblo de ancianos, mientras que en las montañas, Sung-ki y los lugareños que se han lanzado a la búsqueda de la bestia se ven, por el contrario, acosados por ella. Lo que comienza como ignorancia siembra la semilla del desastre, que se intensifica a través del conflicto humano hasta convertirse en una tragedia de proporciones cósmicas.",
       "director": "나홍진",
       "reparto": "황정민, 조인성, 정호연, Alicia Vikander, Michael Fassbender, Taylor Russell, Cameron Britton, 이상희, 음문석, 임현식, 황석정, 한우열",
-      "embedUrl": "https://audinifer.com/e/9zrnt5sv3wmz"
+      "embedUrl": "https://cdn.vids.st/video210821/SG9wZS4yMDI2.LAT.mp4"
     },
     {
       "titulo": "Malas manzanas",
