@@ -1,6 +1,42 @@
 {
   "movies": [
     {
+      "titulo": "Secretos",
+      "poster": "https://image.tmdb.org/t/p/w500/4q7iYt7RkGFv8DtEsTV05sHAxYn.jpg",
+      "rating": "7.2",
+      "anio": 2026,
+      "duracion": "2h 9min",
+      "genero": "Suspense, Drama",
+      "descripcion": "Pami, una extrabajadora sexual, ha conseguido llevar una vida tranquila junto a su hija, pero su violento ex vuelve y amenaza con destrozar lo que tanto luchó por proteger.",
+      "director": "Ravi L. Bharwani",
+      "reparto": "Sha Ine Febriyanti, Abimana Aryasatya, Shenina Cinnamon, Ruth Marini, Alyssa Abidin, Agnes Naomi, Mike Lucock, Nanda Giri, Aufa Assegaf, Nelly Sukma, Mio L. Tobing, Violla Georgie",
+      "embedUrl": "https://cdn.vids.st/video206574/U2VjcmV0cy4yMDI2.LAT.mp4"
+    },
+    {
+      "titulo": "Juego de armas",
+      "poster": "https://image.tmdb.org/t/p/w500/jwBcQXp7WgYgrcANpnuLCCfLpkK.jpg",
+      "rating": "7.0",
+      "anio": 2016,
+      "duracion": "1h 54min",
+      "genero": "Comedia, Crimen, Drama",
+      "descripcion": "Historia de dos jóvenes a los que el Pentágono pagó 300 millones de dólares para armar a los aliados americanos en Afganistán",
+      "director": "Todd Phillips",
+      "reparto": "Miles Teller, Jonah Hill, Ana de Armas, Bradley Cooper, Kevin Pollak, Patrick St. Esprit, Shaun Toub, JB Blanc, Gabriel Spahiu, Julian Sergi, Andrei Finti, Jeremy Tardy",
+      "embedUrl": "https://cdn.vids.st/video210729/V2FyIERvZ3MuMjAxNg-.LAT.mp4"
+    },
+    {
+      "titulo": "Puedes verlo todo",
+      "poster": "https://image.tmdb.org/t/p/w500/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
+      "rating": "8.4",
+      "anio": 2026,
+      "duracion": "2h 55min",
+      "genero": "Documental",
+      "descripcion": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
+      "director": "Nathan Fielder",
+      "reparto": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried, Christopher Abbott, Lance Oppenheim, Christian Rasmus Holmes IV, Noel Anne Holmes, Gary Wilmes, Phillip Andre Botello, Nick Choksi, Ramesh Balwani",
+      "embedUrl": "https://cdn.vids.st/video210747/WW91IENhbiBTZWUgRXZlcnl0aGluZy4yMDI2.VOSE.mp4"
+    },
+    {
       "titulo": "Tiempo de victoria",
       "poster": "https://image.tmdb.org/t/p/w500/byKFPj2xvKkqMKQ4i0Ayq6N7Z9E.jpg",
       "rating": "7.7",
