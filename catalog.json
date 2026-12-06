@@ -1,6 +1,30 @@
 {
   "movies": [
     {
+      "titulo": "Solo en casa 2: Perdido en Nueva York",
+      "poster": "https://image.tmdb.org/t/p/w500/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
+      "rating": "6.8",
+      "anio": 1992,
+      "duracion": "2h 0min",
+      "genero": "Comedia, Familia, Aventura",
+      "descripcion": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
+      "director": "Chris Columbus",
+      "reparto": "Macaulay Culkin, Joe Pesci, Daniel Stern, Catherine O'Hara, John Heard, Brenda Fricker, Tim Curry, Devin Ratray, Gerry Bamman, Rob Schneider, Michael C. Maronna, Terrie Snell",
+      "embedUrl": "https://bysetayico.com/e/avunewymqrhm/mi-pobre-angelito-1992"
+    },
+    {
+      "titulo": "Solo en casa",
+      "poster": "https://image.tmdb.org/t/p/w500/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
+      "rating": "7.5",
+      "anio": 1990,
+      "duracion": "1h 42min",
+      "genero": "Comedia, Familia",
+      "descripcion": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa, que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de Harry y Marv, dos bribones que se proponen asaltar todas las casas cerradas de su vecindario. Cuando su madre Kate lo hecha en falta, realiza un pintoresco viaje de vuelta contra reloj a Chicago para recuperar a su hijo.",
+      "director": "Chris Columbus",
+      "reparto": "Macaulay Culkin, Joe Pesci, Daniel Stern, John Heard, Roberts Blossom, Catherine O'Hara, Angela Goethals, Devin Ratray, Gerry Bamman, Hillary Wolf, John Candy, Larry Hankin",
+      "embedUrl": "https://bysetayico.com/e/4dh110jscct2/mi-pobre-angelito-1990"
+    },
+    {
       "titulo": "Calcinación",
       "poster": "https://image.tmdb.org/t/p/w500/xYZHsSPPBZzURHWce6T83vupNb8.jpg",
       "rating": "",
