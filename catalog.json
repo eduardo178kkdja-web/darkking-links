@@ -1,6 +1,42 @@
 {
   "movies": [
     {
+      "titulo": "Anarchy: La noche de las bestias",
+      "poster": "https://image.tmdb.org/t/p/w500/ynDDbzVge9AzuTkeyw8JcKr58Cq.jpg",
+      "rating": "6.6",
+      "anio": 2014,
+      "duracion": "1h 40min",
+      "genero": "Terror, Suspense",
+      "descripcion": "El crimen hace estragos en Estados Unidos y las cárceles están llenas. El gobierno decide que una noche al año, durante doce horas, cualquier actividad criminal, incluso el asesinato, será legal. No se puede llamar a la policía, los hospitales no admiten pacientes, los ciudadanos deben arreglárselas solos porque cometer un delito no está castigado. Durante esa noche plagada de peligros, 5 personas que se han quedado fuera de sus casas deciden juntarse para poder enfrentarse mejor a los ciudadanos salvajes que buscan calmar sus ansias de violencia.",
+      "director": "James DeMonaco",
+      "reparto": "Frank Grillo, Carmen Ejogo, Zach Gilford, Michael Kenneth Williams, Kiele Sanchez, Zoë Soul, Edwin Hodge, Justina Machado, John Beasley, Jack Conley, Noel Gugliemi, Castulo Guerra",
+      "embedUrl": "https://vids.st/storage/uploads/video211735/VGhlIFB1cmdlIEFuYXJjaHkuMjAxNA-.LAT.mp4"
+    },
+    {
+      "titulo": "La purga. La noche de las bestias",
+      "poster": "https://image.tmdb.org/t/p/w500/1smw9aHuPiHga2Of5TOJs0Ps1rZ.jpg",
+      "rating": "6.2",
+      "anio": 2013,
+      "duracion": "1h 25min",
+      "genero": "Ciencia ficción, Terror, Suspense",
+      "descripcion": "Año 2022. En una futura sociedad distópica, el régimen político, llamado Nueva Fundación de los padres de América, ha implantado una medida catárquica ante la violencia campante y las cárceles saturadas: la \"purga anual\", según la cual una noche al año se puede cometer cualquier clase de crimen, incluso el asesinato, sin tener que responder ante la justicia. La violencia se desata durante esas 12 horas, y los individuos se desfogan, imperando la calma el resto del año. Horas antes de que comience la purga anual, el vendedor de sistemas de seguridad James Sandin regresa a su casa en un lujoso suburbio de Los Angeles junto a su esposa María y sus dos hijos, Zoey y Charlie. Lo que no contaba esa famillia es que poco tiempo después de comenzar la noche un extraño llame a la puerta.",
+      "director": "James DeMonaco",
+      "reparto": "Ethan Hawke, Lena Headey, Max Burkholder, Adelaide Kane, Edwin Hodge, Rhys Wakefield, Tony Oller, Arija Bareikis, Tom Yi, Chris Mulkey, Tisha French, Dana Bunch",
+      "embedUrl": "https://vids.st/storage/uploads/video211732/VGhlIFB1cmdlLjIwMTM-.LAT.mp4"
+    },
+    {
+      "titulo": "Toc, toc",
+      "poster": "https://image.tmdb.org/t/p/w500/hRDVNV7einjCZHGQJ3j6Mqcjdaa.jpg",
+      "rating": "5.4",
+      "anio": 2015,
+      "duracion": "1h 39min",
+      "genero": "Terror, Suspense, Crimen",
+      "descripcion": "Dos chicas jóvenes se presentan sin previo aviso en la casa de un hombre casado, dispuestas a seducirle y complicar su vida perfecta. Remake de \"Death Game (Las sádicas), dirigida por Peter S. Traynor en 1977.",
+      "director": "Eli Roth",
+      "reparto": "Keanu Reeves, Lorenza Izzo, Ana de Armas, Aaron Burns, Colleen Camp, Ignacia Allamand, Antonio Quercia, Dan Baily, Megan Baily",
+      "embedUrl": "https://vids.st/storage/uploads/video211680/S25vY2sgS25vY2suMjAxNQ-.LAT.mp4"
+    },
+    {
       "titulo": "Solo en casa 2: Perdido en Nueva York",
       "poster": "https://image.tmdb.org/t/p/w500/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
       "rating": "6.8",
