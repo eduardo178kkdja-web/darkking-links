@@ -6090,6 +6090,60 @@
   ],
   "series": [
     {
+      "titulo": "El buen jefe",
+      "poster": "https://image.tmdb.org/t/p/w500/81f5FIjw3pPHKwzdWyPQKElpPHb.jpg",
+      "rating": "5.9",
+      "anio": 2026,
+      "genero": "Comedia, Drama",
+      "descripcion": "En el centro de la industria automotriz italiana, el obstinado director de una fábrica de volantes intenta mantener el negocio familiar y su vida personal en marcha.",
+      "creador": "",
+      "reparto": "Luca Zingaretti, Francesco Colella, Giovanni Esposito, Alessia Giuliani, Carmine Buschini, Alberto Boubakar Malanchino, Sara Drago, Cristina Cappelli, Sara Magalotti Mondello, Anna Bisciari, Cristina Pardo, Nek",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2026,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "El premio",
+              "duracion": "47 min",
+              "embedUrl": "https://cdn.vids.st/video205487/SWwgY2FwbyBwZXJmZXR0by4yMDI2.1x01.LAT.mp4"
+            },
+            {
+              "numero": 2,
+              "nombre": "Traiciones",
+              "duracion": "52 min",
+              "embedUrl": "https://cdn.vids.st/video205423/SWwgY2FwbyBwZXJmZXR0by4yMDI2.1x02.LAT.mp4"
+            },
+            {
+              "numero": 3,
+              "nombre": "Valores",
+              "duracion": "45 min",
+              "embedUrl": "https://bysetayico.com/e/1x4jmfhyr10b/el-buen-jefe-epi-3"
+            },
+            {
+              "numero": 4,
+              "nombre": "La caída de los dioses",
+              "duracion": "48 min",
+              "embedUrl": "https://cdn.vids.st/video205432/SWwgY2FwbyBwZXJmZXR0by4yMDI2.1x04.LAT.mp4"
+            },
+            {
+              "numero": 5,
+              "nombre": "La profecía",
+              "duracion": "56 min",
+              "embedUrl": "https://cdn.vids.st/video205435/SWwgY2FwbyBwZXJmZXR0by4yMDI2.1x05.LAT.mp4"
+            },
+            {
+              "numero": 6,
+              "nombre": "El volante perfecto",
+              "duracion": "46 min",
+              "embedUrl": "https://cdn.vids.st/video205483/SWwgY2FwbyBwZXJmZXR0by4yMDI2.1x06.LAT.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "titulo": "Las llamas del poder",
       "poster": "https://image.tmdb.org/t/p/w500/lGfdmmjT8HEVNhaXm1AvWLvdlii.jpg",
       "rating": "7.0",
