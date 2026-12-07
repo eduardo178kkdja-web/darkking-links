@@ -1,6 +1,54 @@
 {
   "movies": [
     {
+      "titulo": "El Becario",
+      "poster": "https://image.tmdb.org/t/p/w500/nPu9o9yHwN8Gu2Yc1av6KKMbXZf.jpg",
+      "rating": "5.9",
+      "anio": 2026,
+      "duracion": "2h 12min",
+      "genero": "Drama, Comedia",
+      "descripcion": "Ki-ho, un jubilado con 37 años de experiencia, se une a la startup de moda WOO22 como pasante senior, lucha con su cultura digital y poco convencional. A pesar de sus diferencias, Ki-ho y Sun-woo, el joven director ejecutivo de la nueva empresa, aprenden uno del otro y forman un vínculo inesperado.",
+      "director": "김도영",
+      "reparto": "Choi Min-sik, 한소희, 김준한, 류혜영, 김금순, 김요한, 박예니, 윤상정, 강태오, 한지은, 임성균, 강명수",
+      "embedUrl": "https://bysetayico.com/e/tb0bpbavb8er/the-intern-2026"
+    },
+    {
+      "titulo": "Redcon-1 - Apocalipsis Zombie",
+      "poster": "https://image.tmdb.org/t/p/w500/nJMIcYfM8ktbb55T7dwAgzYoFWw.jpg",
+      "rating": "5.7",
+      "anio": 2018,
+      "duracion": "1h 57min",
+      "genero": "Acción, Terror, Ciencia ficción",
+      "descripcion": "Un escuadrón de ocho soldados de las Fuerzas Especiales son asignados a una misión suicida que consiste en rescatar a un científico de una ciudad dirigida por muertos vivientes.",
+      "director": "Chee Keong Cheung",
+      "reparto": "Oris Erhuero, Carlos Gallardo, Mark Strange, Joshua Dickinson, Martyn Ford, Akira Koieyama, Katarina Leigh Waters, Michael Sheehan, Euan Macnaughton, Robert Goodale, Douglas Russell, Marc Baylis",
+      "embedUrl": "https://cdn.vids.st/video204419/UmVkY29uLTEuMjAxOA-.LAT.mp4"
+    },
+    {
+      "titulo": "La bola negra",
+      "poster": "https://image.tmdb.org/t/p/w500/t1azKLExwUxKj6v6m2L535evuRa.jpg",
+      "rating": "7.8",
+      "anio": 2026,
+      "duracion": "2h 39min",
+      "genero": "Drama, Bélica",
+      "descripcion": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia.",
+      "director": "Javier Ambrossi",
+      "reparto": "Guitarricadelafuente, Miguel Bernardeau, Carlos González, Milo Quifes, Lola Dueñas, Penélope Cruz, Glenn Close, Julio Torres, Yenesi, Lorenzo Zurzolo, Antonio de la Torre, María Morales",
+      "embedUrl": "https://cdn.vids.st/video208028/TGEgYm9sYSBuZWdyYS4yMDI2.CAST.mp4"
+    },
+    {
+      "titulo": "The Scout",
+      "poster": "https://image.tmdb.org/t/p/w500/6cKjHu5Jog6wb65leue376lgSqY.jpg",
+      "rating": "5.5",
+      "anio": 2026,
+      "duracion": "1h 29min",
+      "genero": "Drama, Comedia",
+      "descripcion": "Un buscador de locaciones tiene la tarea de encontrar los interiores perfectos para un piloto de televisión. Conduce por la ciudad de Nueva York en el transcurso de un solo día, interactuando con extraños y tomando fotografías de sus acogedores apartamentos y tiendas eclécticas mientras intenta satisfacer las demandas de sus erráticos empleadores",
+      "director": "Paula Andrea Gonzalez-Nasser",
+      "reparto": "Mimi Davila, Rutanya Alda, Max Rosen, Otmara Marrero, Matt Barats, Lisa Haas, Ikechukwu Ufomadu, Sarah Herrman, Alex Goldberg, Peter Mills Weiss, Jesse Ruuttila, Jackson Devereux",
+      "embedUrl": "https://cdn.vids.st/video203738/VGhlIFNjb3V0LjIwMjY-.VOSE.mp4"
+    },
+    {
       "titulo": "Anarchy: La noche de las bestias",
       "poster": "https://image.tmdb.org/t/p/w500/ynDDbzVge9AzuTkeyw8JcKr58Cq.jpg",
       "rating": "6.6",
