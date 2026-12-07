@@ -1,6 +1,54 @@
 {
   "movies": [
     {
+      "titulo": "부활남: 더 레드",
+      "poster": "https://image.tmdb.org/t/p/w500/nLsyRK3SmtdIftozpCd8sGQMRGD.jpg",
+      "rating": "5.4",
+      "anio": 2026,
+      "duracion": "1h 42min",
+      "genero": "Acción, Fantasía, Comedia",
+      "descripcion": "Acerca de los acontecimientos que se desarrollan después de que Seok Hwan, quien busca trabajo desde hace mucho tiempo, descubre que tiene la capacidad de resucitar tres días después de su muerte",
+      "director": "백종열",
+      "reparto": "구교환, 신승호, 강기영, 김시아, 김성령, 김인우, 김지율, Justin Harvey, 김승범, 황근형, 하진철, Kwon Hee-wook",
+      "embedUrl": "https://bysetayico.com/e/i48rsfrqedq8/reawakened-man-2026"
+    },
+    {
+      "titulo": "Klara y el Sol",
+      "poster": "https://image.tmdb.org/t/p/w500/5bHjVU75RMNAbfYRZidFwuDjniD.jpg",
+      "rating": "6.2",
+      "anio": 2026,
+      "duracion": "1h 56min",
+      "genero": "Ciencia ficción, Drama",
+      "descripcion": "Una niña robot, creada con el propósito de prevenir la soledad, se propone salvar a una familia de humanos con el corazón roto.",
+      "director": "Taika Waititi",
+      "reparto": "Jenna Ortega, Amy Adams, Mia Tharia, Aran Murphy, Steve Buscemi, Natasha Lyonne, Rachel House, Jesse Griffin, Molly Curnow, Harry Greenwood, Ilana Lloyd, Myer van Gosliga",
+      "embedUrl": "https://cdn.vids.st/video212624/S2xhcmEgYW5kIHRoZSBTdW4uMjAyNg-.LAT.mp4"
+    },
+    {
+      "titulo": "Jet Li es el mejor luchador",
+      "poster": "https://image.tmdb.org/t/p/w500/mXRoB1yWjLk3vEPH68sML1BBgjm.jpg",
+      "rating": "7.5",
+      "anio": 1994,
+      "duracion": "1h 38min",
+      "genero": "Acción",
+      "descripcion": "1937. En Shanghai, la Academia de Artes Marciales entrena a los jóvenes que aún creen en su país para convertirlos en luchadores. El maestro Huo, fundador de la Academia, es un obstáculo para los japoneses, por lo que deciden asesinarlo. Mientras, Chen Zen, uno de los alumnos de Huo regresa de su entrenamiento en Japón. Al enterarse de la muerte de su maestro, decide investigar lo ocurrido y restablecer la reputación de la Academia...",
+      "director": "陳嘉上",
+      "reparto": "李连杰, Shinobu Nakayama, 錢小豪, 周比利, 倉田保昭, 秦沛, 蔡少芬, 樓學賢, 高橋利道, 袁祥仁, 譚淑梅, 李文標",
+      "embedUrl": "https://cdn.vids.st/video212353/RmlzdCBvZiBMZWdlbmQuMTk5NA-.CAST.mp4"
+    },
+    {
+      "titulo": "Mickey: La mejor Navidad",
+      "poster": "https://image.tmdb.org/t/p/w500/5mrTyw3eE1lU9PEzlY7HcWi7uSv.jpg",
+      "rating": "7.0",
+      "anio": 2004,
+      "duracion": "1h 8min",
+      "genero": "Animación, Comedia, Familia, Fantasía",
+      "descripcion": "Disfruta en la nueva celebración navideña de Disney. Mickey, Donald, Goofy y sus amigos protagonizan esta original película sobre la importancia de abrir el corazón al verdadero espíritu de la Navidad. Diviértete con las divertidas ocurrencias del gruñón Donald, que intentará resistirse sin conseguirlo a la alegría que reina en esta época del año. Y no pares de reírte con Mickey y Pluto mientras aprenden una gran lección sobre la importancia de la amistad. Secuela directa a DVD de \"Mickey descubre la Navidad (1999).",
+      "director": "Carole Holliday",
+      "reparto": "Wayne Allwine, Tony Anselmo, Bill Farmer, Jim Cummings, Tress MacNeille, Jeff Bennett, Jason Marsden, Chuck McCann, Clive Revill, Russi Taylor, Alan Young, Gregg Berger",
+      "embedUrl": "https://vimeos.net/embed-6wv0nl4ypfeg.html?tt=pLau%2B2vMv4EGSMWER3bdw5igRiY%2BI139GMWQSZKDKOmrPVwl8wRfEIa7DeT8z6REzef2eJpEuz8NapClafTh7g%3D%3D"
+    },
+    {
       "titulo": "El Becario",
       "poster": "https://image.tmdb.org/t/p/w500/nPu9o9yHwN8Gu2Yc1av6KKMbXZf.jpg",
       "rating": "5.9",
