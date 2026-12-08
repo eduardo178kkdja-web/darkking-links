@@ -1,6 +1,42 @@
 {
   "movies": [
     {
+      "titulo": "Wildwood: El Bosque Salvaje",
+      "poster": "https://image.tmdb.org/t/p/w500/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
+      "rating": "8.5",
+      "anio": 2026,
+      "duracion": "2h 12min",
+      "genero": "Animación, Aventura, Fantasía",
+      "descripcion": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—.",
+      "director": "Travis Knight",
+      "reparto": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan, Mahershala Ali, Richard E. Grant, Angela Bassett, Awkwafina, Amandla Stenberg, Tom Waits, Charlie Day, Blythe Danner, Jake Johnson",
+      "embedUrl": "https://cdn.vids.st/video212657/V2lsZHdvb2QuMjAyNg-.VOSE.mp4"
+    },
+    {
+      "titulo": "1 1/2 Hora",
+      "poster": "https://image.tmdb.org/t/p/w500/geAH9m48gONcbEMt9j1LMxPQOXa.jpg",
+      "rating": "5.0",
+      "anio": 2017,
+      "duracion": "1h 22min",
+      "genero": "Drama",
+      "descripcion": "Toma larga y sin cortes sobre la vida de ANA, quien recientemente se divorció y tiene una hija, ANA ha comenzado una relación pero quiere que alguien sepa al respecto. Esa mañana Ana recibió una llamada diciendo que su hija estaba llamada y que debía recogerla en la escuela, pero en la escuela nadie sabe dónde está su hija. Allí recibe una llamada desconocida del secuestrador que tiene a su hija y comienzan a chantajearla. Si quiere recuperar a su hija, debe hacer cualquier cosa y poco a poco se va aislando. Finalmente ANA se encuentra cara a cara con el secuestrador.",
+      "director": "José Antonio Pérez",
+      "reparto": "Jennifer Landa, Jorge Verdú, Martín Elorrieta, Eduardo Espí",
+      "embedUrl": "https://cdn.vids.st/video210273/MSAxMiBIb3JhLjIwMTc-.CAST.mp4"
+    },
+    {
+      "titulo": "S.O.S. Ya es Navidad",
+      "poster": "https://image.tmdb.org/t/p/w500/tyYMrzn96WbQBuyNuk9CfEMtzUU.jpg",
+      "rating": "6.1",
+      "anio": 2012,
+      "duracion": "1h 45min",
+      "genero": "Familia, Fantasía, Película de TV",
+      "descripcion": "Aunque ama la Navidad, la elfa de Santa, Christine (Summer Glau) ,se pregunta si podría haber más en la vida que hacer juguetes en el Polo Norte. Cuando Papá Noel recibe un deseo de emergencia de un niño pequeño en Los Ángeles, coloca a Christine en una misión especial, enviándola a Los Ángeles para darle a la mamá de la familia VanCamp Sara (Eva La Rue), papá Scott (Dan Gauthier) y sus dos hijos. los niños Ally (Izabela Vidovic) y Will (Mason Cook), un despertador navideño. ¿Fallará  en su tarea y será enviada de regreso al Polo Norte para siempre, o los VanCamps volverán a sentir el significado de la Navidad?",
+      "director": "Bradford May",
+      "reparto": "Summer Glau, Dan Gauthier, Eva LaRue, Izabela Vidovic, Mason Cook, Jessie Lande, John Brotherton, Steve Larkin, Tom DeTrinis, Ben Adams, Jesse Bean, Loren Lester",
+      "embedUrl": "https://cdn.vids.st/video212356/SGVscCBmb3IgdGhlIEhvbGlkYXlzLjIwMTI-.LAT.mp4"
+    },
+    {
       "titulo": "부활남: 더 레드",
       "poster": "https://image.tmdb.org/t/p/w500/nLsyRK3SmtdIftozpCd8sGQMRGD.jpg",
       "rating": "5.4",
