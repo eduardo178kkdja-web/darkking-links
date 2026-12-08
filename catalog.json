@@ -1,6 +1,78 @@
 {
   "movies": [
     {
+      "titulo": "Fragmentos",
+      "poster": "https://image.tmdb.org/t/p/w500/4YhUuuw0pOzLtImHaXcYh84jvGY.jpg",
+      "rating": "6.0",
+      "anio": 2025,
+      "duracion": "1h 30min",
+      "genero": "Drama",
+      "descripcion": "Diego decide poner rumbo a la roca volcánica paradisíaca con su mujer Alba para probar suerte por enésima vez en su matrimonio. Una relación sin sexualidad y discusiones continuas, de idas y venidas con personas de por medio, sin importar el daño que esto les causa. Alba permanece con su coraza cerrada sin ver que su actitud es la causa del naufragio de su relación. Irene y Ben son los anfitriones de la geria donde se hospedan. Una pareja de prometidos cuya felicidad tiende de un hilo con la llegada de sus invitados. “Siete preguntas para salvar tu matrimonio” en una revista de prensa rosa será lo que destape la verdad de ambas relaciones.",
+      "director": "Horacio Alcalá",
+      "reparto": "Asia Ortega, Emma Suárez, José Luis García Pérez, Manu Vega, Sonia Almarcha, Ciro Miró, Jonathan Guttmann",
+      "embedUrl": "https://cdn.vids.st/video212772/RnJhZ21lbnRvcy4yMDI1.CAST.mp4"
+    },
+    {
+      "titulo": "DreamQuil",
+      "poster": "https://image.tmdb.org/t/p/w500/jiTZ0Ti3p7jfI80h6ppGSdqIuBt.jpg",
+      "rating": "6.0",
+      "anio": 2026,
+      "duracion": "1h 29min",
+      "genero": "Terror, Misterio, Ciencia ficción, Suspense",
+      "descripcion": "En un futuro cercano donde la mala calidad del aire obliga a las personas a vivir vidas virtuales, una madre insatisfecha se une a un retiro de bienestar digital, solo para regresar a casa y descubrir que un reemplazo robótico ha tomado su lugar, lo que genera un misterio siniestro",
+      "director": "Alex Prager",
+      "reparto": "Elizabeth Banks, Juliette Lewis, Kathryn Newton, Sofia Boutella, John C. Reilly, Ilia Volok, Anna Marie Dobbins, Susan Gray, Alexandra Ruddy, Diana Dorempz, Denise Milfort, Emmie Nagata",
+      "embedUrl": "https://cdn.vids.st/video212683/RHJlYW1RdWlsLjIwMjY-.g.VOSE.mp4"
+    },
+    {
+      "titulo": "Como robar un banco",
+      "poster": "https://image.tmdb.org/t/p/w500/xS35fgWgRdF2em5MGxg5WG9dPKd.jpg",
+      "rating": "6.5",
+      "anio": 2026,
+      "duracion": "2h 2min",
+      "genero": "Acción, Crimen, Suspense",
+      "descripcion": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales.",
+      "director": "David Leitch",
+      "reparto": "Nicholas Hoult, Zoë Kravitz, Pete Davidson, John C. Reilly, Anna Sawai, Rhenzy Feliz, Christian Slater, Tati Gabrielle, Paul Sparks, Young Mazino, Alessandra Frugoli, Gloria Laino",
+      "embedUrl": "https://cdn.vids.st/video213086/SG93IHRvIFJvYiBhIEJhbmsuMjAyNg-.LAT.mp4"
+    },
+    {
+      "titulo": "Men in Black 3",
+      "poster": "https://image.tmdb.org/t/p/w500/rcVJtZCGnp39obbDKYred2mT9sE.jpg",
+      "rating": "6.6",
+      "anio": 2012,
+      "duracion": "1h 43min",
+      "genero": "Acción, Comedia, Ciencia ficción",
+      "descripcion": "El agente J viaja en el tiempo al año 1969 para evitar que K sea asesinado por el alienígena Boris el Animal pero en esa época hallará cosas que no esperaba.",
+      "director": "Barry Sonnenfeld",
+      "reparto": "Will Smith, Tommy Lee Jones, Josh Brolin, Jemaine Clement, Emma Thompson, Michael Stuhlbarg, Mike Colter, Nicole Scherzinger, Michael Chernus, Alice Eve, David Rasche, Keone Young",
+      "embedUrl": "https://bysedikamoum.com/e/2tz7mgh2ox67"
+    },
+    {
+      "titulo": "Hombres de negro II",
+      "poster": "https://image.tmdb.org/t/p/w500/zX1Hi0j7Yn4jv2eDHyIMlHP8lDb.jpg",
+      "rating": "6.4",
+      "anio": 2002,
+      "duracion": "1h 24min",
+      "genero": "Acción, Comedia, Ciencia ficción",
+      "descripcion": "El agente J es enviado para encontrar al agente K y devolverle la memoria tras la reaparición de un caso del pasado de K.",
+      "director": "Barry Sonnenfeld",
+      "reparto": "Tommy Lee Jones, Will Smith, Rip Torn, Lara Flynn Boyle, Johnny Knoxville, Rosario Dawson, Tony Shalhoub, Patrick Warburton, Jack Kehler, David Cross, Colombe Jacobsen-Derstine, Peter Spellos",
+      "embedUrl": "https://vimeos.net/embed-7gimqqg3h1pb.html?tt=%2BXlOHm%2BUH5Iws7XIAK6dyk5EHf3NJm8K%2B8Jim7cw4nlWzYIBZu3Nqe23y4k6C3%2F%2BP%2B%2Fe1k6mLJeO0YX%2FB5Rj8w%3D%3D"
+    },
+    {
+      "titulo": "Men in Black: International",
+      "poster": "https://image.tmdb.org/t/p/w500/ewPz4CtrgyQZaCRpubtG5IedIkp.jpg",
+      "rating": "5.9",
+      "anio": 2019,
+      "duracion": "1h 55min",
+      "genero": "Comedia, Ciencia ficción, Acción, Aventura",
+      "descripcion": "Los hombres de negro deben hacer frente a un alienígena de La Colmena que se ha infiltrado dentro de la organización pero desconocen el potencial de su poder. El agente H y la agente M luchan contra una especie alienígena llamada La Colmena que busca una poderosa arma para destruir planetas como la Tierra.",
+      "director": "F. Gary Gray",
+      "reparto": "Chris Hemsworth, Tessa Thompson, Kumail Nanjiani, Rebecca Ferguson, Rafe Spall, Emma Thompson, Liam Neeson, Laurent Bourgeois, Larry Bourgeois, Kayvan Novak, Spencer Wilding, Marcy Harriell",
+      "embedUrl": "https://bysedikamoum.com/e/sk434v6e3hy7"
+    },
+    {
       "titulo": "Wildwood: El Bosque Salvaje",
       "poster": "https://image.tmdb.org/t/p/w500/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
       "rating": "8.5",
@@ -598,7 +670,7 @@
       "descripcion": "París, 1830. Mientras el cólera se extiende, un jorobado al que persiguen para hacer experimentos médicos con él se ve atrapado entre la inestabilidad política y un amor imposible.",
       "director": "Jean-François Richet",
       "reparto": "Vincent Cassel, Karim Leklou, Daphné Patakia, Benjamin Voisin, Noémie Lvovsky, Sébastien Pouderoux, Eli Nachmani, Alexis Rosenstiehl, Julie Nicola, Olivier Bayart, Quentin D'Hainaut, Loly Toublanc",
-      "embedUrl": "https://vimeos.net/embed-p48oidhq24dp.html"
+      "embedUrl": "https://cdn.vids.st/video212648/UXVhc2ltb2RvLCBsJ8OibWUgZGUgUGFyaXMuMjAyNg-.LAT.mp4"
     },
     {
       "titulo": "Guardaespaldas por navidad",
@@ -6125,6 +6197,192 @@
     }
   ],
   "series": [
+    {
+      "titulo": "Trinity",
+      "poster": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "rating": "6.0",
+      "anio": 2026,
+      "genero": "War & Politics, Drama, Crimen",
+      "descripcion": "Tras conocer al secretario de Defensa, una heroica oficial de la Marina destapa un rastro de secretos que podrían vincularlo a una amenaza mundial.",
+      "creador": "Jed Mercurio",
+      "reparto": "Gugu Mbatha-Raw, Richard Madden, J. D. Pardo, Marcia Gay Harden",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2026,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "El buque ante todo",
+              "duracion": "34 min",
+              "embedUrl": "https://cdn.vids.st/video204195/VHJpbml0eS4yMDI2.1x01.LAT.mp4"
+            },
+            {
+              "numero": 2,
+              "nombre": "Tira del código",
+              "duracion": "36 min",
+              "embedUrl": "https://cdn.vids.st/video204197/VHJpbml0eS4yMDI2.1x02.LAT.mp4"
+            },
+            {
+              "numero": 3,
+              "nombre": "El resto del mundo",
+              "duracion": "50 min",
+              "embedUrl": "https://cdn.vids.st/video204203/VHJpbml0eS4yMDI2.1x03.LAT.mp4"
+            },
+            {
+              "numero": 4,
+              "nombre": "Acto de violencia",
+              "duracion": "43 min",
+              "embedUrl": "https://cdn.vids.st/video204212/VHJpbml0eS4yMDI2.1x04.LAT.mp4"
+            },
+            {
+              "numero": 5,
+              "nombre": "El Espíritu Santo",
+              "duracion": "31 min",
+              "embedUrl": "https://cdn.vids.st/video204215/VHJpbml0eS4yMDI2.1x05.LAT.mp4"
+            },
+            {
+              "numero": 6,
+              "nombre": "Recuerda estas palabras",
+              "duracion": "32 min",
+              "embedUrl": "https://cdn.vids.st/video204220/VHJpbml0eS4yMDI2.1x06.LAT.mp4"
+            },
+            {
+              "numero": 7,
+              "nombre": "Más grande que los países",
+              "duracion": "36 min",
+              "embedUrl": "https://cdn.vids.st/video204223/VHJpbml0eS4yMDI2.1x07.LAT.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "En diciembre llegaban las brisas",
+      "poster": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+      "rating": "8.0",
+      "anio": 2026,
+      "genero": "Drama",
+      "descripcion": "Cuatro chicas de la alta sociedad colombiana desafían las expectativas y descubren que desear es ser dueñas de su propio destino.",
+      "creador": "",
+      "reparto": "Daniella Reyes, Francisca Estevez, Melanie Dell’Olmo, Valentina Duque, Juan Pablo Urrego, Jason Day, Flora Martínez, Consuelo Luzardo, Florina Lemaitre",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2026,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "Ceremonia",
+              "duracion": "46 min",
+              "embedUrl": "https://cdn.vids.st/video210569/RW4gZGljaWVtYnJlIGxsZWdhYmFuIGxhcyBicmlzYXM-.1x01.LAT.mp4"
+            },
+            {
+              "numero": 2,
+              "nombre": "Debut",
+              "duracion": "43 min",
+              "embedUrl": "https://cdn.vids.st/video210570/RW4gZGljaWVtYnJlIGxsZWdhYmFuIGxhcyBicmlzYXM-.1x02.LAT.mp4"
+            },
+            {
+              "numero": 3,
+              "nombre": "Pacto",
+              "duracion": "43 min",
+              "embedUrl": "https://cdn.vids.st/video210575/RW4gZGljaWVtYnJlIGxsZWdhYmFuIGxhcyBicmlzYXM-.1x03.LAT.mp4"
+            },
+            {
+              "numero": 4,
+              "nombre": "Reinado",
+              "duracion": "40 min",
+              "embedUrl": "https://cdn.vids.st/video210584/RW4gZGljaWVtYnJlIGxsZWdhYmFuIGxhcyBicmlzYXM-.1x04.LAT.mp4"
+            },
+            {
+              "numero": 5,
+              "nombre": "Jaque mate",
+              "duracion": "35 min",
+              "embedUrl": "https://cdn.vids.st/video210591/RW4gZGljaWVtYnJlIGxsZWdhYmFuIGxhcyBicmlzYXM-.1x05.LAT.mp4"
+            },
+            {
+              "numero": 6,
+              "nombre": "Muñecas",
+              "duracion": "46 min",
+              "embedUrl": "https://cdn.vids.st/video210585/RW4gZGljaWVtYnJlIGxsZWdhYmFuIGxhcyBicmlzYXM-.1x06.LAT.mp4"
+            },
+            {
+              "numero": 7,
+              "nombre": "Locura",
+              "duracion": "41 min",
+              "embedUrl": "https://cdn.vids.st/video210589/RW4gZGljaWVtYnJlIGxsZWdhYmFuIGxhcyBicmlzYXM-.1x07.LAT.mp4"
+            },
+            {
+              "numero": 8,
+              "nombre": "Las Brisas del Prado",
+              "duracion": "54 min",
+              "embedUrl": "https://cdn.vids.st/video210588/RW4gZGljaWVtYnJlIGxsZWdhYmFuIGxhcyBicmlzYXM-.1x08.LAT.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Todo el amor que guardamos",
+      "poster": "https://image.tmdb.org/t/p/w500/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
+      "rating": "9.4",
+      "anio": 2026,
+      "genero": "Drama",
+      "descripcion": "Sikandar, un estudiante de Derecho de Harvard, vive un suceso que le cambia la vida y le lleva a mantener a los demás a distancia. Liza es una artista con mucho talento que rebosa vitalidad, pero que tiene un pasado turbulento. Ambos se conocen en Italia.",
+      "creador": "مومنہ درید",
+      "reparto": "فواد خان, ماہرہ خان, احمد علی اکبر, مایا علی, احد رضا میر, هانیه عامر, حمزه علی عباسی, صنم سعید, بلال اشرف, اقرا عزیز, آمنہ شیخ, خوشحال خان",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2026,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "Atracción",
+              "duracion": "43 min",
+              "embedUrl": "https://cdn.vids.st/video210534/Sm8gQmFjaGF5IEhhaW4gU2FuZyBTYW1haXQgTG8uMjAyNg-.1x01.LAT.mp4"
+            },
+            {
+              "numero": 2,
+              "nombre": "Afecto",
+              "duracion": "52 min",
+              "embedUrl": "https://cdn.vids.st/video210539/Sm8gQmFjaGF5IEhhaW4gU2FuZyBTYW1haXQgTG8uMjAyNg-.1x02.LAT.mp4"
+            },
+            {
+              "numero": 3,
+              "nombre": "Apego",
+              "duracion": "54 min",
+              "embedUrl": "https://cdn.vids.st/video210543/Sm8gQmFjaGF5IEhhaW4gU2FuZyBTYW1haXQgTG8uMjAyNg-.1x03.LAT.mp4"
+            },
+            {
+              "numero": 4,
+              "nombre": "Amor",
+              "duracion": "53 min",
+              "embedUrl": "https://cdn.vids.st/video210549/Sm8gQmFjaGF5IEhhaW4gU2FuZyBTYW1haXQgTG8uMjAyNg-.1x04.LAT.mp4"
+            },
+            {
+              "numero": 5,
+              "nombre": "Traición",
+              "duracion": "45 min",
+              "embedUrl": "https://cdn.vids.st/video210555/Sm8gQmFjaGF5IEhhaW4gU2FuZyBTYW1haXQgTG8uMjAyNg-.1x05.LAT.mp4"
+            },
+            {
+              "numero": 6,
+              "nombre": "Desasosiego",
+              "duracion": "58 min",
+              "embedUrl": "https://cdn.vids.st/video210559/Sm8gQmFjaGF5IEhhaW4gU2FuZyBTYW1haXQgTG8uMjAyNg-.1x06.LAT.mp4"
+            },
+            {
+              "numero": 7,
+              "nombre": "Rebelión",
+              "duracion": "52 min",
+              "embedUrl": "https://cdn.vids.st/video210567/Sm8gQmFjaGF5IEhhaW4gU2FuZyBTYW1haXQgTG8uMjAyNg-.1x07.LAT.mp4"
+            }
+          ]
+        }
+      ]
+    },
     {
       "titulo": "El buen jefe",
       "poster": "https://image.tmdb.org/t/p/w500/81f5FIjw3pPHKwzdWyPQKElpPHb.jpg",
