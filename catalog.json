@@ -1,6 +1,66 @@
 {
   "movies": [
     {
+      "titulo": "Omega",
+      "poster": "https://image.tmdb.org/t/p/w500/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
+      "rating": "5.1",
+      "anio": 2026,
+      "duracion": "1h 32min",
+      "genero": "Aventura, Acción",
+      "descripcion": "Después de sobrevivir a un tsunami catastrófico, Raven es exiliado a una remota isla penitenciaria habitada por criaturas colosales conocidas como Omegas. Pero cuando surge un nuevo terror, debe evitar que la historia se repita, aunque le cueste la libertad.",
+      "director": "Justin Price",
+      "reparto": "Franzi Schissler, Shereen Walker, Justin Price, Carolina Hilderbrand, Jan Bjornsdottir, Iris Brueck",
+      "embedUrl": "https://cdn.vids.st/video212811/T21lZ2EuMjAyNg-.d.VOSE.mp4"
+    },
+    {
+      "titulo": "Marte necesita madres",
+      "poster": "https://image.tmdb.org/t/p/w500/xbUoWCdb3v0bAak7XQTc1dmTXtM.jpg",
+      "rating": "6.0",
+      "anio": 2011,
+      "duracion": "1h 28min",
+      "genero": "Aventura, Animación, Familia, Ciencia ficción",
+      "descripcion": "Un niño, fanático del legendario grupo musical Kiss, es muy desobediente con su madre, pero una noche, un grupo de marcianos la secuestran y se la llevan a Marte. El niño tendrá que embarcarse en la aventura de su búsqueda para así poder rescatar a su madre.",
+      "director": "Simon Wells",
+      "reparto": "Seth Green, Seth Robert Dusky, Joan Cusack, Dan Fogler, Breckin Meyer, Elisabeth Harnois, Tom Everett Scott, Mindy Sterling, Julene Renee, Raymond Ochoa, Robert Ochoa, Ryan Ochoa",
+      "embedUrl": "https://cdn.vids.st/video210499/TWFycyBOZWVkcyBNb21zLjIwMTE-.LAT.mp4"
+    },
+    {
+      "titulo": "Doctor Strange en el multiverso de la locura",
+      "poster": "https://image.tmdb.org/t/p/w500/1w3MlLZPqr2Pm5loQ9h2gJwenMr.jpg",
+      "rating": "7.2",
+      "anio": 2022,
+      "duracion": "2h 6min",
+      "genero": "Fantasía, Acción, Aventura",
+      "descripcion": "Viaja a lo desconocido con el Doctor Strange, quien, con la ayuda de tanto antiguos como nuevos aliados místicos, recorre las complejas y peligrosas realidades alternativas del multiverso para enfrentarse a un nuevo y misterioso adversario.",
+      "director": "Sam Raimi",
+      "reparto": "Benedict Cumberbatch, Xochitl Gomez, Elizabeth Olsen, Chiwetel Ejiofor, Benedict Wong, Rachel McAdams, Jett Klyne, Julian Hilliard, Michael Stuhlbarg, Hayley Atwell, Anson Mount, Lashana Lynch",
+      "embedUrl": "https://cdn.vids.st/video213602/RG9jdG9yIFN0cmFuZ2UgaW4gdGhlIE11bHRpdmVyc2UuMjAyMg-.LAT.mp4"
+    },
+    {
+      "titulo": "Capitán América: Brave New World",
+      "poster": "https://image.tmdb.org/t/p/w500/9Tu99GrAAQlqP73CpKRl5H2azjq.jpg",
+      "rating": "5.9",
+      "anio": 2025,
+      "duracion": "1h 59min",
+      "genero": "Acción, Suspense, Ciencia ficción",
+      "descripcion": "Tras reunirse con el recién elegido presidente de los EE. UU., Thaddeus Ross, Sam se encuentra en medio de un incidente internacional. Debe descubrir el motivo que se esconde tras un perverso complot global, antes de que su verdadero artífice enfurezca al mundo entero.",
+      "director": "Julius Onah",
+      "reparto": "Anthony Mackie, Harrison Ford, Danny Ramirez, Shira Haas, Tim Blake Nelson, Carl Lumbly, Giancarlo Esposito, Liv Tyler, Xosha Roquemore, Jóhannes Haukur Jóhannesson, William Mark McCullough, Takehiro Hira",
+      "embedUrl": "https://cdn.vids.st/video213528/Q2FwdGFpbiBBbWVyaWNhIEJyYXZlIE5ldyBXb3JsZC4yMDI1.LAT.mp4"
+    },
+    {
+      "titulo": "Black Panther: Wakanda Forever",
+      "poster": "https://image.tmdb.org/t/p/w500/mYpT2R7639KvKZ668uoQGS2QNFp.jpg",
+      "rating": "7.0",
+      "anio": 2022,
+      "duracion": "2h 42min",
+      "genero": "Acción, Aventura, Ciencia ficción",
+      "descripcion": "La reina Ramonda, Shuri, M’Baku, Okoye y las Dora Milaje, luchan para proteger su nación de la injerencia de potencias mundiales a raíz de la muerte del rey T’Challa. Mientras los wakandianos se esfuerzan por adaptarse a su nueva etapa, los héroes deben actuar unidos, con la ayuda del Perro de la Guerra Nakia y Everett Ross, y forzar un nuevo destino para el reino de Wakanda.",
+      "director": "Ryan Coogler",
+      "reparto": "Letitia Wright, Tenoch Huerta Mejía, Lupita Nyong'o, Danai Gurira, Winston Duke, Angela Bassett, Martin Freeman, Julia Louis-Dreyfus, Dominique Thorne, Florence Kasumba, Michaela Coel, Alex Livinalli",
+      "embedUrl": "https://cdn.vids.st/video213524/QmxhY2sgUGFudGhlciBXYWthbmRhIEZvcmV2ZXIuMjAyMg-.LAT.mp4"
+    },
+    {
       "titulo": "Fragmentos",
       "poster": "https://image.tmdb.org/t/p/w500/4YhUuuw0pOzLtImHaXcYh84jvGY.jpg",
       "rating": "6.0",
