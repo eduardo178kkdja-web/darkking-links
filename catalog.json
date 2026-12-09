@@ -1,6 +1,18 @@
 {
   "movies": [
     {
+      "titulo": "Trust Me, I'm a Doctor",
+      "poster": "https://image.tmdb.org/t/p/w500/gUJezWJqMeeTH6rH91j9lzUfwPH.jpg",
+      "rating": "7.6",
+      "anio": 2026,
+      "duracion": "1h 51min",
+      "genero": "Drama, Comedia",
+      "descripcion": "La vida del Dr. Sandeep Kapoor se puso patas arriba cuando se vio implicado en el juicio por muerte por negligencia de Anna Nicole Smith, ex pívot de Playboy",
+      "director": "Thane Economou",
+      "reparto": "Kal Penn, Linda Hamilton, Abbie Cornish, Al Sapienza, David Julian Hirsh, Dhirendra, Charlotte Ubben, Jordan Kronis, Elon Gold, Александра Кимаева, Nia Cummins, Dan Willmott",
+      "embedUrl": "https://cdn.vids.st/video205126/VHJ1c3QgTWUsIEknbSBhIERvY3Rvci4yMDI2.g.VOSE.mp4"
+    },
+    {
       "titulo": "El Ojo y El Muro",
       "poster": "https://image.tmdb.org/t/p/w500/hIxcODb9mQMSy2rwQxLzQilchbh.jpg",
       "rating": "4.3",
