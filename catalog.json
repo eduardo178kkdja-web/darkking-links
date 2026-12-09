@@ -1,6 +1,54 @@
 {
   "movies": [
     {
+      "titulo": "El Ojo y El Muro",
+      "poster": "https://image.tmdb.org/t/p/w500/hIxcODb9mQMSy2rwQxLzQilchbh.jpg",
+      "rating": "4.3",
+      "anio": 2021,
+      "duracion": "1h 19min",
+      "genero": "Ciencia ficción, Suspense",
+      "descripcion": "Condenado a vivir con escasez detrás de un muro colosal que divide la ciudad de Gabhán en dos, Alba es parte de una red que distribuye medicamentos y agua a los más necesitados en un hospital clandestino. Su madrina, Lucre, busca salvarla arriesgando su vida en un tráfico encubierto de personas ilegales al otro lado de la pared. Alba se niega a dejar a su gente y al hospital, por lo que Lucre se ve obligado a mentirle para convencerla y así embarcarse en un viaje a través de la frontera que cambia su vida para siempre.",
+      "director": "Javier Del Cid",
+      "reparto": "Cecilia Porras, Alexander Alzate, Yolanda Coronado, Piedad Palacios, Álvaro Sagone, Valerie Andrews, Roberto Díaz Gomar, Juan Pablo Olyslager, Mercedes Arrivillaga, Chofo Espinosa, Hans Calderón, Alex Ramos Alvarez",
+      "embedUrl": "https://vimeos.net/embed-wn4zbig91yxy.html"
+    },
+    {
+      "titulo": "La Navidad de Ángela",
+      "poster": "https://image.tmdb.org/t/p/w500/cbydzuHkKxrMIZN2O7XP6yQ4zcu.jpg",
+      "rating": "6.8",
+      "anio": 2017,
+      "duracion": "0h 30min",
+      "genero": "Animación, Familia",
+      "descripcion": "La pequeña Ángela tiene una idea estupenda cuando acude a la iglesia junto a su familia en Nochebuena. Una historia conmovedora basada en el libro de Frank McCourt.",
+      "director": "Damien O'Connor",
+      "reparto": "Lucy O'Connell, Ruth Negga, Brian Gleeson, Pat Kinevane, Malachy McCourt, Janet Moran, Des Nealon, Don Wycherley",
+      "embedUrl": "https://vimeos.net/embed-9y15avvii4bj.html"
+    },
+    {
+      "titulo": "Thunderbolts*",
+      "poster": "https://image.tmdb.org/t/p/w500/yDWU8YyFkPnlVY627QXPvct8bz9.jpg",
+      "rating": "7.3",
+      "anio": 2025,
+      "duracion": "2h 7min",
+      "genero": "Acción, Ciencia ficción, Aventura",
+      "descripcion": "Un grupo de supervillanos poco convencional es reclutado para hacer misiones para el gobierno: Yelena Belova, Bucky Barnes, Red Guardian, Ghost, Taskmaster y John Walker. Después de verse atrapados en una trampa mortal urdida por Valentina Allegra de Fontaine, estos marginados deben embarcarse en una peligrosa misión que les obligará a enfrentarse a los recovecos más oscuros de su pasado.",
+      "director": "Jake Schreier",
+      "reparto": "Florence Pugh, Sebastian Stan, Julia Louis-Dreyfus, Lewis Pullman, David Harbour, Wyatt Russell, Hannah John-Kamen, Ольга Куриленко, Geraldine Viswanathan, Wendell Pierce, Chris Bauer, Violet McGraw",
+      "embedUrl": "https://cdn.vids.st/video213621/VGh1bmRlcmJvbHRzLjIwMjU-.LAT.mp4"
+    },
+    {
+      "titulo": "Las chicas no lloran",
+      "poster": "https://image.tmdb.org/t/p/w500/gqF1aeQb2NuX1r5JPmX66HI4J2L.jpg",
+      "rating": "5.0",
+      "anio": 2026,
+      "duracion": "1h 40min",
+      "genero": "Drama",
+      "descripcion": "En un pueblo de Nueva Zelanda en 2006, una chica de 14 años lucha por parecer mayor mientras lidia con sus sentimientos. La llegada de su hermana y su amiga Freya despierta en Sid una búsqueda de autoconocimiento en medio de fiestas y amistades.",
+      "director": "Paloma Schneideman",
+      "reparto": "Ani Palmer, Rain Spencer, Noah Taylor, Tara Canton, Beatrix Wolfe, Miriama McDowell, Ngataitangirua Hita, Sophia Kirkwood-Smith, Ian Blackburn, Emile Boyle, Caleb Cameron-Lee, Poroaki Merritt-McDonald",
+      "embedUrl": "https://cdn.vids.st/video213662/QmlnIEdpcmxzIERvbid0IENyeS4yMDI2.LAT.mp4"
+    },
+    {
       "titulo": "Omega",
       "poster": "https://image.tmdb.org/t/p/w500/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
       "rating": "5.1",
@@ -6257,6 +6305,96 @@
     }
   ],
   "series": [
+    {
+      "titulo": "Tal vez mañana",
+      "poster": "https://image.tmdb.org/t/p/w500/jVNNZFiC4FwNOfV8O6SMWff2Bb.jpg",
+      "rating": "7.8",
+      "anio": 2025,
+      "genero": "Comedia, Drama",
+      "descripcion": "Con veinte años, Lee Kyeong-do y Seo Ji-woo se separan tras dos apasionados romances. Una década más tarde, se reencuentran como periodista que cubre un escándalo de adulterio y la mujer del protagonista de dicho escándalo. Al volver a verse, ya en la treintena, su amor sigue vivo a pesar de que han pasado los años. Ahora, Kyeong-do se esfuerza por demostrarle a ella y a sí mismo que aún la ama.",
+      "creador": "Im Hyeon-wook",
+      "reparto": "Park Seo-joon, 원지안, 이엘, 이주영, 강기둥, 조민국, 강말금, 한은성, Lee Joong-hyun, 남기애, 김미경, 김용준",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2025,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "Un reencuentro inesperado",
+              "duracion": "1h 7min",
+              "embedUrl": "https://cdn.vids.st/video213682/U3VyZWx5IFRvbW9ycm93LjIwMjU-.1x01.LAT.mp4"
+            },
+            {
+              "numero": 2,
+              "nombre": "Un reencuentro",
+              "duracion": "1h 6min",
+              "embedUrl": "https://cdn.vids.st/video213667/U3VyZWx5IFRvbW9ycm93LjIwMjU-.1x02.LAT.mp4"
+            },
+            {
+              "numero": 3,
+              "nombre": "Una convivencia inesperada",
+              "duracion": "1h 11min",
+              "embedUrl": "https://cdn.vids.st/video213670/U3VyZWx5IFRvbW9ycm93LjIwMjU-.1x03.LAT.mp4"
+            },
+            {
+              "numero": 4,
+              "nombre": "Recuerdos de una ruptura",
+              "duracion": "1h 11min",
+              "embedUrl": "https://cdn.vids.st/video213678/U3VyZWx5IFRvbW9ycm93LjIwMjU-.1x04.LAT.mp4"
+            },
+            {
+              "numero": 5,
+              "nombre": "Cuidar de quien ama",
+              "duracion": "1h 18min",
+              "embedUrl": "https://cdn.vids.st/video213681/U3VyZWx5IFRvbW9ycm93LjIwMjU-.1x05.LAT.mp4"
+            },
+            {
+              "numero": 6,
+              "nombre": "Un secreto del pasado",
+              "duracion": "1h 15min",
+              "embedUrl": "https://cdn.vids.st/video213684/U3VyZWx5IFRvbW9ycm93LjIwMjU-.1x06.LAT.mp4"
+            },
+            {
+              "numero": 7,
+              "nombre": "Confesión de sentimientos",
+              "duracion": "1h 5min",
+              "embedUrl": "https://cdn.vids.st/video213686/U3VyZWx5IFRvbW9ycm93LjIwMjU-.1x07.LAT.mp4"
+            },
+            {
+              "numero": 8,
+              "nombre": "Un peligro oculto",
+              "duracion": "1h 5min",
+              "embedUrl": "https://cdn.vids.st/video213688/U3VyZWx5IFRvbW9ycm93LjIwMjU-.1x08.LAT.mp4"
+            },
+            {
+              "numero": 9,
+              "nombre": "Un viaje a Málaga",
+              "duracion": "1h 4min",
+              "embedUrl": "https://bysetayico.com/e/7orygqtranxc/tal-vez-mañana-2025-epi-9"
+            },
+            {
+              "numero": 10,
+              "nombre": "Una decisión por su hermana",
+              "duracion": "1h 10min",
+              "embedUrl": "https://cdn.vids.st/video213702/U3VyZWx5IFRvbW9ycm93LjIwMjU-.1x10.LAT.mp4"
+            },
+            {
+              "numero": 11,
+              "nombre": "Un nuevo escándalo",
+              "duracion": "1h 14min",
+              "embedUrl": "https://cdn.vids.st/video213704/U3VyZWx5IFRvbW9ycm93LjIwMjU-.1x11.LAT.mp4"
+            },
+            {
+              "numero": 12,
+              "nombre": "Una nueva separación",
+              "duracion": "1h 15min",
+              "embedUrl": "https://cdn.vids.st/video213706/U3VyZWx5IFRvbW9ycm93LjIwMjU-.1x12.LAT.mp4"
+            }
+          ]
+        }
+      ]
+    },
     {
       "titulo": "Trinity",
       "poster": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
