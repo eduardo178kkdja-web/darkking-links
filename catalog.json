@@ -6318,6 +6318,36 @@
   ],
   "series": [
     {
+      "titulo": "El Don",
+      "poster": "https://image.tmdb.org/t/p/w500/w3NxDgY72aQ8AphxUPGGH5rd2RV.jpg",
+      "rating": "2.0",
+      "anio": 2026,
+      "genero": "Drama",
+      "descripcion": "¿Qué puede llevar a la gloria a un equipo de béisbol de instituto en apuros?\n\nUn entrenador con el don de ver el potencial de cada jugador como si fuera un cromo.",
+      "creador": "Kim Tae-gyu, 함승훈",
+      "reparto": "Kim Woo-bin, 서은수, 차빈, 한시현, 서현우, 김원해, 양현민, Hyun Bong-sik, Lee Bong-ryun, 박진아, 박성현, 한태하",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2026,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "Un juego de fe",
+              "duracion": "1h 7min",
+              "embedUrl": "https://bysesukior.com/e/xrdo3wan1zdt"
+            },
+            {
+              "numero": 2,
+              "nombre": "El relevista",
+              "duracion": "1h 4min",
+              "embedUrl": "https://bysesukior.com/e/da28km3jfbpy"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "titulo": "Tal vez mañana",
       "poster": "https://image.tmdb.org/t/p/w500/jVNNZFiC4FwNOfV8O6SMWff2Bb.jpg",
       "rating": "7.8",
@@ -7392,6 +7422,12 @@
               "nombre": "Celos en la oficina",
               "duracion": "1h",
               "embedUrl": "https://cdn.vids.st/video210766/TmluZSB0byBTaXguMjAyNg-.1x04.LAT.mp4"
+            },
+            {
+              "numero": 5,
+              "nombre": "Atrapados en la bodega",
+              "duracion": "1 h 1min",
+              "embedUrl": "https://bysesukior.com/e/va4wxmv8uhru"
             }
           ]
         }
