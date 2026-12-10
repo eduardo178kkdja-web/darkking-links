@@ -1,6 +1,30 @@
 {
   "movies": [
     {
+      "titulo": "Slither: La plaga",
+      "poster": "https://image.tmdb.org/t/p/w500/e2opohPEyRwLyzbBJRoZ03neSKU.jpg",
+      "rating": "6.5",
+      "anio": 2006,
+      "duracion": "1h 35min",
+      "genero": "Terror, Ciencia ficción, Comedia",
+      "descripcion": "Wheelsy es un pueblo soñoliento de Estados Unidos, pintoresco y tranquilo. Sus simpáticos habitantes no meten las narices donde no les llaman. Pero por debajo de este bonito barniz se esconde algo sin nombre, malévolo, y ese algo crece. Nadie parece darse cuenta de que cada vez hay más avisos de animales de compañía perdidos ni que Grant Grant , uno de los ciudadanos más prósperos del pueblo, empieza a comportarse de un modo muy raro. Pero cuando el ganado aparece horriblemente mutilado y una joven desaparece, el sheriff Bill Pardy y sus hombres, con la ayuda de la esposa de Grant, Starla descubren la existencia de una fuerza oscura que asedia el pueblo.",
+      "director": "James Gunn",
+      "reparto": "Nathan Fillion, Michael Rooker, Elizabeth Banks, Gregg Henry, Tania Saulnier, Don Thompson, Brenda James, Jennifer Copping, Jenna Fischer, Haig Sutherland, William MacDonald, Iris Quinn",
+      "embedUrl": "https://bysetayico.com/e/eidneauc9to8/criaturas-rastreras-2006"
+    },
+    {
+      "titulo": "Tu madre, tu madre, tu madre",
+      "poster": "https://image.tmdb.org/t/p/w500/l7hlmt6L0CMURJjIU4MZfvvb2v0.jpg",
+      "rating": "6.6",
+      "anio": 2026,
+      "duracion": "1h 52min",
+      "genero": "Drama, Crimen, Suspense",
+      "descripcion": "Latif, un sicario profundamente religioso, lucha por equilibrar el trabajo, la fe y su papel como padre. Tras la muerte de su esposa, emprende un viaje desesperado por Houston para proteger a sus hijos, enfrentándose tanto a las fuerzas que lo acorralan como a las creencias que amenazan con desmoronarse en su interior.",
+      "director": "Bassam Tariq",
+      "reparto": "Mahershala Ali, John Cho, Giancarlo Esposito, Abubakr Ali, Laith Nakli, Adia, Jahleel Kamara, Tiffany Boone, Tramell Tillman, John Henry Ward, Alyssa Kim, Ashley P. Jones",
+      "embedUrl": "https://cdn.vids.st/video213791/WW91ciBNb3RoZXIgWW91ciBNb3RoZXIgWW91ciBNb3RoZXI-.LAT.mp4"
+    },
+    {
       "titulo": "Trust Me, I'm a Doctor",
       "poster": "https://image.tmdb.org/t/p/w500/gUJezWJqMeeTH6rH91j9lzUfwPH.jpg",
       "rating": "7.6",
