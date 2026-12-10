@@ -1,6 +1,102 @@
 {
   "movies": [
     {
+      "titulo": "La odisea",
+      "poster": "https://image.tmdb.org/t/p/w500/jSmDzN30iVBVEuHwnBAsUY9c7uB.jpg",
+      "rating": "4.0",
+      "anio": 2026,
+      "duracion": "1h 26min",
+      "genero": "Aventura, Fantasía, Acción",
+      "descripcion": "El rey Odiseo regresa por fin a casa tras diez años de intensos combates y derramamiento de sangre en la guerra de Troya. Pero su arduo viaje para volver junto a su amada está plagado de monstruos peligrosos y pruebas arriesgadas, más traicioneras de lo que jamás hubiera imaginado.  Versión del estudio The Asylum, compañía de cine famosa por hacer películas de bajo coste que imitan títulos grandes de Hollywood para estrenarse a la vez.",
+      "director": "Marcel Walz",
+      "reparto": "Myrom Kingery, Morgan Flanagan, Patrick Byrnes, Dominic Keating, Llana Barron, Jordan Iverach, Tony Wood, Ashton Rogers, Angelo Kern, Martin Richard Chappell",
+      "embedUrl": "https://bysedikamoum.com/e/ct39cdevn1b7/vip"
+    },
+    {
+      "titulo": "Kill",
+      "poster": "https://image.tmdb.org/t/p/w500/hcapGyLRiqo6uUJkBZRNlhJSDYl.jpg",
+      "rating": "5.3",
+      "anio": 2024,
+      "duracion": "1h 34min",
+      "genero": "Suspense, Terror, Drama",
+      "descripcion": "La historia se centra en tres hermanos y su violento padre que viven en un bosque remoto. Los hermanos intentan matar a su padre durante una expedición de caza, pero esto comienza un juego mortal del gato y el ratón.",
+      "director": "Rodger Griffiths",
+      "reparto": "Calum Ross, Daniel Portman, Brian Vernel, Paul Higgins, James Harkness, Joanne Thomson, Anita Vettesse",
+      "embedUrl": "https://bysetayico.com/e/s6tn3825ivx3/kill"
+    },
+    {
+      "titulo": "花漾少女杀人事件",
+      "poster": "https://image.tmdb.org/t/p/w500/vLTAgQJGfrYfoXgF9dgjoNOXCdq.jpg",
+      "rating": "6.3",
+      "anio": 2025,
+      "duracion": "1h 45min",
+      "genero": "Drama, Misterio",
+      "descripcion": "La patinadora artística Jiang lucha por salvar su carrera bajo la mirada despiadada de su madre y entrenador, Wang. En la pista, encuentra un espíritu afín en Zhong. Pero cuando Wang comienza a entrenar a Zhong, la tensión se acumula y la ambición de Jiang se convierte en una obsesión destructiva",
+      "director": "Jinghao Zhou",
+      "reparto": "张子枫, 马伊琍, 丁湘源, 李孝谦, 于之乐, Eva Du",
+      "embedUrl": "https://cdn.vids.st/video214116/R2lybCBvbiBFZGdlLjIwMjU-.LAT.mp4"
+    },
+    {
+      "titulo": "Death on the Border",
+      "poster": "https://image.tmdb.org/t/p/w500/vtWSe62cGrrijrf4k4GX0tTse0i.jpg",
+      "rating": "5.8",
+      "anio": 2023,
+      "duracion": "1h 35min",
+      "genero": "Crimen, Suspense",
+      "descripcion": "Dos mujeres decididas compiten para escapar de sus relaciones abusivas con un sucio detective en el fondo, decidido a llevar a las niñas traficadas sexualmente a través de la frontera mexicana",
+      "director": "Wendy Wilkins",
+      "reparto": "Shannon Elizabeth, Danny Trejo, Eric Roberts, Frank Whaley, Kiko Ellsworth, Wendy Wilkins, Jay Hieron, Dutch Johnson, Robin McDonald, Tomer Oz, William Guirola, Yuliana Sleme",
+      "embedUrl": "https://cdn.vids.st/video214102/RGVhdGggb24gdGhlIEJvcmRlci4yMDIz.LAT.mp4"
+    },
+    {
+      "titulo": "Días de agosto",
+      "poster": "https://image.tmdb.org/t/p/w500/uFgbJ2MdkYM7efgt8y2rvgoTJHh.jpg",
+      "rating": "4.0",
+      "anio": 2026,
+      "duracion": "",
+      "genero": "Drama, Romance, Suspense",
+      "descripcion": "Juan y Gabriela, una pareja de universitarios, planean disfrutar de un verano idílico en el chalé familiar en la costa. Sin embargo, sus planes se tuercen cuando Fernando, el padre de Juan, aparece sin previo aviso acompañado de Mónica, su joven pareja.",
+      "director": "Chema de la Peña",
+      "reparto": "Pau Simon, Berta Galo, Isaac Dos Santos, Roberto Álamo, Pilar Castro, Maggie Civantos",
+      "embedUrl": "https://cdn.vids.st/video214121/RMOtYXMgZGUgYWdvc3RvLjIwMjY-.CAST.mp4"
+    },
+    {
+      "titulo": "Permafrost",
+      "poster": "https://image.tmdb.org/t/p/w500/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
+      "rating": "",
+      "anio": 2026,
+      "duracion": "1h 45min",
+      "genero": "Drama, Comedia, Acción",
+      "descripcion": "Un virus mortal cae en las manos equivocadas y dos policías totalmente incompatibles deben trabajar en equipo para evitar un ataque durante la ceremonia de los Premios Nobel.",
+      "director": "Patrik Eklund",
+      "reparto": "Björn Gustafsson, Aliette Opheim, Bahador Foladi, Marie Richardson, Vera Vitali, Peter Eggers, Maria Lundqvist, Jimmy Lindström, Fredrik Hiller, Leo Razzak, Jonathan Sand, Ivar Vrijman",
+      "embedUrl": "https://cdn.vids.st/video214173/UGVybWFmcm9zdC4yMDI2.LAT.mp4"
+    },
+    {
+      "titulo": "Madre oscura",
+      "poster": "https://image.tmdb.org/t/p/w500/i9ErzjpaE6BOHajCvcKx9fycemT.jpg",
+      "rating": "6.0",
+      "anio": 2019,
+      "duracion": "1h 40min",
+      "genero": "Terror, Misterio, Suspense",
+      "descripcion": "Ben, un adolescente amargado por el divorcio de sus padres, pasa el verano con su padre en la costa para aprender a obedecer a los adultos. Sin embargo, el chico descubre que una bruja milenaria ha poseído a la vecina y pretende matarlo para que nadie averigüe lo que está sucediendo.",
+      "director": "Drew T. Pierce",
+      "reparto": "John-Paul Howard, Piper Curda, Jamison Jones, Azie Tesfai, Kevin Bigley, Gabriella Quezada, Amy Waller, Tug Coker, Richard Ellis, Blane Crockarell, Judah Abner Paul, Ja'layah Washington",
+      "embedUrl": "https://bysedikamoum.com/e/1n1to97z14mr"
+    },
+    {
+      "titulo": "The Gentleman Thief",
+      "poster": "https://image.tmdb.org/t/p/w500/zXgZAvcnivBwrAY8BpQpAthMc8H.jpg",
+      "rating": "5.7",
+      "anio": 2026,
+      "duracion": "1h 37min",
+      "genero": "Acción, Crimen, Suspense",
+      "descripcion": "Un ladrón maestro retirado debe proteger a su impulsivo hermano del desastre cuando el robo de un yate valorado en 100 millones de dólares se convierte en una peligrosa red de engaños. Viejos enemigos reaparecen a medida que aumenta el riesgo, obligándolo a usar todas sus artimañas para sobrevivir",
+      "director": "Randall Emmett",
+      "reparto": "John Travolta, Lukas Haas, Rebecca De Mornay, Danny Pardo, Beau Bommarito, Emily Skinner, Joel Cohen, Sam Asghari, Natali Yura, Quavo, DJ Khaled, MacKenzie Baker",
+      "embedUrl": "https://cdn.vids.st/video214118/VGhlIEdlbnRsZW1hbiBUaGllZi4yMDI2.LAT.mp4"
+    },
+    {
       "titulo": "Slither: La plaga",
       "poster": "https://image.tmdb.org/t/p/w500/e2opohPEyRwLyzbBJRoZ03neSKU.jpg",
       "rating": "6.5",
@@ -6341,6 +6437,156 @@
     }
   ],
   "series": [
+    {
+      "titulo": "Con tacto especial",
+      "poster": "https://image.tmdb.org/t/p/w500/6l0Hyufh0FiJMJ7zJntD2YnTfHA.jpg",
+      "rating": "8.1",
+      "anio": 2023,
+      "genero": "Drama, Comedia, Sci-Fi & Fantasy, Misterio",
+      "descripcion": "Ye-boon, un veterinario con poderes extrasensoriales, y Jang-yeol, una detective, investigan un misterio relacionado con un asesino en serie.",
+      "creador": "이남규, 김석윤",
+      "reparto": "한지민, 이민기, 수호, 주민경, 양재성, 박성연, 김희원, Jung Yi-rang, 조민국, 이승준, 박혁권, 박노식",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2023,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "El don de Ye-bun",
+              "duracion": "1h 7min",
+              "embedUrl": "https://cdn.vids.st/video214008/QmVoaW5kIFlvdXIgVG91Y2guMjAyMw-.1x01.LAT.mp4"
+            },
+            {
+              "numero": 2,
+              "nombre": "Una visión impactante",
+              "duracion": "1h 8min",
+              "embedUrl": "https://cdn.vids.st/video214011/QmVoaW5kIFlvdXIgVG91Y2guMjAyMw-.1x02.LAT.mp4"
+            },
+            {
+              "numero": 3,
+              "nombre": "Una peligrosa investigación",
+              "duracion": "1h 6min",
+              "embedUrl": "https://cdn.vids.st/video214013/QmVoaW5kIFlvdXIgVG91Y2guMjAyMw-.1x03.LAT.mp4"
+            },
+            {
+              "numero": 4,
+              "nombre": "¿Perdió sus poderes?",
+              "duracion": "1h 4min",
+              "embedUrl": "https://cdn.vids.st/video214015/QmVoaW5kIFlvdXIgVG91Y2guMjAyMw-.1x04.LAT.mp4"
+            },
+            {
+              "numero": 5,
+              "nombre": "Un caso de maltrato animal",
+              "duracion": "1h 5min",
+              "embedUrl": "https://bysetayico.com/e/d7qq5tkgxt63/con-tacto-especial-epi-5"
+            },
+            {
+              "numero": 6,
+              "nombre": "Una traición inesperada",
+              "duracion": "1h 4min",
+              "embedUrl": "https://cdn.vids.st/video214018/QmVoaW5kIFlvdXIgVG91Y2guMjAyMw-.1x06.LAT.mp4"
+            },
+            {
+              "numero": 7,
+              "nombre": "Una tragedia en Mujin",
+              "duracion": "1h 9min",
+              "embedUrl": "https://cdn.vids.st/video214020/QmVoaW5kIFlvdXIgVG91Y2guMjAyMw-.1x07.LAT.mp4"
+            },
+            {
+              "numero": 8,
+              "nombre": "La ceremonia chamánica",
+              "duracion": "1h 5min",
+              "embedUrl": "https://bysetayico.com/e/ci9h2ox3dsph/con-tacto-especial-epi-8"
+            },
+            {
+              "numero": 9,
+              "nombre": "Una buena acción sale mal",
+              "duracion": "1h 6min",
+              "embedUrl": "https://cdn.vids.st/video214023/QmVoaW5kIFlvdXIgVG91Y2guMjAyMw-.1x09.LAT.mp4"
+            },
+            {
+              "numero": 10,
+              "nombre": "Secretos del pasado",
+              "duracion": "1h 4min",
+              "embedUrl": "https://cdn.vids.st/video214025/QmVoaW5kIFlvdXIgVG91Y2guMjAyMw-.1x10.LAT.mp4"
+            },
+            {
+              "numero": 11,
+              "nombre": "La muerte de su madre",
+              "duracion": "1h 7min",
+              "embedUrl": "https://cdn.vids.st/video214027/QmVoaW5kIFlvdXIgVG91Y2guMjAyMw-.1x11.LAT.mp4"
+            },
+            {
+              "numero": 12,
+              "nombre": "La verdad sobre su pasado",
+              "duracion": "1h 6min",
+              "embedUrl": "https://cdn.vids.st/video214029/QmVoaW5kIFlvdXIgVG91Y2guMjAyMw-.1x12.LAT.mp4"
+            },
+            {
+              "numero": 13,
+              "nombre": "Una boda y un funeral",
+              "duracion": "1h 5min",
+              "embedUrl": "https://cdn.vids.st/video214031/QmVoaW5kIFlvdXIgVG91Y2guMjAyMw-.1x13.LAT.mp4"
+            },
+            {
+              "numero": 14,
+              "nombre": "Nuevas pistas del asesino",
+              "duracion": "1h 1min",
+              "embedUrl": "https://cdn.vids.st/video214034/QmVoaW5kIFlvdXIgVG91Y2guMjAyMw-.1x14.LAT.mp4"
+            },
+            {
+              "numero": 15,
+              "nombre": "La última víctima",
+              "duracion": "1h 5min",
+              "embedUrl": "https://cdn.vids.st/video214036/QmVoaW5kIFlvdXIgVG91Y2guMjAyMw-.1x15.LAT.mp4"
+            },
+            {
+              "numero": 16,
+              "nombre": "El comienzo de un nuevo futuro",
+              "duracion": "1h 11min",
+              "embedUrl": "https://cdn.vids.st/video214052/QmVoaW5kIFlvdXIgVG91Y2guMjAyMw-.1x16.LAT.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "NCIS: Nueva York",
+      "poster": "https://image.tmdb.org/t/p/w500/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
+      "rating": "5.9",
+      "anio": 2026,
+      "genero": "Crimen, Drama",
+      "descripcion": "El legendario agente del NCIS Sam Hanna regresa a la oficina local de su ciudad natal en Nueva York y se une a un agente rebelde para dirigir un nuevo equipo en misiones de alto riesgo destinadas a defender una de las ciudades y puertos más importantes del mundo.",
+      "creador": "R. Scott Gemmill, Laura Eichhorn, Byron Balasco, Eric Brown, Stevie Borbolla",
+      "reparto": "LL Cool J, Scott Caan, Jennifer Beals, Jacqueline Byers, Devin Druid, Shane Harper",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2026,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "Piloto",
+              "duracion": "43 min",
+              "embedUrl": "https://cdn.vids.st/video213933/TkNJUyBOZXcgWW9yay4yMDI2.1x01.LAT.mp4"
+            },
+            {
+              "numero": 2,
+              "nombre": "Negocio familiar",
+              "duracion": "40 min",
+              "embedUrl": "https://cdn.vids.st/video213936/TkNJUyBOZXcgWW9yay4yMDI2.1x02.LAT.mp4"
+            },
+            {
+              "numero": 3,
+              "nombre": "Carrusel",
+              "duracion": "41 min",
+              "embedUrl": "https://cdn.vids.st/video213939/TkNJUyBOZXcgWW9yay4yMDI2.1x03.LAT.mp4"
+            }
+          ]
+        }
+      ]
+    },
     {
       "titulo": "El Don",
       "poster": "https://image.tmdb.org/t/p/w500/w3NxDgY72aQ8AphxUPGGH5rd2RV.jpg",
