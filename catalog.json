@@ -1,6 +1,30 @@
 {
   "movies": [
     {
+      "titulo": "Bite",
+      "poster": "https://image.tmdb.org/t/p/w500/oHoqxVKgXUiz0gGQ23AZPPLgUXd.jpg",
+      "rating": "5.5",
+      "anio": 2015,
+      "duracion": "1h 30min",
+      "genero": "Terror",
+      "descripcion": "Justo antes de su boda, Casey y unos cuantos amigos se escapan a una isla para una divertida aventura. Un hombre de la zona les informa sobre un maravilloso lugar para nadar lejos de los turistas. Mientras las chicas se divierten bañándose, un insecto submarino pica a Casey. Ella empieza a sentirse lenta al volver a casa. Empiezan a aparecer ampollas de pus por su cuerpo y escucha voces. Entre su transformación física y la ansiedad por la boda, Casey sucumbe a su nuevo instinto y empieza a crear un nido que no solo esconde sus huevos, sino que empieza a alimentarse de otras personas.",
+      "director": "Chad Archibald",
+      "reparto": "Elma Begovic, Jordan Gray, Annette Wozniak, Denise Yuen, Tianna Nori, Caroline Palmer, MarieBeth Young, Lawrene Denkers, John Migliore, Sofia Stefou",
+      "embedUrl": "https://bysetayico.com/e/xwf59jclgin4/peliculabite-2015-1080p"
+    },
+    {
+      "titulo": "Digger",
+      "poster": "https://image.tmdb.org/t/p/w500/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
+      "rating": "7.5",
+      "anio": 2026,
+      "duracion": "2h 9min",
+      "genero": "Comedia, Drama, Ciencia ficción",
+      "descripcion": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
+      "director": "Alejandro González Iñárritu",
+      "reparto": "Tom Cruise, Riz Ahmed, John Goodman, Sandra Hüller, Michael Stuhlbarg, Jesse Plemons, Robert John Burke, Emma D'Arcy, Burn Gorman, Sophie Wilde, Danny Kirrane, Ross Hatt",
+      "embedUrl": "https://cdn.vids.st/video214113/RGlnZ2VyLjIwMjY-.LAT.mp4"
+    },
+    {
       "titulo": "Kill",
       "poster": "https://image.tmdb.org/t/p/w500/hcapGyLRiqo6uUJkBZRNlhJSDYl.jpg",
       "rating": "5.3",
@@ -7686,6 +7710,12 @@
               "nombre": "Atrapados en la bodega",
               "duracion": "1 h 1min",
               "embedUrl": "https://bysesukior.com/e/va4wxmv8uhru"
+            },
+            {
+              "numero": 6,
+              "nombre": "Rumores y una confesión",
+              "duracion": "1 h 1min",
+              "embedUrl": "https://cdn.vids.st/video214586/TmluZSB0byBTaXguMjAyNg-.1x06.LAT.mp4"
             }
           ]
         }
@@ -12433,6 +12463,18 @@
               "nombre": "Prueba de justicia",
               "duracion": "45 min",
               "embedUrl": "https://bysetayico.com/e/0dikcyqm0qs4/minami-abogada-epi-6"
+            },
+            {
+              "numero": 7,
+              "nombre": "La denuncia anónima",
+              "duracion": "45 min",
+              "embedUrl": "https://cdn.vids.st/video214580/RXh0cmFvcmRpbmFyeSBBdHRvcm5leSBNaW5hbWkuMjAyNg-.1x07.LAT.mp4"
+            },
+            {
+              "numero": 8,
+              "nombre": "Una defensa inesperada",
+              "duracion": "45 min",
+              "embedUrl": "https://cdn.vids.st/video214582/RXh0cmFvcmRpbmFyeSBBdHRvcm5leSBNaW5hbWkuMjAyNg-.1x08.LAT.mp4"
             }
           ]
         }
