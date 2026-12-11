@@ -1,6 +1,18 @@
 {
   "movies": [
     {
+      "titulo": "Virtuosas",
+      "poster": "https://image.tmdb.org/t/p/w500/v9wSMFf9Ysj40aHHUJ1VeLStZWn.jpg",
+      "rating": "7.0",
+      "anio": 2026,
+      "duracion": "1h 26min",
+      "genero": "Terror, Comedia, Misterio",
+      "descripcion": "Lo que comienza como un retiro VIP para que las mujeres alcancen la mejor versión de sí mismas, pronto se transforma en un viaje absurdo y peligroso.",
+      "director": "Cíntia Domit Bittar",
+      "reparto": "Bruna Linzmeyer, Maria Galant, Juliana Lourenção, Sarah Motta, Brisa Marques, Nenê Borges, Gabriel Godoy, Fernando Bispo, Henrique Dias",
+      "embedUrl": "https://cdn.vids.st/video214764/VmlydHVvc2FzLjIwMjY-.LAT.mp4"
+    },
+    {
       "titulo": "En nombre de otro",
       "poster": "https://image.tmdb.org/t/p/w500/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
       "rating": "10.0",
@@ -8700,6 +8712,12 @@
               "nombre": "Cielos grises",
               "duracion": "40 min",
               "embedUrl": "https://cdn.vids.st/video210232/Tm9jdHVybmUuMjAyNg-.1x07.LAT.mp4"
+            },
+            {
+              "numero": 8,
+              "nombre": "Infiltrada y sola",
+              "duracion": "44 min",
+              "embedUrl": "https://cdn.vids.st/video214768/Tm9jdHVybmUuMjAyNg-.1x08.LAT.mp4"
             }
           ]
         }
