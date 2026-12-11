@@ -1,6 +1,66 @@
 {
   "movies": [
     {
+      "titulo": "En nombre de otro",
+      "poster": "https://image.tmdb.org/t/p/w500/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
+      "rating": "10.0",
+      "anio": 2026,
+      "duracion": "2h 6min",
+      "genero": "Suspense, Crimen, Drama, Misterio",
+      "descripcion": "En la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas... o tres. Pero detrás de su confesión se esconde una pregunta más difícil de contestar: por qué ha decidido entregarse ahora y qué pretende con su confesión. A partir de ahí, su relato no tarda en vincularse a otro crimen que parecía cerrado, y cuya resolución escapa de toda lógica.",
+      "director": "Oriol Paulo",
+      "reparto": "Eduard Fernández, Mario Casas, Blanca Suárez, Nicolás Francella, Alexandra Jiménez, Blanca Parés, Javier Beltrán, Ana Wagener, Cristina Plazas, Antonio Buíl, Marta Bayarri, Paula Blanco",
+      "embedUrl": "https://cdn.vids.st/video214765/RW4gbm9tYnJlIGRlIG90cm8uMjAyNg-.CAST.mp4"
+    },
+    {
+      "titulo": "Ring: The Spiral",
+      "poster": "https://image.tmdb.org/t/p/w500/bRJwuJCkZZMsqzCyiM6frbDXljk.jpg",
+      "rating": "5.4",
+      "anio": 1998,
+      "duracion": "1h 37min",
+      "genero": "Fantasía, Terror, Misterio, Suspense",
+      "descripcion": "Adaptación de la novela de Kôji Suzuki.  El profesor Ryuji Takayama (el ex marido de Asakawa) ha muerto. Éste poseía extraños poderes de telepatía y premonición. En la investigación descubrirán que el profesor murió por un ataque al corazón producido por un tumor en la garganta. ¿Qué será lo que propaga el virus que provoca los mortales tumores?",
+      "director": "飯田譲治",
+      "reparto": "佐藤浩市, 中谷美紀, 佐伯日菜子, 鶴見辰吾, 小木茂光, 松重豊, 伴大介, Naoaki Manabe, 安達直人, Eri Kakurai, Ryûichi Sugahara, 矢田政伸",
+      "embedUrl": "https://cdn.vids.st/video214098/VGhlIFNwaXJhbC4xOTk4.LAT.mp4"
+    },
+    {
+      "titulo": "Siempre es Navidad",
+      "poster": "https://image.tmdb.org/t/p/w500/nwzlrlhq44OhTvsbvDk70hPvh5i.jpg",
+      "rating": "6.2",
+      "anio": 2018,
+      "duracion": "1h 30min",
+      "genero": "Película de TV, Romance",
+      "descripcion": "Sophie, una productora de televisión, comienza a trabajar en un reality show sobre Will, un hombre que celebra la Navidad cada día del año. Will no sólo es muy atractivo, sino que además cuenta con una madurez y un encanto arrollador, que no pasan desapercibidos para ella, tanto es así que se enamora perdidamente de él.",
+      "director": "Christie Will Wolf",
+      "reparto": "Chelsea Hobbs, Christopher Russell, Matthew Kevin Anderson, Jill Morrison, Ken Camroux-Taylor, Jeffrey C.R. Wallace, Donna Benedicto, Anesha Bailey, Lucia Walters, Robyn Bradley, Khamisa Wilsher",
+      "embedUrl": "https://cdn.vids.st/video214126/TXIuIDM2NS4yMDE4.LAT.mp4"
+    },
+    {
+      "titulo": "De Gaulle: Francia Libre - Parte 1",
+      "poster": "https://image.tmdb.org/t/p/w500/cbkCQWAKxA6XiAAOv5T9RfaZHhn.jpg",
+      "rating": "7.8",
+      "anio": 2026,
+      "duracion": "2h 40min",
+      "genero": "Historia, Drama, Bélica",
+      "descripcion": "Francia está ocupada por los nazis, pero un hombre se niega a rendirse. Sin tropas, sin país y movido por una convicción inquebrantable, el general De Gaulle intenta convencer al mundo de que la batalla por su país aún no ha terminado.",
+      "director": "Antonin Baudry",
+      "reparto": "Simon Abkarian, Simon Russell Beale, Florian Lesieur, Benoît Magimel, Mathieu Kassovitz, Loïc Corbery, Anamaria Vartolomei, Niels Schneider, Félix Kysyl, Karim Leklou, Tom Mison, Kacey Mottet Klein",
+      "embedUrl": "https://cdn.vids.st/video214123/TGEgQmF0YWlsbGUgZGUgR2F1bGxlIEzigJnDgmdlIGRlIGZlcg-.LAT.mp4"
+    },
+    {
+      "titulo": "DRAGN",
+      "poster": "https://image.tmdb.org/t/p/w500/sCfVHr5BUwwWETbaDJlEbYyUBrx.jpg",
+      "rating": "4.7",
+      "anio": 2026,
+      "duracion": "1h 31min",
+      "genero": "Ciencia ficción, Acción, Terror, Suspense",
+      "descripcion": "Durante un retiro de trabajo en equipo en un bosque remoto, un grupo de colegas se convierte involuntariamente en la presa de un dron sin escrúpulos controlado por inteligencia artificial.",
+      "director": "Peter Webber",
+      "reparto": "James Paxton, Lilly Krug, Carlos Bardem, Alice Pagani, Jadran Malkovich, Anna Rust, Franz Drameh, Klara Kalina Jordan, Alex Lane",
+      "embedUrl": "https://cdn.vids.st/video214111/RFJBR04uMjAyNg-.LAT.mp4"
+    },
+    {
       "titulo": "Bite",
       "poster": "https://image.tmdb.org/t/p/w500/oHoqxVKgXUiz0gGQ23AZPPLgUXd.jpg",
       "rating": "5.5",
@@ -14095,6 +14155,12 @@
               "nombre": "Tormenta inminente",
               "duracion": "34 min",
               "embedUrl": "https://cdn.vids.st/video210474/VHVsc2EgS2luZy4yMDIy.4x08.LAT.mp4"
+            },
+            {
+              "numero": 9,
+              "nombre": "Puesto en alerta",
+              "duracion": "42 min",
+              "embedUrl": "https://cdn.vids.st/video214752/VHVsc2EgS2luZy4yMDIy.4x09.LAT.mp4"
             }
           ]
         }
