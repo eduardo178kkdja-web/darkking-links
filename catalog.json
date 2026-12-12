@@ -1,6 +1,18 @@
 {
   "movies": [
     {
+      "titulo": "Un mal día",
+      "poster": "https://image.tmdb.org/t/p/w500/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
+      "rating": "6.4",
+      "anio": 2026,
+      "duracion": "1h 43min",
+      "genero": "Comedia",
+      "descripcion": "En esta comedia con Cameron Diaz, Joy, una madre soltera, lidia con uno de los peores y más locos días de su vida e intenta cumplir una pequeña promesa que le hizo a su hija.",
+      "director": "Jake Szymanski",
+      "reparto": "Cameron Diaz, Rhenzy Feliz, Danielle Brooks, Jessica Belkin, Ed O'Neill, John Higgins, Emma Pearson, Ben Schwartz, Ayden Mayeri, Rob Corddry, Mark Duplass, Retta",
+      "embedUrl": "https://cdn.vids.st/video214759/QmFkIERheS4yMDI2.LAT.mp4"
+    },
+    {
       "titulo": "Virtuosas",
       "poster": "https://image.tmdb.org/t/p/w500/v9wSMFf9Ysj40aHHUJ1VeLStZWn.jpg",
       "rating": "7.0",
