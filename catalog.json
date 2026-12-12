@@ -6522,6 +6522,138 @@
   ],
   "series": [
     {
+      "titulo": "Kill Jackie",
+      "poster": "https://image.tmdb.org/t/p/w500/r9ErGCz4UZqamF5u4kiEX4THsDd.jpg",
+      "rating": "6.9",
+      "anio": 2026,
+      "genero": "Drama, Crimen",
+      "descripcion": "Jackie Price ha vivido una vida de lujos y riqueza durante los últimos 20 años tras escapar de un peligroso pasado como traficante internacional de cocaína. Pero justo cuando la vida empieza a resultarle un poco aburrida, descubre que Los Siete Demonios, un grupo de los sicarios más temibles del mundo, han sido contratados para matarla.",
+      "creador": "Conor Keane",
+      "reparto": "Catherine Zeta-Jones, Daniel Ings, Sidse Babett Knudsen, Julian Rhind-Tutt, Raff Law, Christine Adams, Ron Perlman, Bill Paterson",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2026,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "Incendiar la casa",
+              "duracion": "44 min",
+              "embedUrl": "https://cdn.vids.st/video214848/S2lsbCBKYWNraWUuMjAyNg-.1x01.LAT.mp4"
+            },
+            {
+              "numero": 2,
+              "nombre": "Los invasores deben morir",
+              "duracion": "48 min",
+              "embedUrl": "https://cdn.vids.st/video214849/S2lsbCBKYWNraWUuMjAyNg-.1x02.LAT.mp4"
+            },
+            {
+              "numero": 3,
+              "nombre": "Se ha ido",
+              "duracion": "43 min",
+              "embedUrl": "https://cdn.vids.st/video214852/S2lsbCBKYWNraWUuMjAyNg-.1x03.LAT.mp4"
+            },
+            {
+              "numero": 4,
+              "nombre": "Cocaína Blues",
+              "duracion": "44 min",
+              "embedUrl": "https://cdn.vids.st/video214853/S2lsbCBKYWNraWUuMjAyNg-.1x04.LAT.mp4"
+            },
+            {
+              "numero": 5,
+              "nombre": "Ahí viene",
+              "duracion": "44 min",
+              "embedUrl": "https://cdn.vids.st/video214856/S2lsbCBKYWNraWUuMjAyNg-.1x05.LAT.mp4"
+            },
+            {
+              "numero": 6,
+              "nombre": "El diablo y yo",
+              "duracion": "47 min",
+              "embedUrl": "https://cdn.vids.st/video214858/S2lsbCBKYWNraWUuMjAyNg-.1x06.LAT.mp4"
+            },
+            {
+              "numero": 7,
+              "nombre": "Las mamás y los papás",
+              "duracion": "42 min",
+              "embedUrl": "https://cdn.vids.st/video214860/S2lsbCBKYWNraWUuMjAyNg-.1x07.LAT.mp4"
+            },
+            {
+              "numero": 8,
+              "nombre": "Viento de cambio",
+              "duracion": "45 min",
+              "embedUrl": "https://cdn.vids.st/video214864/S2lsbCBKYWNraWUuMjAyNg-.1x08.LAT.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "A paso lento e intenso",
+      "poster": "https://image.tmdb.org/t/p/w500/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+      "rating": "7.2",
+      "anio": 2026,
+      "genero": "Drama",
+      "descripcion": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
+      "creador": "노희경, 이윤정",
+      "reparto": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬, 나문희, 김정우",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2026,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "Érase una vez en Haju 1",
+              "duracion": "54 min",
+              "embedUrl": "https://cdn.vids.st/video214885/VGFudGFyYS4yMDI2.1x01.LAT.mp4"
+            },
+            {
+              "numero": 2,
+              "nombre": "Érase una vez en Haju 2",
+              "duracion": "45 min",
+              "embedUrl": "https://cdn.vids.st/video214888/VGFudGFyYS4yMDI2.1x02.LAT.mp4"
+            },
+            {
+              "numero": 3,
+              "nombre": "Érase una vez en Haju 3",
+              "duracion": "50 min",
+              "embedUrl": "https://cdn.vids.st/video214897/VGFudGFyYS4yMDI2.1x03.LAT.mp4"
+            },
+            {
+              "numero": 4,
+              "nombre": "Érase una vez en Haju 4",
+              "duracion": "50 min",
+              "embedUrl": "https://cdn.vids.st/video214901/VGFudGFyYS4yMDI2.1x04.LAT.mp4"
+            },
+            {
+              "numero": 5,
+              "nombre": "A los 12, adiós infancia 1",
+              "duracion": "50 min",
+              "embedUrl": "https://cdn.vids.st/video214904/VGFudGFyYS4yMDI2.1x05.LAT.mp4"
+            },
+            {
+              "numero": 6,
+              "nombre": "A los 12, adiós infancia 2",
+              "duracion": "55 min",
+              "embedUrl": "https://cdn.vids.st/video214908/VGFudGFyYS4yMDI2.1x06.LAT.mp4"
+            },
+            {
+              "numero": 7,
+              "nombre": "Levántate y sigue",
+              "duracion": "51 min",
+              "embedUrl": "https://cdn.vids.st/video214911/VGFudGFyYS4yMDI2.1x07.LAT.mp4"
+            },
+            {
+              "numero": 8,
+              "nombre": "A la casilla de salida",
+              "duracion": "52 min",
+              "embedUrl": "https://cdn.vids.st/video214916/VGFudGFyYS4yMDI2.1x08.LAT.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "titulo": "Con tacto especial",
       "poster": "https://image.tmdb.org/t/p/w500/6l0Hyufh0FiJMJ7zJntD2YnTfHA.jpg",
       "rating": "8.1",
