@@ -1,6 +1,18 @@
 {
   "movies": [
     {
+      "titulo": "Lazos Malditos",
+      "poster": "https://image.tmdb.org/t/p/w500/paryhRl64APzhImIGTkR2xDJPaL.jpg",
+      "rating": "5.5",
+      "anio": 2020,
+      "duracion": "1h 33min",
+      "genero": "Terror, Suspense, Drama",
+      "descripcion": "Durante una visita a la madre de su prometido, una mujer debe combatir una misteriosa y perversa maldición que intenta apoderarse de su hija.",
+      "director": "Domenico Emanuele de Feudis",
+      "reparto": "Mía Maestro, Riccardo Scamarcio, Giulia Patrignani, Mariella Lo Sardo, Raffaella D'Avella, Federica Rosellini, Sebastiano Filocamo",
+      "embedUrl": "https://bysedikamoum.com/e/a9n3x7v507ft"
+    },
+    {
       "titulo": "Un mal día",
       "poster": "https://image.tmdb.org/t/p/w500/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
       "rating": "6.4",
@@ -934,7 +946,7 @@
       "descripcion": "Tras la muerte de su padre, Jay Gardiner se sumerge en la costa central de California en busca de sus restos, pero es tragado por una ballena. Atrapado en su interior con solo una hora de oxígeno restante, Jay se da cuenta de que las lecciones que su padre le enseñó pueden ser la clave para escapar.",
       "director": "Brian Duffield",
       "reparto": "Austin Abrams, Josh Brolin, Elisabeth Shue, John Ortiz, Jane Levy, Emily Rudd, Kamy D. Bruder, Mark Meloro Jr., Sam Franich, Nicholas Gould, Laurel Lane Bowen, Sam Skolnik",
-      "embedUrl": "https://bysetayico.com/e/v5l0a6djiqvg/whalefall-2026"
+      "embedUrl": "https://bysedikamoum.com/e/37qjz62p6shv"
     },
     {
       "titulo": "Centella El Reno que Cambió la Navidad",
@@ -982,7 +994,7 @@
       "descripcion": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
       "director": "James Watkins",
       "reparto": "Tom Rhys Harries, Naomi Ackie, Eddie Marsan, Max Minghella, David Dencik, Francesca Corney, Ruby Sear, Wil Coban, Joshua James, Jake Curran, Nancy Carroll, Olivia-Mai Barrett",
-      "embedUrl": "https://bysetayico.com/e/qtff8d8ppz8k/clayface"
+      "embedUrl": "https://bysedikamoum.com/e/zg135ozp0o0d"
     },
     {
       "titulo": "Mickey: Solo en casa",
