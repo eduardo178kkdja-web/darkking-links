@@ -1,6 +1,18 @@
 {
   "movies": [
     {
+      "titulo": "Marvel's Doctor Doom vs. Avengers",
+      "poster": "https://image.tmdb.org/t/p/w500/8DBvNEIrieDpRiOJnHD7VIDgHIw.jpg",
+      "rating": "10.0",
+      "anio": 2026,
+      "duracion": "0h 10min",
+      "genero": "Animación, Acción, Ciencia ficción",
+      "descripcion": "Doctor Doom ha capturado a Reed, y los Cuatro Fantásticos están listos para defenderse. Con los Vengadores uniéndose a la batalla, ¿podrán rescatar a su amigo y detener a Doom antes de que sea demasiado tarde?",
+      "director": "",
+      "reparto": "",
+      "embedUrl": "https://cdn.vids.st/video215218/RG9jdG9yIERvb20gdnMuIEF2ZW5nZXJzLjIwMjY-.LAT.mp4"
+    },
+    {
       "titulo": "Lazos Malditos",
       "poster": "https://image.tmdb.org/t/p/w500/paryhRl64APzhImIGTkR2xDJPaL.jpg",
       "rating": "5.5",
