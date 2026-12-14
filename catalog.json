@@ -1,6 +1,30 @@
 {
   "movies": [
     {
+      "titulo": "The Gallerist",
+      "poster": "https://image.tmdb.org/t/p/w500/nUtibT5DJzOUOBbBHcVquRnmEqI.jpg",
+      "rating": "6.2",
+      "anio": 2026,
+      "duracion": "1h 34min",
+      "genero": "Comedia, Drama",
+      "descripcion": "Una galerista desesperada por triunfar hace pasar un cadáver por arte y convierte su exposición en una arriesgada apuesta por la fama.",
+      "director": "Cathy Yan",
+      "reparto": "Natalie Portman, Jenna Ortega, Catherine Zeta-Jones, Zach Galifianakis, Charli xcx, Sterling K. Brown, Daniel Brühl, Da'Vine Joy Randolph, يوسف كركور, Lucie Fleming, Ciaran Cresswell, Lexie Baker",
+      "embedUrl": "https://bysetayico.com/e/23beenw0a7oc/the-gallerist-2026"
+    },
+    {
+      "titulo": "Lockbox",
+      "poster": "https://image.tmdb.org/t/p/w500/mS8FN8YtpnzcOeKANWYVOMRRXow.jpg",
+      "rating": "6.3",
+      "anio": 2026,
+      "duracion": "1h 45min",
+      "genero": "Terror",
+      "descripcion": "Una mujer lo arriesga todo para proteger a su misterioso primo de una fuerza sobrenatural mortal que lo persigue.",
+      "director": "Daniel Stamm",
+      "reparto": "Carla Gugino, Lou Taylor Pucci, Katharine Isabelle, Roman Kinsella, Donald Sales, Jason McKinnon, Darcey Johnson, Lee Tichon, Jecca Beauchamp, Aedan Edwards, Jason William Day, Kenny Wood-Schatz",
+      "embedUrl": "https://cdn.vids.st/video216711/TG9ja2JveC4yMDI2.LAT.mp4"
+    },
+    {
       "titulo": "Bronca Navidad",
       "poster": "https://image.tmdb.org/t/p/w500/ftCr0HXk945B19kJw3fO2L9n8yI.jpg",
       "rating": "6.2",
@@ -6581,6 +6605,114 @@
     }
   ],
   "series": [
+    {
+      "titulo": "El asesinato de JonBenét Ramsey",
+      "poster": "https://image.tmdb.org/t/p/w500/bKS2r1QxG3X7rOK9btOEKQhKx8w.jpg",
+      "rating": "7.4",
+      "anio": 2026,
+      "genero": "Drama, Crimen",
+      "descripcion": "El asesinato de su hija sume a Patsy y John Ramsey en el duelo y el escrutinio público. Mientras, los errores, las disputas y el acoso mediático lastran la investigación.",
+      "creador": "Harrison Query, Tommy Wallach",
+      "reparto": "Melissa McCarthy, Clive Owen, Emily Mitchell, Garrett Hedlund, Alison Pill, Shea Whigham, Owen Teague, Clifton Collins Jr., Angus K. Caldwell, Jaime Ray Newman, Margo Martindale, ヒロ・カナガワ",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2026,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "La desaparición de JonBenét",
+              "duracion": "46 min",
+              "embedUrl": "https://cdn.vids.st/video215333/VGhlIE11cmRlciBvZiBKb25CZW7DqXQgUmFtc2V5LjIwMjY-.1x01.LAT.mp4"
+            },
+            {
+              "numero": 2,
+              "nombre": "Un crimen bajo los reflectores",
+              "duracion": "56 min",
+              "embedUrl": "https://bysetayico.com/e/iu154fod5puc/el-asesinato-de-jonbenét-ramsey-epi-2"
+            },
+            {
+              "numero": 3,
+              "nombre": "Los padres bajo sospecha",
+              "duracion": "54 min",
+              "embedUrl": "https://cdn.vids.st/video215358/VGhlIE11cmRlciBvZiBKb25CZW7DqXQgUmFtc2V5LjIwMjY-.1x03.LAT.mp4"
+            },
+            {
+              "numero": 4,
+              "nombre": "La teoría de la invasión doméstica",
+              "duracion": "53 min",
+              "embedUrl": "https://cdn.vids.st/video215331/VGhlIE11cmRlciBvZiBKb25CZW7DqXQgUmFtc2V5LjIwMjY-.1x04.LAT.mp4"
+            },
+            {
+              "numero": 5,
+              "nombre": "Un interrogatorio decisivo",
+              "duracion": "50 min",
+              "embedUrl": "https://cdn.vids.st/video215338/VGhlIE11cmRlciBvZiBKb25CZW7DqXQgUmFtc2V5LjIwMjY-.1x05.LAT.mp4"
+            },
+            {
+              "numero": 6,
+              "nombre": "El gran jurado y las consecuencias",
+              "duracion": "1h 13min",
+              "embedUrl": "https://cdn.vids.st/video215363/VGhlIE11cmRlciBvZiBKb25CZW7DqXQgUmFtc2V5LjIwMjY-.1x06.LAT.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Motín",
+      "poster": "https://image.tmdb.org/t/p/w500/yi2ED8VP41XabB860wr4JVXciAc.jpg",
+      "rating": "7.4",
+      "anio": 2026,
+      "genero": "Drama",
+      "descripcion": "En la nueva Polonia democrática de 1989, un preso veterano y un político en alza deben evitar una matanza en la prisión de Mroki, donde cuesta poner fin a las viejas costumbres.",
+      "creador": "",
+      "reparto": "Borys Szyc, Filip Pławiak, Anita Szepelska, Artur Kujawa, Ryszard Kakietek, Michał Pietrzak, Michał Felczak, Jacek Poniedziałek, Rafał Maćkowiak, Winicjusz Bartków",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2026,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "Mroki",
+              "duracion": "1 h 3 min",
+              "embedUrl": "https://cdn.vids.st/video213899/QnVudC4yMDI2.1x01.LAT.mp4"
+            },
+            {
+              "numero": 2,
+              "nombre": "Ajuste",
+              "duracion": "52 min",
+              "embedUrl": "https://cdn.vids.st/video213901/QnVudC4yMDI2.1x02.LAT.mp4"
+            },
+            {
+              "numero": 3,
+              "nombre": "Libertad",
+              "duracion": "53 min",
+              "embedUrl": "https://cdn.vids.st/video213904/QnVudC4yMDI2.1x03.LAT.mp4"
+            },
+            {
+              "numero": 4,
+              "nombre": "Lambada",
+              "duracion": "56 min",
+              "embedUrl": "https://cdn.vids.st/video213909/QnVudC4yMDI2.1x04.LAT.mp4"
+            },
+            {
+              "numero": 5,
+              "nombre": "Preparado",
+              "duracion": "44 min",
+              "embedUrl": "https://cdn.vids.st/video213913/QnVudC4yMDI2.1x05.LAT.mp4"
+            },
+            {
+              "numero": 6,
+              "nombre": "El informe",
+              "duracion": "54 min",
+              "embedUrl": "https://cdn.vids.st/video213918/QnVudC4yMDI2.1x06.LAT.mp4"
+            }
+          ]
+        }
+      ]
+    },
     {
       "titulo": "Kill Jackie",
       "poster": "https://image.tmdb.org/t/p/w500/r9ErGCz4UZqamF5u4kiEX4THsDd.jpg",
