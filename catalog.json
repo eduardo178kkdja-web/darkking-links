@@ -6606,6 +6606,72 @@
   ],
   "series": [
     {
+      "titulo": "Ciberestafadores",
+      "poster": "https://image.tmdb.org/t/p/w500/eBYFDIVNWHEchlLZ9R0bz90Culw.jpg",
+      "rating": "5.9",
+      "anio": 2026,
+      "genero": "Drama, Crimen",
+      "descripcion": "Cuando un joven «Raul» (como se conoce a los estafadores digitales que hacen ostentación de una vida de lujo) se lo juega todo con un nuevo fraude mucho más lucrativo, las reglas cambian. Para sacar adelante la operación, debe reunir a un grupo de ciberestafadores como él sin perder de vista a la policía ni al crimen organizado.",
+      "creador": "Kaique Alves, KondZilla",
+      "reparto": "Samuel Naor, Giovanna Cremonezi, Traplaudo, MC Chaverin, MC Drika, MC GP, Nath Fischer, Nilo, Bruno Gagliasso, Thais Lago, Larissa Nunes",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2026,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "No pasa nada",
+              "duracion": "1h 0min",
+              "embedUrl": "https://cdn.vids.st/video213724/UmF1bHMuMjAyNg-.1x01.LAT.mp4"
+            },
+            {
+              "numero": 2,
+              "nombre": "La teoría económica del crimen",
+              "duracion": "54min",
+              "embedUrl": "https://cdn.vids.st/video213726/UmF1bHMuMjAyNg-.1x02.LAT.mp4"
+            },
+            {
+              "numero": 3,
+              "nombre": "El que paga está dormido",
+              "duracion": "54min",
+              "embedUrl": "https://cdn.vids.st/video213730/UmF1bHMuMjAyNg-.1x03.LAT.mp4"
+            },
+            {
+              "numero": 4,
+              "nombre": "Un golpe detrás de otro",
+              "duracion": "51min",
+              "embedUrl": "https://cdn.vids.st/video213735/UmF1bHMuMjAyNg-.1x04.LAT.mp4"
+            },
+            {
+              "numero": 5,
+              "nombre": "Los 7 maestros del timo",
+              "duracion": "56min",
+              "embedUrl": "https://cdn.vids.st/video213746/UmF1bHMuMjAyNg-.1x05.LAT.mp4"
+            },
+            {
+              "numero": 6,
+              "nombre": "Noche de gala",
+              "duracion": "54min",
+              "embedUrl": "https://cdn.vids.st/video213754/UmF1bHMuMjAyNg-.1x06.LAT.mp4"
+            },
+            {
+              "numero": 7,
+              "nombre": "Nunca es suficiente",
+              "duracion": "56min",
+              "embedUrl": "https://cdn.vids.st/video213767/UmF1bHMuMjAyNg-.1x07.LAT.mp4"
+            },
+            {
+              "numero": 8,
+              "nombre": "Game Over",
+              "duracion": "56min",
+              "embedUrl": "https://cdn.vids.st/video213763/UmF1bHMuMjAyNg-.1x08.LAT.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "titulo": "El asesinato de JonBenét Ramsey",
       "poster": "https://image.tmdb.org/t/p/w500/bKS2r1QxG3X7rOK9btOEKQhKx8w.jpg",
       "rating": "7.4",
