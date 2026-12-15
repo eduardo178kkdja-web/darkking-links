@@ -1,6 +1,66 @@
 {
   "movies": [
     {
+      "titulo": "Else",
+      "poster": "https://image.tmdb.org/t/p/w500/8khqkOfg1DNlQeP6yRPUlEcy41f.jpg",
+      "rating": "6.6",
+      "anio": 2025,
+      "duracion": "1h 40min",
+      "genero": "Fantasía, Terror",
+      "descripcion": "Anx acaba de conocer a Cass cuando estalla un misterioso virus: en todas partes, los cuerpos de las personas se fusionan con objetos. Atrapados en su apartamento, la pareja debe enfrentarse a esta terrible amenaza",
+      "director": "Thibault Emin",
+      "reparto": "Matthieu Sampeur, Dan Cohen, Lika Minamoto, Toni d'Antonio, Edith Proust, Camille Deveyrinas, Cyril Benoît, Lauriane Chesnel, Théa De Boeck, Patricia Willerval, vassili schémann, Ibrahim Bakirov",
+      "embedUrl": "https://cdn.vids.st/video216867/RWxzZS4yMDI1.LAT.mp4"
+    },
+    {
+      "titulo": "Aftermath",
+      "poster": "https://image.tmdb.org/t/p/w500/4kJuWXa2fqT0fgdnzoB6ec6jA5t.jpg",
+      "rating": "6.2",
+      "anio": 2024,
+      "duracion": "1h 35min",
+      "genero": "Acción, Suspense",
+      "descripcion": "Un veterano de guerra que regresa, afectado por trastorno de estrés postraumático queda atrapado, sin saberlo, con su hermana adolescente en el puente Tobin Memorial de Boston mientras un grupo de ex militares revolucionarios fuertemente armados toma a todos como rehenes.",
+      "director": "Patrick Lussier",
+      "reparto": "Dylan Sprouse, Mason Gooding, Dichen Lachman, Megan Stott, Kevin Chapman, Will Lyman, Tanner Zagarino, Mark Irvingsen, Mark Pettograsso, Ashley Pynn, Shahjehan Khan, Jason Armani Martinez",
+      "embedUrl": "https://cdn.vids.st/video216850/QWZ0ZXJtYXRoLjIwMjQ-.LAT.mp4"
+    },
+    {
+      "titulo": "Scared Shitless",
+      "poster": "https://image.tmdb.org/t/p/w500/bTYCQcbitzUfBYVzq1eKGDNOgNS.jpg",
+      "rating": "5.5",
+      "anio": 2024,
+      "duracion": "1h 14min",
+      "genero": "Comedia, Terror",
+      "descripcion": "Un fontanero y su hijo germofóbico se ven obligados a ensuciarse las manos para salvar a los residentes de un edificio de apartamentos, cuando una criatura genéticamente modificada y sedienta de sangre escapa al sistema de plomería",
+      "director": "Vivieno Caldinelli",
+      "reparto": "Steven Ogg, Daniel Doheny, Chelsea Clark, Mark McKinney, Brynn Godenir, Marcia Bennett, Julian Richings, Lorna Wilson, Marty Adams, Donald Tripe, Tal Zimerman",
+      "embedUrl": "https://cdn.vids.st/video216855/U2NhcmVkIFNoaXRsZXNzLjIwMjQ-.LAT.mp4"
+    },
+    {
+      "titulo": "the eternal sunshine tour",
+      "poster": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
+      "rating": "8.5",
+      "anio": 2026,
+      "duracion": "1h 42min",
+      "genero": "Música",
+      "descripcion": "La gira Eternal Sunshine (2026) sigue una narrativa de cinco actos centrada en Peaches—el personaje que Ariana Grande interpreta en su era visual Brighter Days Ahead—quien intenta escapar de un pasado traumático mediante la eliminación de recuerdos, el renacimiento cósmico y la reconexión con su niño interior",
+      "director": "Christian Breslauer",
+      "reparto": "Ariana Grande, Taya Shawki, Darrion Gallegos, Amanda LaCount, Kassidy Bright, Jake Tribus, Simrin C. Player, Mark Ibanez, Christian Burse, Igor Faria, Roy Cho, Cory Graves",
+      "embedUrl": "https://cdn.vids.st/video216580/dGhlIGV0ZXJuYWwgc3Vuc2hpbmUgdG91ci4yMDI2.VOSE.mp4"
+    },
+    {
+      "titulo": "Atrapada en las vacaciones",
+      "poster": "https://image.tmdb.org/t/p/w500/snenScnyZmElBoco92lOuITgl2I.jpg",
+      "rating": "6.3",
+      "anio": 2026,
+      "duracion": "1h 47min",
+      "genero": "Romance, Comedia, Fantasía",
+      "descripcion": "Tras un monumental fracaso amoroso, una veinteañera sin rumbo fijo se ve atrapada en un bucle temporal que la obliga a vivir la misma Navidad en la cabaña de su familia una y otra vez hasta que descubra lo que realmente la hace feliz.",
+      "director": "Tiffany Paulsen",
+      "reparto": "Maddie Ziegler, Graham Phillips, Rob Lowe, Elias Kacavas, Patton Oswalt, Jackie Sandler, Gil Bellows, Andrea Anders, Christopher Shyer, Samer Salem, Luke Roessler, Milana Wan",
+      "embedUrl": "https://cdn.vids.st/video205099/SW4gYSBIb2xpZGF6ZS4yMDI2.LAT.mp4"
+    },
+    {
       "titulo": "The Gallerist",
       "poster": "https://image.tmdb.org/t/p/w500/nUtibT5DJzOUOBbBHcVquRnmEqI.jpg",
       "rating": "6.2",
@@ -8292,6 +8352,12 @@
               "nombre": "El dios de los saiyajin",
               "duracion": "23 min",
               "embedUrl": "https://bysetayico.com/e/or5qejq11222/dragón-ball-super-beerus-epi-4"
+            },
+            {
+              "numero": 5,
+              "nombre": "Goku contra Beerus",
+              "duracion": "22 min",
+              "embedUrl": "https://cdn.vids.st/video214264/RHJhZ29uIEJhbGwgU3VwZXIgQmVlcnVzLjIwMjY-.1x05.LAT.mp4"
             }
           ]
         }
