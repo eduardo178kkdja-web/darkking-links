@@ -1,6 +1,90 @@
 {
   "movies": [
     {
+      "titulo": "El último mono",
+      "poster": "https://image.tmdb.org/t/p/w500/603Zy2koCMNoRhmVac95awhMF3J.jpg",
+      "rating": "6.3",
+      "anio": 2026,
+      "duracion": "1h 25min",
+      "genero": "Comedia, Romance",
+      "descripcion": "Alejandro, un gurú de la seducción que triunfa en Internet, asume el reto ante sus seguidores de conquistar en tres días a Mariela, comediante feminista y su máxima rival en las redes.",
+      "director": "Joaquín Mazón",
+      "reparto": "Juan Dávila, Susana Abaitua, Conchi Albiñana Espejo, Óscar Lasarte, Jany Collado, Paula García Sabio, Beth Cohen",
+      "embedUrl": "https://cdn.vids.st/video216577/RWwgw7psdGltbyBtb25vLjIwMjY-.CAST.mp4"
+    },
+    {
+      "titulo": "Yo soy Rocky",
+      "poster": "https://image.tmdb.org/t/p/w500/e4hlLl4bbuWyqsjp7EunRcqDkRm.jpg",
+      "rating": "8.3",
+      "anio": 2026,
+      "duracion": "2h 8min",
+      "genero": "Drama, Historia",
+      "descripcion": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.",
+      "director": "Peter Farrelly",
+      "reparto": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne, Toby Kebbell, Jay Duplass, Tracy Letts, Matt Dillon, Stephan James, Kiki Seto, Robert Morgan, Saul Stein, Trevor St. John",
+      "embedUrl": "https://cdn.vids.st/video217111/SSBQbGF5IFJvY2t5LjIwMjY-.LAT.mp4"
+    },
+    {
+      "titulo": "Hive",
+      "poster": "https://image.tmdb.org/t/p/w500/iYJuTzFn0cIx6Ugt6wJnZwwEZln.jpg",
+      "rating": "4.6",
+      "anio": 2026,
+      "duracion": "1h 31min",
+      "genero": "Terror, Suspense",
+      "descripcion": "Una adolescente estricta y ansiosa pierde al niño que cuida y debe enfrentarse a una fuerza siniestra que se esconde entre los niños del parque. Mientras su mundo se desmorona y pierde el contacto con la realidad, deberá ser más astuta que nadie en un mundo donde nada es lo que parece para sobrevivir",
+      "director": "Felipe Vargas",
+      "reparto": "Xochitl Gomez, Aaron Dominguez, Jenny le Roux, Kelly Chandrapaul, Tanya van Graan, Thulani Nzonzo, Victoria Firsova, Zenobia Kloppers",
+      "embedUrl": "https://cdn.vids.st/video216887/SGl2ZS4yMDI2.LAT.mp4"
+    },
+    {
+      "titulo": "El unico carterista vivo de Nueva York",
+      "poster": "https://image.tmdb.org/t/p/w500/8Ah853G7ofCoEnIj9qVwHzhWYzk.jpg",
+      "rating": "7.5",
+      "anio": 2026,
+      "duracion": "1h 28min",
+      "genero": "Crimen, Drama, Suspense",
+      "descripcion": "Harry Lehman es un carterista entrado en años que ejerce su oficio con resultados cada vez más escasos en una Nueva York que ha cambiado drásticamente. Las carteras repletas de efectivo han dado paso a tarjetas de crédito fáciles de cancelar, y Harry lucha por llegar a fin de mes mientras cuida a su esposa discapacitada, Rosie. Cuando, sin saberlo, roba y vende una valiosa memoria USB, Harry se ve envuelto en una carrera contrarreloj para devolver el botín o enfrentarse a la furia de una vengativa familia criminal.",
+      "director": "Noah Segan",
+      "reparto": "John Turturro, Will Price, Steve Buscemi, Giancarlo Esposito, Jamie Lee Curtis, Tatiana Maslany, Karina Arroyave, Victoria Moroles, Delaney Grace Coyle, Rob Brown, Echaka Agba, Ethan Herschenfeld",
+      "embedUrl": "https://cdn.vids.st/video218028/VGhlIE9ubHkgTGl2aW5nIFBpY2twb2NrZXQgaW4gTmV3IFlvcms-.VOSE.mp4"
+    },
+    {
+      "titulo": "Paper Tiger. Negocios de familia",
+      "poster": "https://image.tmdb.org/t/p/w500/z5R6J4a1OPuXcB0bIASyikJocNb.jpg",
+      "rating": "7.0",
+      "anio": 2026,
+      "duracion": "1h 55min",
+      "genero": "Crimen, Drama, Suspense",
+      "descripcion": "Dos hermanos se ven envueltos en un plan que resulta ser demasiado bueno para ser verdad. Mientras intentan desenvolverse en el peligroso mundo de la mafia rusa, los lazos familiares comienzan a resquebrajarse, con consecuencias que cambiarán sus vidas.",
+      "director": "James Gray",
+      "reparto": "Adam Driver, Miles Teller, Scarlett Johansson, Gavin Goudey, Roman Engel, Cindy Katz, Yavor Vesselinov, Victor Ptak, Dimiter D. Marinov, Raphael Corkhill, Roman Blat, Patrick Murney",
+      "embedUrl": "https://cdn.vids.st/video218026/UGFwZXIgVGlnZXIuMjAyNg-.VOSE.mp4"
+    },
+    {
+      "titulo": "Hershey",
+      "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+      "rating": "8.9",
+      "anio": 2026,
+      "duracion": "1h 50min",
+      "genero": "Drama, Historia, Romance",
+      "descripcion": "Basado en la vida de Milton Hershey, fundador de la icónica compañía de chocolate Hershey.",
+      "director": "Mark Waters",
+      "reparto": "Finn Wittrock, Alexandra Daddario, Alan Ruck, Richard Kind, David Costabile, James Kelly, Michael Milligan, Daniel David Stewart, Joel Brady, Francesca Faridany, Dina Spybey-Waters, John Hans Tester",
+      "embedUrl": "https://cdn.vids.st/video218132/SGVyc2hleS4yMDI2.VOSE.mp4"
+    },
+    {
+      "titulo": "Escondida en mi cabeza",
+      "poster": "https://image.tmdb.org/t/p/w500/bkiAtGRwXhqa0EKmBYrkbx94Rzw.jpg",
+      "rating": "7.5",
+      "anio": 2026,
+      "duracion": "1h 39min",
+      "genero": "Comedia",
+      "descripcion": "¿Quién no perdió nunca las llaves, el teléfono o la contraseña que podría hacerlo multimillonario? Tras despertar de un coma de catorce años, el encantador pero inmaduro Erni descubre que la alocada inversión en Bitcoins que hizo la noche de su accidente hoy vale una fortuna, pero para salvar a su madre de las deudas deberá indagar en su pasado para recordar la clave y terminar encontrándose a sí mismo.",
+      "director": "Lucas Vivo García Lagos",
+      "reparto": "Nicolás Furtado, Agustina Suásquita, Alejandra Flechner, Louta, Iair Said, Mike Chouhy, Charo López, Maximiliano de la Cruz, Joaquin Levinton",
+      "embedUrl": "https://cdn.vids.st/video214761/RXNjb25kaWRhIGVuIG1pIGNhYmV6YS4yMDI2.LAT.mp4"
+    },
+    {
       "titulo": "Else",
       "poster": "https://image.tmdb.org/t/p/w500/8khqkOfg1DNlQeP6yRPUlEcy41f.jpg",
       "rating": "6.6",
