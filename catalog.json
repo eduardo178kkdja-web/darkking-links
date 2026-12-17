@@ -1,6 +1,18 @@
 {
   "movies": [
     {
+      "titulo": "Vengadores: Doomsday",
+      "poster": "https://image.tmdb.org/t/p/w500/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "rating": "7.0",
+      "anio": 2026,
+      "duracion": "2h 45min",
+      "genero": "Ciencia ficción, Acción, Aventura",
+      "descripcion": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+      "director": "Joe Russo",
+      "reparto": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu",
+      "embedUrl": "https://cdn.vids.st/video219290/QXZlbmdlcnMgRG9vbXNkYXkuMjAyNg-.g.VOSE.mp4"
+    },
+    {
       "titulo": "El último mono",
       "poster": "https://image.tmdb.org/t/p/w500/603Zy2koCMNoRhmVac95awhMF3J.jpg",
       "rating": "6.3",
@@ -70,7 +82,7 @@
       "descripcion": "Basado en la vida de Milton Hershey, fundador de la icónica compañía de chocolate Hershey.",
       "director": "Mark Waters",
       "reparto": "Finn Wittrock, Alexandra Daddario, Alan Ruck, Richard Kind, David Costabile, James Kelly, Michael Milligan, Daniel David Stewart, Joel Brady, Francesca Faridany, Dina Spybey-Waters, John Hans Tester",
-      "embedUrl": "https://cdn.vids.st/video218132/SGVyc2hleS4yMDI2.VOSE.mp4"
+      "embedUrl": "https://cdn.vids.st/video218887/SGVyc2hleS4yMDI2.VOSE.mp4"
     },
     {
       "titulo": "Escondida en mi cabeza",
