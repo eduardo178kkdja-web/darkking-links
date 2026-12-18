@@ -1,6 +1,78 @@
 {
   "movies": [
     {
+      "titulo": "Felicidades",
+      "poster": "https://image.tmdb.org/t/p/w500/rbZHQQ0FBpBZjSLeyWpHnGaZGgb.jpg",
+      "rating": "",
+      "anio": 2026,
+      "duracion": "1h 26min",
+      "genero": "Comedia",
+      "descripcion": "Un marido intenta evitar una crisis de pareja organizando una celebración especial de cumpleaños para su esposa. Lo que debería ser una noche perfecta se convierte en caos con la llegada de una vidente. Los invitados quedan atrapados en sus propias mentiras dentro de una casa que parece tener vida propia",
+      "director": "Álex de la Iglesia",
+      "reparto": "Adrián Suar, Griselda Siciliani, Benjamín Vicuña, Violeta Urtizberea, Mike Amigorena, Martín Garabal, Mónica Raiola, Diego Capusotto",
+      "embedUrl": "https://cdn.vids.st/video220566/RmVsaWNpZGFkZXMuMjAyNg-.LAT.mp4"
+    },
+    {
+      "titulo": "El crucero de los ladrones",
+      "poster": "https://image.tmdb.org/t/p/w500/2vODsBIz3bNp6kMaBQJDVEDM9D.jpg",
+      "rating": "2.1",
+      "anio": 2026,
+      "duracion": "1h 52m",
+      "genero": "Acción, Drama",
+      "descripcion": "En un crucero, una corona de valor incalculable se convierte en el eje central de un peligroso juego de engaños, trasfondo del mayor atraco jamás visto en el mar.",
+      "director": "Ajay Singh",
+      "reparto": "Yami Gautam Dhar, Sunny Kaushal, Shreya Chaudhary, Sharad Kelkar, Indraneil Sengupta, Shruti Pandey, Mark Bennington, Dhanisha Bhavsar, Alex Reece",
+      "embedUrl": "https://cdn.vids.st/video220245/Q2hvciBOaWthbCBLZSBCaGFnYSAyLjIwMjY-.LAT.mp4"
+    },
+    {
+      "titulo": "Love Language",
+      "poster": "https://image.tmdb.org/t/p/w500/sCQde3BSMpDgA1qpE0zzboFdwl0.jpg",
+      "rating": "7.5",
+      "anio": 2026,
+      "duracion": "1h 44min",
+      "genero": "Romance, Comedia",
+      "descripcion": "Después de un compromiso fallido, una mujer descubre un talento para escribir votos matrimoniales, pero su creciente éxito y su nuevo romance se complican cuando la contratan para escribir votos para la boda de su antiguo amor universitario",
+      "director": "Joey Power",
+      "reparto": "Chloë Grace Moretz, Anthony Ramos, Manny Jacinto, Isabel May, Lukas Gage, Billie Lourd, Chloe Fineman, Bobbi Althoff, Morgan Jay, Dan Perrault, Zach Zucker, Marchánt Davis",
+      "embedUrl": "https://cdn.vids.st/video220382/TG92ZSBMYW5ndWFnZS4yMDI2.LAT.mp4"
+    },
+    {
+      "titulo": "Dulce Destino",
+      "poster": "https://image.tmdb.org/t/p/w500/aLAQ44kOXhO6wVDCLJQUR3YTkeI.jpg",
+      "rating": "7.6",
+      "anio": 2026,
+      "duracion": "1h 37min",
+      "genero": "Drama",
+      "descripcion": "Lenore es una mujer felizmente casada que ha encontrado seguridad en su trabajo como contable en una gran empresa. Pero cuando a los 55 años no consigue el ascenso que esperaba, decide que es hora de hacer algo que siempre ha querido hacer: abrir su propia panadería, donde encuentra la verdadera felicidad.",
+      "director": "Tasha Smith",
+      "reparto": "Taraji P. Henson, Joey Bada$$, Aunjanue Ellis-Taylor, Russell Hornsby, Tasha Smith, DeVon Franklin, Alexis Louder, Semaj Prather, Arischa Conner, Angela Davis, Caroline Avery Granger, Darryl W. Handy",
+      "embedUrl": "https://cdn.vids.st/video219303/R2l2ZSBNZSBTb21lIFN1Z2FoLjIwMjY-.LAT.mp4"
+    },
+    {
+      "titulo": "Operación Teherán",
+      "poster": "https://image.tmdb.org/t/p/w500/5uB1PWP3QHEcgMXKChsaYmtTUkQ.jpg",
+      "rating": "5.7",
+      "anio": 2026,
+      "duracion": "2h 22min",
+      "genero": "Acción, Suspense",
+      "descripcion": "Tras el final de la guerra en Afganistán, un grupo de exoperadores de la CIA se han quedado marcados por la violencia, el abandono y la culpa. Sin patria ni propósitos a corto plazo, aceptan una última misión y viajan a Teherán para llevar a cabo un golpe arriesgado e ilegal que podría ser su opción para perdonarse a sí mismos o para acabar del todo. Mientras el pasado los persigue y la desconfianza entre ellos va en aumento, la operación se transforma en una prueba moral en la que tendrán que decidir si ser soldados obedientes o son hombres dispuestos a recuperar el control de sus vidas.",
+      "director": "Guy Moshe",
+      "reparto": "Zachary Levi, Liam Neeson, Wes Chatham, Titus Welliver, Navid Negahban, Annet Mahendru, Grant Harvey, Augusto Aguilera, Numan Acar, Elnaaz Norouzi, Oliver Trevena, Quincy Isaiah",
+      "embedUrl": "https://cdn.vids.st/video220386/VGhlIEZpeC4yMDI2.LAT.mp4"
+    },
+    {
+      "titulo": "The Dark and the Wicked",
+      "poster": "https://image.tmdb.org/t/p/w500/rGDJZzWMJpjz1d7xjcbLhilkX3H.jpg",
+      "rating": "6.1",
+      "anio": 2020,
+      "duracion": "1h 34min",
+      "genero": "Terror",
+      "descripcion": "Sigue los pasos de dos hermanos que regresan a la granja de su familia para esperar a la inevitable muerte de su padre. Lo que en un principio parece ser un ritual ancestral relacionado con la pérdida y el recuerdo acaba convirtiéndose en algo muy distinto.",
+      "director": "Bryan Bertino",
+      "reparto": "Marin Ireland, Michael Abbott Jr., Xander Berkeley, Lynn Andrews, Julie Oliver-Touchstone, Tom Nowicki, Ella Ballentine, Michael Zagst, Mel Cowan, Mindy Raymond, Chris Doubek",
+      "embedUrl": "https://cdn.vids.st/video220576/VGhlIERhcmsgYW5kIHRoZSBXaWNrZWQuMjAyMA-.LAT.mp4"
+    },
+    {
       "titulo": "Haps",
       "poster": "https://image.tmdb.org/t/p/w500/trTuHiOaBa6uWiDnCoO8OtkK7kH.jpg",
       "rating": "6.6",
@@ -6810,6 +6882,36 @@
   ],
   "series": [
     {
+      "titulo": "Frisco King",
+      "poster": "https://image.tmdb.org/t/p/w500/os92rN7yuta5okrQGldDIfWDJHk.jpg",
+      "rating": "10.0",
+      "anio": 2026,
+      "genero": "Crimen, Drama, Comedia",
+      "descripcion": "El gángster de Nueva Orleans Russell Lee Washington Jr. aterriza en Frisco, Texas, donde transforma pequeños emprendimientos en grandes negocios, con la ayuda de un ambicioso protegido, un conductor leal y una creciente red de socios excéntricos",
+      "creador": "Taylor Sheridan",
+      "reparto": "Samuel L. Jackson, Asa Germann, Kai Caster, Lilah Pate, Savanna Gann",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2026,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "La vida tiene dientes",
+              "duracion": "44 min",
+              "embedUrl": "https://cdn.vids.st/video220545/RnJpc2NvIEtpbmcuMjAyNg-.1x01.LAT.mp4"
+            },
+            {
+              "numero": 2,
+              "nombre": "Para recibir hay que dar",
+              "duracion": "38 min",
+              "embedUrl": "https://cdn.vids.st/video220546/RnJpc2NvIEtpbmcuMjAyNg-.1x02.LAT.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "titulo": "Ciberestafadores",
       "poster": "https://image.tmdb.org/t/p/w500/eBYFDIVNWHEchlLZ9R0bz90Culw.jpg",
       "rating": "5.9",
@@ -8532,6 +8634,12 @@
               "nombre": "Goku contra Beerus",
               "duracion": "22 min",
               "embedUrl": "https://cdn.vids.st/video214264/RHJhZ29uIEJhbGwgU3VwZXIgQmVlcnVzLjIwMjY-.1x05.LAT.mp4"
+            },
+            {
+              "numero": 6,
+              "nombre": "La Batalla de los Dioses",
+              "duracion": "23 min",
+              "embedUrl": "https://cdn.vids.st/video220082/RHJhZ29uIEJhbGwgU3VwZXIgQmVlcnVzLjIwMjY-.1x06.LAT.mp4"
             }
           ]
         }
@@ -9348,6 +9456,12 @@
               "nombre": "Infiltrada y sola",
               "duracion": "44 min",
               "embedUrl": "https://cdn.vids.st/video214768/Tm9jdHVybmUuMjAyNg-.1x08.LAT.mp4"
+            },
+            {
+              "numero": 9,
+              "nombre": "Reunión",
+              "duracion": "42 min",
+              "embedUrl": "https://cdn.vids.st/video220360/Tm9jdHVybmUuMjAyNg-.1x09.LAT.mp4"
             }
           ]
         }
@@ -14809,6 +14923,12 @@
               "nombre": "Puesto en alerta",
               "duracion": "42 min",
               "embedUrl": "https://cdn.vids.st/video214752/VHVsc2EgS2luZy4yMDIy.4x09.LAT.mp4"
+            },
+            {
+              "numero": 10,
+              "nombre": "Entrevista de salida",
+              "duracion": "41 min",
+              "embedUrl": "https://cdn.vids.st/video220563/VHVsc2EgS2luZy4yMDIy.4x10.LAT.mp4"
             }
           ]
         }
