@@ -1,6 +1,54 @@
 {
   "movies": [
     {
+      "titulo": "Haps",
+      "poster": "https://image.tmdb.org/t/p/w500/trTuHiOaBa6uWiDnCoO8OtkK7kH.jpg",
+      "rating": "6.6",
+      "anio": 2025,
+      "duracion": "2h 8min",
+      "genero": "Drama, Crimen",
+      "descripcion": "Alexander Rothstein, un joven aparentemente inocente, acaba en prisión por tráfico de drogas. Con su novia Julia embarazada y un futuro hijo al que mantener, necesita conseguir dinero desesperadamente. Compartir celda con el peligroso Viktor y el inestable Khalil complica aún más su situación. En busca de una salida, se alía con Mazlum, un poderoso mafioso kurdo conocido como «el Holandés», y con su antiguo amigo Cem. Juntos crean una organización criminal que extiende sus redes más allá de la prisión. Sin embargo, Alex pronto se ve atrapado en una peligrosa trama de intrigas y traiciones que lo obligará a elegir entre convertirse en víctima o transformarse en un monstruo.",
+      "director": "Ekrem Engizek",
+      "reparto": "Constantin von Jascheroff, Kais Setti, Amir Israil Aschenberg, Cem Öztabakci, Xenia Assenza, Anna Stieblich, Prince Kuhlmann, Leonard Kunz, Michael Lott, Johannes Kienast, Micky Jukovic, Milton Welsh",
+      "embedUrl": "https://cdn.vids.st/video205647/SGFwcyBDcmltZSBEb2Vzbid0IFBheS4yMDI1.VOSE.mp4"
+    },
+    {
+      "titulo": "Boiuna: La leyenda del Amazonas",
+      "poster": "https://image.tmdb.org/t/p/w500/hClFn5adaXOgmxrZyxixoKiBHEZ.jpg",
+      "rating": "6.0",
+      "anio": 2026,
+      "duracion": "1h 44min",
+      "genero": "Aventura, Terror, Suspense",
+      "descripcion": "Un equipo de médicos se embarca en una misión local en la selva amazónica, pero pronto queda claro que no todo el mundo, ni todo, está contento de verlos. Su repentina aparición llama la atención de un depredador animal, el «Boiúna».",
+      "director": "Mike P. Nelson",
+      "reparto": "Kiana Madeira, Jessica Rothe, Will Close, Juan Pablo Shuk, Logan Marshall-Green, Jaime Newball, Jackson Bews, Tonfy Andoque, Andres Paier, Victor Bustos, Sergio Herrera, Mateo Moreno",
+      "embedUrl": "https://cdn.vids.st/video220033/QmV3YXJlIEJvacO6bmEuMjAyNg-.LAT.mp4"
+    },
+    {
+      "titulo": "Dune: Parte tres",
+      "poster": "https://image.tmdb.org/t/p/w500/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+      "rating": "7.2",
+      "anio": 2026,
+      "duracion": "2h 30min",
+      "genero": "Ciencia ficción, Aventura",
+      "descripcion": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+      "director": "Denis Villeneuve",
+      "reparto": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach de Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, Nakoa-Wolf Momoa, Ida Brooke",
+      "embedUrl": "https://cdn.vids.st/video220040/RHVuZSBQYXJ0IFRocmVlLjIwMjY-.d.VOSE.mp4"
+    },
+    {
+      "titulo": "El gato con sombrero",
+      "poster": "https://image.tmdb.org/t/p/w500/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
+      "rating": "7.3",
+      "anio": 2026,
+      "duracion": "1h 48min",
+      "genero": "Animación, Fantasía, Aventura, Familia, Comedia",
+      "descripcion": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
+      "director": "Erica Rivinoja",
+      "reparto": "Bill Hader, Xochitl Gomez, Tiago Martinez, Matt Berry, Quinta Brunson, Bowen Yang, America Ferrera, Paula Pell, Tituss Burgess, Giancarlo Esposito, Ryan Gaffney, Asha Marie",
+      "embedUrl": "https://cdn.vids.st/video220220/VGhlIENhdCBpbiB0aGUgSGF0LjIwMjY-.LAT.mp4"
+    },
+    {
       "titulo": "Vengadores: Doomsday",
       "poster": "https://image.tmdb.org/t/p/w500/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
       "rating": "7.0",
@@ -2173,7 +2221,7 @@
       "embedUrl": "https://bysedikamoum.com/e/7ldebvquw6a8/apocalipsis-z-nuevo-mundo"
     },
     {
-      "titulo": "ネバーアフターダーク",
+      "titulo": "Never After Dark",
       "poster": "https://image.tmdb.org/t/p/w500/4rDgzOCBREeTaqZvTeFtEcnrju8.jpg",
       "rating": "7.4",
       "anio": 2026,
@@ -2182,7 +2230,7 @@
       "descripcion": "Una médium itinerante que ayuda a almas perdidas a cruzar al más allá se encuentra con una entidad poderosa en una casa remota. Al investigar sus orígenes, descubre oscuros secretos y enfrenta una amenaza mortal inesperada.",
       "director": "Dave Boyle",
       "reparto": "穂志もえか, 稲垣来泉, 賀来賢人, Tae Kimura, 吉岡睦雄, 正名僕蔵",
-      "embedUrl": "https://bysedikamoum.com/e/hzc13cegy70m/never-after-dark-2026"
+      "embedUrl": "https://cdn.vids.st/video220045/TmV2ZXIgQWZ0ZXIgRGFyay4yMDI2.LAT.mp4"
     },
     {
       "titulo": "Parasomnia",
