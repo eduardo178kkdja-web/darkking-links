@@ -1,6 +1,78 @@
 {
   "movies": [
     {
+      "titulo": "Reza por el diablo",
+      "poster": "https://image.tmdb.org/t/p/w500/hbtJK32km46jTmlvBXgR8SunfAp.jpg",
+      "rating": "6.8",
+      "anio": 2022,
+      "duracion": "1h 33min",
+      "genero": "Terror, Suspense",
+      "descripcion": "Una joven monja, la hermana Ann (Jacqueline Byers), se prepara para un exorcismo y se enfrenta a una fuerza demoniaca que está misteriosamente relacionada con su pasado.",
+      "director": "Daniel Stamm",
+      "reparto": "Jacqueline Byers, Colin Salmon, Christian Navarro, Lisa Palfrey, Nicholas Ralph, Ben Cross, Virginia Madsen, Tom Forbes, Velizar Binev, Owen Davis, Debora Zhecheva, Cora Kirk",
+      "embedUrl": "https://bysedikamoum.com/e/6ff3ra5fsfng"
+    },
+    {
+      "titulo": "Together",
+      "poster": "https://image.tmdb.org/t/p/w500/pp2ho64ah9W9jCCIHavXUCuqISr.jpg",
+      "rating": "6.9",
+      "anio": 2025,
+      "duracion": "1h 42min",
+      "genero": "Terror, Romance",
+      "descripcion": "Una pareja con problemas en su relación se muda al campo, donde descubren una cueva con una fuerza sobrenatural. Al beber agua de la cueva, comienzan a experimentar transformaciones físicas y emocionales que reflejan su codependencia.",
+      "director": "Michael Shanks",
+      "reparto": "Dave Franco, Alison Brie, Damon Herriman, Mia Morrissey, Karl Richmond, Jack Kenny, Francesca Waters, Aljin Abella, Sarah Lang, Rob Brown, Ellora Iris, Charlie Lees",
+      "embedUrl": "https://bysedikamoum.com/e/8yho1178li3x"
+    },
+    {
+      "titulo": "The Assent",
+      "poster": "https://image.tmdb.org/t/p/w500/i7e2Qxio7thoKKL0ceZlrlDhy4h.jpg",
+      "rating": "5.8",
+      "anio": 2020,
+      "duracion": "1h 29min",
+      "genero": "Terror, Suspense",
+      "descripcion": "Después de una serie de perturbadores eventos sobrenaturales en su hogar, Joel, un joven padre soltero, llega a sospechar que su pequeño hijo puede estar poseído. Pronto Joel recibe una visita del padre Lambert, un polémico exorcista en la ciudad cuyo último paciente falleció durante su tratamiento. A medida que comienzan a desarrollarse sucesos escalofriantes, el sacerdote le informa a un Joel resistente que, a menos que pueda realizar un exorcismo con éxito, el diablo pronto tomará el control total de su hijo.",
+      "director": "Pearry Reginald Teo",
+      "reparto": "Robert Kazinsky, Peter Jason, Hannah Ward, Tatum O'Neal, Caden Dragomer, Douglas Spain, Eileen Dietz, Margarita Reyes, Florence Faivre, Luca Bleu Darnell, William Daubert, Megan Henry",
+      "embedUrl": "https://bysedikamoum.com/e/f17h3d2dxmbn"
+    },
+    {
+      "titulo": "Manicomio del terror",
+      "poster": "https://image.tmdb.org/t/p/w500/zssSZAC9nl0OUR6uPhKUEbgkCVN.jpg",
+      "rating": "6.3",
+      "anio": 2020,
+      "duracion": "1h 50min",
+      "genero": "Terror",
+      "descripcion": "Cuando los experimentos médicos rozan los límites morales, los tests más extremos se hacen en la isla de St. Leonard, en el Atlántico Norte, una antigua prisión reconvertida en un lugar para experimentar con los más violentos criminales. Pero cuando uno de estos experimentos sale tremendamente mal, la isla entera se contaminará de una terrible enfermedad que hará peligrar la vida de los desesperados supervivientes.",
+      "director": "Russell Owen",
+      "reparto": "Jess Chanliau, Meg Alexandra, Gabz Barker, Raymond Bethley, Anastasia Borodina, Sarah Brazier, Tom Clegg, Stacey Lynn Crowe, Cherry-Rosa Cullen, Leon Black, Francesca Cherruault, Christopher Dunne",
+      "embedUrl": "https://bysedikamoum.com/e/s5aajdf9juj6"
+    },
+    {
+      "titulo": "El culto de Chucky",
+      "poster": "https://image.tmdb.org/t/p/w500/on2Q5qroYiJ8MxhuZmdBd7rYNOa.jpg",
+      "rating": "5.8",
+      "anio": 2017,
+      "duracion": "1h 31min",
+      "genero": "Terror",
+      "descripcion": "Nica vive en el manicomio, convencida de que ella fue quien mató a su familia. Como parte de la terapia, su psiquiatra utilizará un muñeco cuya aparición coincidirá con una horrible cadena de asesinatos en el centro. Andy, protagonista de las primeras entregas, reaparecerá para ayudar a Nica, y Tiffany, la novia de Chucky, también se dejará caer por la que es la séptima entrega de la saga.",
+      "director": "Don Mancini",
+      "reparto": "Fiona Dourif, Brad Dourif, Alex Vincent, Jennifer Tilly, Michael Therriault, Adam Hurtig, Elisabeth Rosen, Zak Santiago, Ali Tataryn, Grace Lynn Kung, Marina Stephenson Kerr, Allison Dawn Doiron",
+      "embedUrl": "https://bysedikamoum.com/e/pnmfcd25fr8e"
+    },
+    {
+      "titulo": "The Crazies",
+      "poster": "https://image.tmdb.org/t/p/w500/tVuAEloskv8GDNJwNRUtCV7aHDk.jpg",
+      "rating": "6.3",
+      "anio": 2010,
+      "duracion": "1h 41min",
+      "genero": "Misterio, Terror, Acción",
+      "descripcion": "Una misteriosa toxina en el agua convierte a cualquiera que esté expuesto a ella en un asesino sin escrúpulos. Los residentes de una idílica ciudad empiezan a sucumbir a un desenfreno incontrolable de violencia y la escalofriante masacre acaba en una sanguinaria anarquía. En un intento por controlar la epidemia, el ejército envía una fuerza de élite a bloquear los accesos a la ciudad, aislando a los pocos ciudadanos no infectados que quedan y dejándolos a merced de los despiadados asesinos que acechan en la oscuridad.",
+      "director": "Breck Eisner",
+      "reparto": "Timothy Olyphant, Radha Mitchell, Joe Anderson, Danielle Panabaker, Joe Reegan, Glenn Morshower, Gregory Sporleder, Lynn Lowry, Christie Lynn Smith, Brett Rickaby, Preston Bailey, John Aylward",
+      "embedUrl": "https://bysedikamoum.com/e/gwexjxjfy31g"
+    },
+    {
       "titulo": "Santos criminales",
       "poster": "https://image.tmdb.org/t/p/w500/s6O6T7N7qL4rVGSCPZeWyT9F499.jpg",
       "rating": "6.3",
