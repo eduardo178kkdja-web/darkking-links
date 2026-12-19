@@ -1,6 +1,18 @@
 {
   "movies": [
     {
+      "titulo": "Un Equipo de Campeones",
+      "poster": "https://image.tmdb.org/t/p/w500/eacLov1GtJ1eJHl1UKZefaZYndI.jpg",
+      "rating": "6.9",
+      "anio": 2026,
+      "duracion": "1h 47min",
+      "genero": "Comedia, Drama",
+      "descripcion": "Marco es un entrenador de baloncesto caído en desgracia. Tras un arrebato de ira, se ve obligado a entrenar a los Squinternati, un equipo formado por jugadores neurodivergentes con discapacidad cognitiva, con sede en una parroquia de la provincia de Bolonia. Lo que en un principio parecía un castigo acabará siendo su oportunidad de redimirse.",
+      "director": "Jacopo Bonvicini",
+      "reparto": "Alessandro Gassmann, Anna Ferzetti, Giuseppe Gandini, Francesco Brandi, Flaminia Pricolo, Giordano Capparucci, Massimiliano Rodolfo, Carlo di Bartolomeo, Arturo Gabbriellini, Betti Pedrazzi, Antonio Gerardi, Antonio Perna",
+      "embedUrl": "https://vimeos.net/embed-u5rc4820xiiu.html?tt=M5hxlonq3GxE6LDjQuNUUm2f%2FhBrAusslEMJOAgr3n7DDNHHNfw5Tbn82uYM1ugLNIKaXVxsglEE6SLBA96hgg%3D%3D"
+    },
+    {
       "titulo": "Reza por el diablo",
       "poster": "https://image.tmdb.org/t/p/w500/hbtJK32km46jTmlvBXgR8SunfAp.jpg",
       "rating": "6.8",
