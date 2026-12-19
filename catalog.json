@@ -1,6 +1,90 @@
 {
   "movies": [
     {
+      "titulo": "Santos criminales",
+      "poster": "https://image.tmdb.org/t/p/w500/s6O6T7N7qL4rVGSCPZeWyT9F499.jpg",
+      "rating": "6.3",
+      "anio": 2021,
+      "duracion": "2h 0min",
+      "genero": "Crimen, Drama",
+      "descripcion": "Precuela de la aclamada serie \"Los Soprano\", centrada en la juventud del gángster de Nueva Jersey, Tony Soprano. El guión de la película ha sido escrito por David Chase, el creador de la serie original de HBO y también director del drama independiente \"Not Fade Away\".",
+      "director": "Alan Taylor",
+      "reparto": "Alessandro Nivola, Leslie Odom Jr., Michael Gandolfini, Ray Liotta, Michela De Rossi, Vera Farmiga, Corey Stoll, Jon Bernthal, Billy Magnussen, John Magaro, Talia Balsam, Patina Miller",
+      "embedUrl": "https://cdn.vids.st/video220444/VGhlIE1hbnkgU2FpbnRzIG9mIE5ld2Fyay4yMDIx.LAT.mp4"
+    },
+    {
+      "titulo": "Sombras tenebrosas",
+      "poster": "https://image.tmdb.org/t/p/w500/4MVwKquR2GgLXWAR4cyvKUBBYP2.jpg",
+      "rating": "6.1",
+      "anio": 2012,
+      "duracion": "1h 53min",
+      "genero": "Comedia, Fantasía",
+      "descripcion": "En 1752, los Collins y su hijo Bárnabas zarpan de Liverpool con destino a América para librarse de la misteriosa maldición que pesa sobre su familia. Con el paso de los años, Bárnabas (Johnny Depp), un playboy impenitente, se convierte en un hombre rico y poderoso que comete el error de romperle el corazón a Angelique Bouchard (Eva Green). Ella, que es una bruja, lo condena a un destino peor que la muerte: lo convierte en vampiro y lo entierra vivo. Dos siglos después, en 1972, Bárnabas consigue salir de su tumba y se encuentra con un mundo irreconocible. Adaptación de la serie de televisión creada por Dan Curtis en 1966, que tuvo un remake en 1991.",
+      "director": "Tim Burton",
+      "reparto": "Johnny Depp, Michelle Pfeiffer, Eva Green, Helena Bonham Carter, Chloë Grace Moretz, Bella Heathcote, Gulliver McGrath, Jackie Earle Haley, Jonny Lee Miller, Ray Shirley, Christopher Lee, Alice Cooper",
+      "embedUrl": "https://cdn.vids.st/video221020/RGFyayBTaGFkb3dzLjIwMTI-.LAT.mp4"
+    },
+    {
+      "titulo": "Ray Gunn",
+      "poster": "https://image.tmdb.org/t/p/w500/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+      "rating": "8.0",
+      "anio": 2026,
+      "duracion": "2h 0min",
+      "genero": "Animación, Ciencia ficción, Crimen, Misterio",
+      "descripcion": "Las aventuras de Raymond Gunn, el último detective humano, en un mundo futurista habitado por igual por humanos y alienígenas.",
+      "director": "Brad Bird",
+      "reparto": "Sam Rockwell, Scarlett Johansson, Tom Waits, Bobby Cannavale, Alan Tudyk, Matt Berry, Michelle Rodríguez, Michael Chernus, Buck Chavez, Brad Bird, Kether Donohue, Jeff Bennett",
+      "embedUrl": "https://cdn.vids.st/video221016/UmF5IEd1bm4uMjAyNg-.LAT.mp4"
+    },
+    {
+      "titulo": "Kung‑fu (versión internacional)",
+      "poster": "https://image.tmdb.org/t/p/w500/lhCUSCYRBdvETbID7NvpSsiWkUs.jpg",
+      "rating": "7.0",
+      "anio": 2026,
+      "duracion": "1h 55min",
+      "genero": "Acción, Drama",
+      "descripcion": "Dos adolescentes marginados quedan bajo la tutela de un excéntrico e impredecible maestro de kung‑fu y terminan involucrados en una ancestral disputa de artes marciales",
+      "director": "九把刀",
+      "reparto": "戴立忍, 柯震東, 朱軒洋, 王淨, 劉冠廷, 嚴藝文, 曾莞婷, 高英軒, 黃迪揚, 林鶴軒, 小薰, 洪都拉斯",
+      "embedUrl": "https://cdn.vids.st/video221010/S3VuZ0Z1IChJbnRlcm5hdGlvbmFsIEN1dCkuMjAyNg-.LAT.mp4"
+    },
+    {
+      "titulo": "Lincoln",
+      "poster": "https://image.tmdb.org/t/p/w500/p9YQr5NfAgklYUY1niHZp9CKl7i.jpg",
+      "rating": "6.8",
+      "anio": 2012,
+      "duracion": "2h 29min",
+      "genero": "Historia, Drama",
+      "descripcion": "En 1865, mientras la Guerra Civil Americana se acerca a su fin, el presidente Abraham Lincoln propone una enmienda que prohíba la esclavitud en los Estados Unidos. Sin embargo esto plantea un gran dilema: si la paz llega antes de que se apruebe la enmienda, el Sur tendrá poder para rechazarla y mantener la esclavitud; si la paz llega después, decenas de miles de personas seguirán muriendo en el frente. En una carrera contrarreloj para conseguir los votos necesarios, Lincoln se enfrenta a la mayor crisis de conciencia de su vida.",
+      "director": "Steven Spielberg",
+      "reparto": "Daniel Day-Lewis, Sally Field, David Strathairn, Joseph Gordon-Levitt, James Spader, Hal Holbrook, Tommy Lee Jones, John Hawkes, Jackie Earle Haley, Bruce McGill, Tim Blake Nelson, Joseph Cross",
+      "embedUrl": "https://cdn.vids.st/video220986/TGluY29sbi4yMDEy.LAT.mp4"
+    },
+    {
+      "titulo": "Asesinos internacionales",
+      "poster": "https://image.tmdb.org/t/p/w500/xnMzySwb7LXciqWnGsTexNO8mgM.jpg",
+      "rating": "4.7",
+      "anio": 2017,
+      "duracion": "1h 33min",
+      "genero": "Acción, Comedia",
+      "descripcion": "Un grupo asesinos se une con un objetivo común: asesinar a Gunther, el mejor matón a sueldo del mundo. Lógicamente, él no se lo pondrá fácil.",
+      "director": "Taran Killam",
+      "reparto": "Arnold Schwarzenegger, Taran Killam, Bobby Moynihan, Hannah Simone, Peter Kelamis, Paul Brittain, Aubrey Sixto, Amir Talai, Aaron Yoo, Allison Tolman, Ryan Gaul, Steve Bacic",
+      "embedUrl": "https://cdn.vids.st/video220976/S2lsbGluZyBHdW50aGVyLjIwMTc-.LAT.mp4"
+    },
+    {
+      "titulo": "Skyfall",
+      "poster": "https://image.tmdb.org/t/p/w500/lz5kTkm3az7Ww0uTLRvCGgudnaa.jpg",
+      "rating": "7.3",
+      "anio": 2012,
+      "duracion": "2h 23min",
+      "genero": "Acción, Aventura, Suspense",
+      "descripcion": "En Skyfall, la lealtad de James Bond hacia M será puesta a prueba cuando el pasado de M vuelve para atormentarla. Su vida se verá en peligro, de modo que el agente 007 deberá localizar y eliminar la amenaza, sin importar el precio personal que tendrá que pagar. Tras el fracaso de la última y fatídica misión de Bond y revelarse la identidad de varios agentes secretos en distintos puntos del planeta, la sede del MI6 es atacada, obligando a M a trasladar su agencia. Debido a estos sucesos, su autoridad y posición se verán amenazados por Mallory, el nuevo Presidente del Comité de Inteligencia y Seguridad. Ahora, el MI6 se enfrenta a amenazas tanto externas como internas por lo que M decide acudir al único aliado en quien puede confiar: Bond. El agente 007 desaparece en las sombras con una única aliada: la agente de campo Eve. Juntos le seguirán la pista al misterioso Silva.",
+      "director": "Sam Mendes",
+      "reparto": "Daniel Craig, Judi Dench, Javier Bardem, Ralph Fiennes, Naomie Harris, Bérénice Marlohe, Albert Finney, Ben Whishaw, Rory Kinnear, Ola Rapace, Helen McCrory, Nicholas Woodeson",
+      "embedUrl": "https://cdn.vids.st/video221044/U2t5ZmFsbC4yMDEy.LAT.mp4"
+    },
+    {
       "titulo": "La clásica historia de terror",
       "poster": "https://image.tmdb.org/t/p/w500/dOOXS3qemomdzBWNwv9tgI9MkCd.jpg",
       "rating": "5.8",
