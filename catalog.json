@@ -6918,6 +6918,204 @@
   ],
   "series": [
     {
+      "titulo": "国民クイズ",
+      "poster": "https://image.tmdb.org/t/p/w500/6YEFGkfyDTmqJkzM06A95cBoWoT.jpg",
+      "rating": "5.1",
+      "anio": 2026,
+      "genero": "Drama",
+      "descripcion": "En un Japón alternativo, la vida del presentador de un concurso mortal en el que se gana o se pierde todo se desmorona cuando unos rebeldes lo señalan como objetivo.",
+      "creador": "",
+      "reparto": "山田孝之, 倉科カナ, Riko Ishida, Koji Seto, 小池栄子, Toshinori Omi, 髙嶋政宏, 石橋蓮司, Rin Kataoka, 青木柚, 松川尚瑠輝, 今井悠貴",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2026,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "El comienzo del concurso",
+              "duracion": "51 min",
+              "embedUrl": "https://cdn.vids.st/video220228/UXVpenRvcGlhLjIwMjY-.1x01.LAT.mp4"
+            },
+            {
+              "numero": 2,
+              "nombre": "El pasado de K",
+              "duracion": "35 min",
+              "embedUrl": "https://cdn.vids.st/video220230/UXVpenRvcGlhLjIwMjY-.1x02.LAT.mp4"
+            },
+            {
+              "numero": 3,
+              "nombre": "La segunda ronda",
+              "duracion": "44 min",
+              "embedUrl": "https://cdn.vids.st/video220257/UXVpenRvcGlhLjIwMjY-.1x03.LAT.mp4"
+            },
+            {
+              "numero": 4,
+              "nombre": "El encuentro",
+              "duracion": "36 min",
+              "embedUrl": "https://cdn.vids.st/video220280/UXVpenRvcGlhLjIwMjY-.1x04.LAT.mp4"
+            },
+            {
+              "numero": 5,
+              "nombre": "La búsqueda nacional",
+              "duracion": "42 min",
+              "embedUrl": "https://cdn.vids.st/video220238/UXVpenRvcGlhLjIwMjY-.1x05.LAT.mp4"
+            },
+            {
+              "numero": 6,
+              "nombre": "El regreso de K",
+              "duracion": "46 min",
+              "embedUrl": "https://cdn.vids.st/video220241/UXVpenRvcGlhLjIwMjY-.1x06.LAT.mp4"
+            },
+            {
+              "numero": 7,
+              "nombre": "La batalla final",
+              "duracion": "31 min",
+              "embedUrl": "https://cdn.vids.st/video220355/UXVpenRvcGlhLjIwMjY-.1x07.LAT.mp4"
+            },
+            {
+              "numero": 8,
+              "nombre": "La última apuesta",
+              "duracion": "53 min",
+              "embedUrl": "https://cdn.vids.st/video220250/UXVpenRvcGlhLjIwMjY-.1x08.LAT.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Sonra Gözler Görür",
+      "poster": "https://image.tmdb.org/t/p/w500/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+      "rating": "6.0",
+      "anio": 2026,
+      "genero": "Drama, Misterio, Crimen",
+      "descripcion": "Cuando un asesinato llega a manos de una periodista intrépida, los enrevesados vínculos y los secretos ocultos de un tranquilo pueblecito salen a la luz, una verdad devastadora tras otra.",
+      "creador": "Ece Yörenç",
+      "reparto": "Şevval Sam, Okan Yalabık, Fırat Çelik, Cem Yiğit Üzümoğlu, Mert Fırat, Uğur Aslan, Serkan Keskin, Başak Daşman, Baran Andıç",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2026,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "Un nuevo comienzo",
+              "duracion": "50 min",
+              "embedUrl": "https://cdn.vids.st/video220016/U29ucmEgR8O2emxlciBHw7Zyw7xyLjIwMjY-.1x01.LAT.mp4"
+            },
+            {
+              "numero": 2,
+              "nombre": "Viejos secretos",
+              "duracion": "50 min",
+              "embedUrl": "https://cdn.vids.st/video220019/U29ucmEgR8O2emxlciBHw7Zyw7xyLjIwMjY-.1x02.LAT.mp4"
+            },
+            {
+              "numero": 3,
+              "nombre": "Nuevas pistas",
+              "duracion": "45 min",
+              "embedUrl": "https://cdn.vids.st/video220021/U29ucmEgR8O2emxlciBHw7Zyw7xyLjIwMjY-.1x03.LAT.mp4"
+            },
+            {
+              "numero": 4,
+              "nombre": "Bajo sospecha",
+              "duracion": "37 min",
+              "embedUrl": "https://cdn.vids.st/video220025/U29ucmEgR8O2emxlciBHw7Zyw7xyLjIwMjY-.1x04.LAT.mp4"
+            },
+            {
+              "numero": 5,
+              "nombre": "Una pista decisiva",
+              "duracion": "46 min",
+              "embedUrl": "https://cdn.vids.st/video220029/U29ucmEgR8O2emxlciBHw7Zyw7xyLjIwMjY-.1x05.LAT.mp4"
+            },
+            {
+              "numero": 6,
+              "nombre": "El sospechoso",
+              "duracion": "46 min",
+              "embedUrl": "https://cdn.vids.st/video220051/U29ucmEgR8O2emxlciBHw7Zyw7xyLjIwMjY-.1x06.LAT.mp4"
+            },
+            {
+              "numero": 7,
+              "nombre": "Nuevas pruebas",
+              "duracion": "47 min",
+              "embedUrl": "https://cdn.vids.st/video220044/U29ucmEgR8O2emxlciBHw7Zyw7xyLjIwMjY-.1x07.LAT.mp4"
+            },
+            {
+              "numero": 8,
+              "nombre": "La verdad sale a la luz",
+              "duracion": "52 min",
+              "embedUrl": "https://cdn.vids.st/video220046/U29ucmEgR8O2emxlciBHw7Zyw7xyLjIwMjY-.1x08.LAT.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Unaccustomed Earth",
+      "poster": "https://image.tmdb.org/t/p/w500/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+      "rating": "5.8",
+      "anio": 2026,
+      "genero": "Drama",
+      "descripcion": "Parul Chaudhury (Frieda Pinto), esposa y madre, renunció a su primer amor de la universidad para respetar la voluntad de su padre. Tras un diagnóstico de cáncer que lo cambia todo, regresa con su familia desde la India al único lugar donde se sintió verdaderamente en casa: Cambridge, Massachusetts. Decidida a retomar el camino que dejó atrás, toma decisiones radicales que ponen patas arriba la vida de todos sus seres queridos y alteran para siempre el tejido de esta comunidad inmigrante. Inspirada en la célebre colección de relatos homónima de Jhumpa Lahiri.",
+      "creador": "Nisha Ganatra",
+      "reparto": "Freida Pinto, சித்தார்த், Indraneil Sengupta, Parveen Kaur, Sarayu Blue, Justin Bartha, Adi Roy, Iyla Sundarsingh McKaig, Jayant Kripalani, Ishita Bansal, Meera Simhan, Ravi Kapoor",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2026,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "Una vez en la vida",
+              "duracion": "45 min",
+              "embedUrl": "https://cdn.vids.st/video220078/VW5hY2N1c3RvbWVkIEVhcnRoLjIwMjY-.1x01.LAT.mp4"
+            },
+            {
+              "numero": 2,
+              "nombre": "Fin de año",
+              "duracion": "44 min",
+              "embedUrl": "https://cdn.vids.st/video220055/VW5hY2N1c3RvbWVkIEVhcnRoLjIwMjY-.1x02.LAT.mp4"
+            },
+            {
+              "numero": 3,
+              "nombre": "Solo bondad",
+              "duracion": "48 min",
+              "embedUrl": "https://cdn.vids.st/video220057/VW5hY2N1c3RvbWVkIEVhcnRoLjIwMjY-.1x03.LAT.mp4"
+            },
+            {
+              "numero": 4,
+              "nombre": "No es asunto de nadie",
+              "duracion": "45 min",
+              "embedUrl": "https://cdn.vids.st/video220060/VW5hY2N1c3RvbWVkIEVhcnRoLjIwMjY-.1x04.LAT.mp4"
+            },
+            {
+              "numero": 5,
+              "nombre": "Una elección de alojamiento",
+              "duracion": "51 min",
+              "embedUrl": "https://cdn.vids.st/video220076/VW5hY2N1c3RvbWVkIEVhcnRoLjIwMjY-.1x05.LAT.mp4"
+            },
+            {
+              "numero": 6,
+              "nombre": "Cielo e infierno",
+              "duracion": "45 min",
+              "embedUrl": "https://cdn.vids.st/video220065/VW5hY2N1c3RvbWVkIEVhcnRoLjIwMjY-.1x06.LAT.mp4"
+            },
+            {
+              "numero": 7,
+              "nombre": "Llegar a tierra",
+              "duracion": "49 min",
+              "embedUrl": "https://cdn.vids.st/video220068/VW5hY2N1c3RvbWVkIEVhcnRoLjIwMjY-.1x07.LAT.mp4"
+            },
+            {
+              "numero": 8,
+              "nombre": "Tierra desacostumbrada",
+              "duracion": "44 min",
+              "embedUrl": "https://cdn.vids.st/video220071/VW5hY2N1c3RvbWVkIEVhcnRoLjIwMjY-.1x08.LAT.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "titulo": "Frisco King",
       "poster": "https://image.tmdb.org/t/p/w500/os92rN7yuta5okrQGldDIfWDJHk.jpg",
       "rating": "10.0",
@@ -7248,6 +7446,48 @@
               "nombre": "A la casilla de salida",
               "duracion": "52 min",
               "embedUrl": "https://cdn.vids.st/video214916/VGFudGFyYS4yMDI2.1x08.LAT.mp4"
+            },
+            {
+              "numero": 9,
+              "nombre": "Si volvemos a vernos 1",
+              "duracion": "48 min",
+              "embedUrl": "https://cdn.vids.st/video220973/VGFudGFyYS4yMDI2.1x09.LAT.mp4"
+            },
+            {
+              "numero": 10,
+              "nombre": "Si volvemos a vernos 2",
+              "duracion": "37 min",
+              "embedUrl": "https://bysetayico.com/e/foqa75ht399f/a-paso-lento-e-intenso-epi-10"
+            },
+            {
+              "numero": 11,
+              "nombre": "El precio de soñar",
+              "duracion": "51 min",
+              "embedUrl": "https://cdn.vids.st/video220959/VGFudGFyYS4yMDI2.1x11.LAT.mp4"
+            },
+            {
+              "numero": 12,
+              "nombre": "Poco a poco, desde ahora",
+              "duracion": "40 min",
+              "embedUrl": "https://cdn.vids.st/video220961/VGFudGFyYS4yMDI2.1x12.LAT.mp4"
+            },
+            {
+              "numero": 13,
+              "nombre": "Firme y orgullosa",
+              "duracion": "55 min",
+              "embedUrl": "https://cdn.vids.st/video220964/VGFudGFyYS4yMDI2.1x13.LAT.mp4"
+            },
+            {
+              "numero": 14,
+              "nombre": "Desde ahora, con intensidad",
+              "duracion": "54 min",
+              "embedUrl": "https://bysetayico.com/e/zuese6bt02ug/a-paso-lento-e-intenso-epi-14"
+            },
+            {
+              "numero": 15,
+              "nombre": "Apenas comienzo, Min-hui",
+              "duracion": "47 min",
+              "embedUrl": "https://cdn.vids.st/video220971/VGFudGFyYS4yMDI2.1x15.LAT.mp4"
             }
           ]
         }
