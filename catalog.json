@@ -1,6 +1,18 @@
 {
   "movies": [
     {
+      "titulo": "El niño con el pijama de rayas",
+      "poster": "https://image.tmdb.org/t/p/w500/dZeiD0WVM1IHzRAOSldsY0jh1CR.jpg",
+      "rating": "7.8",
+      "anio": 2008,
+      "duracion": "1h 34min",
+      "genero": "Drama, Bélica, Historia",
+      "descripcion": "Berlín, 1942. Bruno tiene ocho años y desconoce el significado de la Solución Final y del Holocausto. No es consciente de las pavorosas crueldades que su país, en plena guerra mundial, está infligiendo a los pueblos de Europa. Todo lo que sabe es que su padre -recién nombrado comandante de un campo de concentración- ha ascendido en el escalafón, y que ha pasado de vivir en una confortable casa de Berlín a una zona aislada. Todo cambia cuando conoce a Shamuel, un niño judío que vive una extraña existencia paralela al otro lado de la alambrada.",
+      "director": "Mark Herman",
+      "reparto": "Asa Butterfield, Vera Farmiga, David Thewlis, Rupert Friend, David Hayman, Jack Scanlon, Amber Beattie, Sheila Hancock, Richard Johnson, Zac Mattoon O'Brien, Domonkos Németh, Henry Kingsmill",
+      "embedUrl": "https://bysetayico.com/e/g60achuq0j43/el-niño-con-el-pijama-de-rayas"
+    },
+    {
       "titulo": "Un Equipo de Campeones",
       "poster": "https://image.tmdb.org/t/p/w500/eacLov1GtJ1eJHl1UKZefaZYndI.jpg",
       "rating": "6.9",
@@ -10023,8 +10035,7 @@
             }
           ]
         }
-      ],
-      "nuevoEpisodio": true
+      ]
     },
     {
       "titulo": "La emperatriz divorciada",
