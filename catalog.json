@@ -1,6 +1,30 @@
 {
   "movies": [
     {
+      "titulo": "After the Silence",
+      "poster": "https://image.tmdb.org/t/p/w500/9Iz5KhFlc46UxvxteAcBliwkdXy.jpg",
+      "rating": "7.1",
+      "anio": 2026,
+      "duracion": "1h 39min",
+      "genero": "Misterio, Suspense",
+      "descripcion": "Cuando su hermana desaparece sin dejar rastro, un ex podcaster de crímenes reales regresa a la Nueva Inglaterra rural y se encuentra atrapado en un juego peligroso con un hombre poderoso y atraído por una viuda afligida que puede ser su único aliado",
+      "director": "Michael Marantz",
+      "reparto": "Dónall Ó Héalai, Tracy Spiridakos, Andy Richter, Kevin Pollak, Կարեն Կարագուլյան, Melia Kreiling, Ben Shenkman, Micheál Richardson, Gabriella Piazza, Evan Fernandes",
+      "embedUrl": "https://cdn.vids.st/video222170/QWZ0ZXIgdGhlIFNpbGVuY2UuMjAyNg-.d.VOSE.mp4"
+    },
+    {
+      "titulo": "Scrooge y los fantasmas de la Navidad",
+      "poster": "https://image.tmdb.org/t/p/w500/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+      "rating": "7.5",
+      "anio": 2026,
+      "duracion": "1h 55min",
+      "genero": "Fantasía, Comedia",
+      "descripcion": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+      "director": "Ti West",
+      "reparto": "Johnny Depp, Rupert Grint, Daisy Ridley, Ian McKellen, Andrea Riseborough, Sam Claflin, Tramell Tillman, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, Freddie Lee-Grey",
+      "embedUrl": "https://cdn.vids.st/video222194/RWJlbmV6ZXIuMjAyNg-.g.VOSE.mp4"
+    },
+    {
       "titulo": "El niño con el pijama de rayas",
       "poster": "https://image.tmdb.org/t/p/w500/dZeiD0WVM1IHzRAOSldsY0jh1CR.jpg",
       "rating": "7.8",
