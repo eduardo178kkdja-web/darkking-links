@@ -1,6 +1,42 @@
 {
   "movies": [
     {
+      "titulo": "The Chosen - Los tres Reyes",
+      "poster": "https://image.tmdb.org/t/p/w500/8LwZEUVK6HRH5YZ0Xmtjh3jF5kS.jpg",
+      "rating": "7.1",
+      "anio": 2026,
+      "duracion": "0h 57min",
+      "genero": "Drama",
+      "descripcion": "Sigue el viaje de los Tres Reyes a Belén siguiendo una señal profética que les lleva al descubrimiento del Rey recién nacido.",
+      "director": "Dallas Jenkins",
+      "reparto": "Raj Bond, Sara Ann Burciaga, Taye Diggs, Piter Marek, Rahul Rai, Andy Hernandez, Craig Cole, Artoun Nazareth",
+      "embedUrl": "https://cdn.vids.st/video221009/VGhlIENob3NlbiBUaGUgVGhyZWUgS2luZ3MuMjAyNg-.LAT.mp4"
+    },
+    {
+      "titulo": "300: El origen de un imperio",
+      "poster": "https://image.tmdb.org/t/p/w500/cbt5wY4rCe63JBmNYnJytJpFhnm.jpg",
+      "rating": "6.1",
+      "anio": 2014,
+      "duracion": "1h 42min",
+      "genero": "Acción, Drama, Bélica",
+      "descripcion": "La historia se ambienta en el año 490 a.C., unos diez años antes de la batalla de las Termópilas. El general griego Temistocles intenta unir las polis griegas para combatir a los persas invasores. Él dirigirá las tropas griegas que se enfrentarán con los persas en la decisiva batalla de Maratón. La derrota persa impedirá la invasión del país.",
+      "director": "Noam Murro",
+      "reparto": "Sullivan Stapleton, Eva Green, Lena Headey, Callan Mulvey, David Wenham, Rodrigo Santoro, Jack O'Connell, Andrew Tiernan, Ashraf Barhom, Andrew Pleavin, Hans Matheson, Peter Mensah",
+      "embedUrl": "https://cdn.vids.st/video221234/MzAwIFJpc2Ugb2YgYW4gRW1waXJlLjIwMTQ-.LAT.mp4"
+    },
+    {
+      "titulo": "Bichos, una aventura en miniatura",
+      "poster": "https://image.tmdb.org/t/p/w500/3zc9gBzw0egrp7lMrE0zqFkNMms.jpg",
+      "rating": "7.0",
+      "anio": 1998,
+      "duracion": "1h 31min",
+      "genero": "Aventura, Animación, Comedia, Familia",
+      "descripcion": "Un grupo de saltamontes liderados por el malvado Hopper y su estúpido hermano Molt asedian la colonia de hormigas todos los veranos para hacerse con la comida almacenada para pasar el invierno. Flik, una hormiga cansada de seguir las reglas del grupo, decide abandonar la colonia en busca de un grupo de mercenarios que los defiendan. Por equivocación, Flik reclutará a una pandilla de artistas de circo.",
+      "director": "John Lasseter",
+      "reparto": "Dave Foley, Kevin Spacey, Julia Louis-Dreyfus, Hayden Panettiere, Phyllis Diller, Richard Kind, David Hyde Pierce, Joe Ranft, Denis Leary, Jonathan Harris, Madeline Kahn, Bonnie Hunt",
+      "embedUrl": "https://cdn.vids.st/video222347/QSBCdWcncyBMaWZlLjE5OTg-.LAT.mp4"
+    },
+    {
       "titulo": "After the Silence",
       "poster": "https://image.tmdb.org/t/p/w500/9Iz5KhFlc46UxvxteAcBliwkdXy.jpg",
       "rating": "7.1",
@@ -13800,6 +13836,18 @@
               "nombre": "Una defensa inesperada",
               "duracion": "45 min",
               "embedUrl": "https://cdn.vids.st/video214582/RXh0cmFvcmRpbmFyeSBBdHRvcm5leSBNaW5hbWkuMjAyNg-.1x08.LAT.mp4"
+            },
+            {
+              "numero": 9,
+              "nombre": "¿Autónoma o empleada?",
+              "duracion": "45 min",
+              "embedUrl": "https://cdn.vids.st/video216888/RXh0cmFvcmRpbmFyeSBBdHRvcm5leSBNaW5hbWkuMjAyNg-.1x09.LAT.mp4"
+            },
+            {
+              "numero": 10,
+              "nombre": "El caso final de Minami",
+              "duracion": "45 min",
+              "embedUrl": "https://cdn.vids.st/video222350/RXh0cmFvcmRpbmFyeSBBdHRvcm5leSBNaW5hbWkuMjAyNg-.1x10.LAT.mp4"
             }
           ]
         }
