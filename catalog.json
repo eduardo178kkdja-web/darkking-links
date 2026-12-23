@@ -7194,6 +7194,60 @@
   ],
   "series": [
     {
+      "titulo": "Joya sagrada",
+      "poster": "https://image.tmdb.org/t/p/w500/l6pTdr1rxXcJKN5iGEKRrreTMgi.jpg",
+      "rating": "6.5",
+      "anio": 2026,
+      "genero": "Drama, Action & Adventure",
+      "descripcion": "En 1258, ante la inminente derrota tras casi 30 años de guerra contra los mongoles, el emperador de Goryeo ordena recuperar la Joya Sagrada de Avalokitesvara. Una unidad de élite parte en busca de esta última esperanza, atravesando tierras desoladas mientras elude a las fuerzas mongolas. Al llegar al continente, se encuentran un Goryeo devastado y pronto los persigue la unidad mongola más letal.",
+      "creador": "정대윤, 정현민",
+      "reparto": "Ahn Bo-hyun, Lee Sung-min, Claudia Kim, Ha Yoon-kyung, Yoon Kyun-sang, Bae Jung-nam, 손우현, 강말금, 정진영",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2026,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "La misión de la Joya Sagrada",
+              "duracion": "1h 15min",
+              "embedUrl": "https://bysevepoin.com/e/h9pcn6fhdd1x"
+            },
+            {
+              "numero": 2,
+              "nombre": "La emboscada al convoy",
+              "duracion": "1h 08min",
+              "embedUrl": "https://bysetayico.com/e/swqgvdvjhr8v/joya-sagrada-epi-2"
+            },
+            {
+              "numero": 3,
+              "nombre": "El propósito real",
+              "duracion": "1h 07min",
+              "embedUrl": "https://bysetayico.com/e/kio0r9wlfp7x/joya-sagrada-epi-3"
+            },
+            {
+              "numero": 4,
+              "nombre": "La desaparición",
+              "duracion": "1h 12min",
+              "embedUrl": "https://bysetayico.com/e/up37u650txq9/joya-sagrada-epi-4"
+            },
+            {
+              "numero": 5,
+              "nombre": "Preparativos para la batalla",
+              "duracion": "1h 12min",
+              "embedUrl": "https://bysetayico.com/e/uxrswdfv4gia/joya-sagrada-epi-5"
+            },
+            {
+              "numero": 6,
+              "nombre": "La joya falsa",
+              "duracion": "1h 20min",
+              "embedUrl": "https://bysetayico.com/e/65f37x0hmv0r/joya-sagrada-epi-6"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "titulo": "国民クイズ",
       "poster": "https://image.tmdb.org/t/p/w500/6YEFGkfyDTmqJkzM06A95cBoWoT.jpg",
       "rating": "5.1",
