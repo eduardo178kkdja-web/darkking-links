@@ -1,6 +1,42 @@
 {
   "movies": [
     {
+      "titulo": "Victorian Psycho",
+      "poster": "https://image.tmdb.org/t/p/w500/2r09thBfqsWkoyGVtrxc00uYpSy.jpg",
+      "rating": "6.4",
+      "anio": 2026,
+      "duracion": "1h 42min",
+      "genero": "Terror, Suspense",
+      "descripcion": "En 1858, la misteriosa institutriz Winifred Notty llega a Ensor House para educar a los hijos de la familia. Su disciplina extrema y su inquietante presencia despiertan sospechas, mientras los empleados de la mansión comienzan a desaparecer sin dejar rastro. Los dueños pronto descubren que tras su apariencia impecable se esconden secretos perturbadores.",
+      "director": "Zachary Wigon",
+      "reparto": "Maika Monroe, Thomasin McKenzie, Ruth Wilson, Jason Isaacs, Evie Templeton, Jacobi Jupe, Amy De Bhrún, Katherine Moran, Dagmar Döring, Kate Brady, Elishka Lane, Guillaume Doradoux",
+      "embedUrl": "https://bysetayico.com/e/8th9wz708rlo/la-psicópata-2026"
+    },
+    {
+      "titulo": "Scorpion",
+      "poster": "https://image.tmdb.org/t/p/w500/lf8LEQi8krRSBeKMIeN9JGzj4Xn.jpg",
+      "rating": "8.0",
+      "anio": 2026,
+      "duracion": "1h 30min",
+      "genero": "Suspense",
+      "descripcion": "Un asesino de la CIA pasa a la clandestinidad tras cargar con la culpa de una misión fallida. Para proteger a su hija, debe acabar con el jefe de la agencia que le tendió la trampa.",
+      "director": "Brian Skiba",
+      "reparto": "Aaron Eckhart, Kaitlyn Kemp, Timothy V. Murphy, Laurie Love, May Badr",
+      "embedUrl": "https://cdn.vids.st/video222523/U2NvcnBpb24uMjAyNg-.LAT.mp4"
+    },
+    {
+      "titulo": "Las cinco calaveras",
+      "poster": "https://image.tmdb.org/t/p/w500/vOSHLHxyS3znDuCJ33zV1ddfXRz.jpg",
+      "rating": "3.0",
+      "anio": 2026,
+      "duracion": "",
+      "genero": "Misterio, Drama",
+      "descripcion": "Gira en torno a cinco meigas quemadas en la hoguera cuyos espíritus, a través de las calaveras, leen el corazón de quienes se acercan y exigen que las parejas se besen ante ellas para comprobar la verdad de su amor.",
+      "director": "Antonio Martín Regueira",
+      "reparto": "Daniel Ortiz, Ariadna Figuero, Fátima Padial",
+      "embedUrl": "https://cdn.vids.st/video222563/TGFzIGNpbmNvIGNhbGF2ZXJhcy4yMDI2.CAST.mp4"
+    },
+    {
       "titulo": "The Chosen - Los tres Reyes",
       "poster": "https://image.tmdb.org/t/p/w500/8LwZEUVK6HRH5YZ0Xmtjh3jF5kS.jpg",
       "rating": "7.1",
