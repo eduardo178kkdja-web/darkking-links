@@ -1,6 +1,30 @@
 {
   "movies": [
     {
+      "titulo": "Confinement",
+      "poster": "https://image.tmdb.org/t/p/w500/i92X6pBSqZgHAvIX28p0AZJU8xz.jpg",
+      "rating": "5.8",
+      "anio": 2026,
+      "duracion": "1h 32min",
+      "genero": "Suspense, Terror",
+      "descripcion": "Embarazada y viuda desde hace poco, Stella es acogida por la familia de su difunto marido, con la que no tenía relación. Pero tras su generosidad se esconde algo profundamente inquietante, lo que lleva a Stella a luchar por su vida cuando la obsesión de ellos por su hijo aún no nacido se vuelve mortal. Cuando se ve obligada a quedarse hasta dar a luz, debe enfrentarse a la duda de si su hijo está maldito o si ella está perdiendo la cabeza.",
+      "director": "Peter Howitt",
+      "reparto": "Nathalie Emmanuel, Eloise Lovell Anderson, Charlie Hiscock, Ben Cura, Tina Gray, Adam Woodward, Angela Sant'Albano, Claire Forlani, Helen Wiseford",
+      "embedUrl": "https://bysetayico.com/e/kud4mtz6dj7g/confinement-2026"
+    },
+    {
+      "titulo": "Las nuevas desventuras de Cliff Booth",
+      "poster": "https://image.tmdb.org/t/p/w500/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
+      "rating": "7.7",
+      "anio": 2026,
+      "duracion": "2h 21min",
+      "genero": "Suspense, Comedia, Drama, Crimen",
+      "descripcion": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+      "director": "David Fincher",
+      "reparto": "Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, Կարեն Կարագուլյան, Timothy Olyphant, Barry Livingston",
+      "embedUrl": "https://cdn.vids.st/video222781/VEhFIEZVUlRIRVIgTUlTLUFEVkVOVFVSRVMgT0YgQ0xJRkY-.LAT.mp4"
+    },
+    {
       "titulo": "Victorian Psycho",
       "poster": "https://image.tmdb.org/t/p/w500/2r09thBfqsWkoyGVtrxc00uYpSy.jpg",
       "rating": "6.4",
@@ -10092,6 +10116,12 @@
               "nombre": "Reunión",
               "duracion": "42 min",
               "embedUrl": "https://cdn.vids.st/video220360/Tm9jdHVybmUuMjAyNg-.1x09.LAT.mp4"
+            },
+            {
+              "numero": 10,
+              "nombre": "No hay bien sin castigo",
+              "duracion": "41 min",
+              "embedUrl": "https://cdn.vids.st/video222796/Tm9jdHVybmUuMjAyNg-.1x10.LAT.mp4"
             }
           ]
         }
