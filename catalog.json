@@ -1,6 +1,42 @@
 {
   "movies": [
     {
+      "titulo": "El descendiente",
+      "poster": "https://image.tmdb.org/t/p/w500/3tO8SSlRxrZrJStbX2nPr5u7dCQ.jpg",
+      "rating": "5.6",
+      "anio": 2025,
+      "duracion": "1h 33min",
+      "genero": "Ciencia ficción, Suspense",
+      "descripcion": "Sean Bruner es un guardia de seguridad de una colegio atormentado por un trauma infantil que, junto a su esposa Andrea, espera el nacimiento de su primer hijo. Durante su turno nocturno, presencia extrañas visiones y un misterioso haz de luz en el cielo que lo deja en el hospital con una perturbadora habilidad: dibujar vívidas imágenes de extraterrestres y paisajes desérticos. A medida que se acerca la fecha del parto de su esposa, Sean se apresura a enfrentarse a sus demonios antes de que su creciente obsesión le consuma.",
+      "director": "Peter Cilella",
+      "reparto": "Ross Marquand, Sarah Bolger, Susan Wilder, Charlene Amoia, Dan O'Brien, Brandon Scott, Alexandra Barreto, Aisha Kabia, Peter Cilella, Clare Cooney, Emily Pendergast, Martin Garcia",
+      "embedUrl": "https://vids.st/storage/uploads/video223959/RGVzY2VuZGVudC4yMDI1.LAT.mp4"
+    },
+    {
+      "titulo": "Unsullied",
+      "poster": "https://image.tmdb.org/t/p/w500/qIR9FUuuawkzYG4cmUlH8Kv5Slb.jpg",
+      "rating": "3.8",
+      "anio": 2015,
+      "duracion": "1h 33min",
+      "genero": "Suspense, Acción, Terror",
+      "descripcion": "Cuando los problemas del coche pista estrella Reagan Farrow en los boondocks de Florida, que acepta una oferta de ayuda de un par de extraños encantadores sólo para encontrarse atrapados en una pesadilla brutal backwoods. Retirado cautivo en una cabaña aislada, Reagan logra escapar y refugiarse en el bosque. Incesantemente perseguido por los sociópatas salvajes que la secuestraron, Reagan necesitará toda su fuerza interior y su inventiva para sobrevivir en este emocionante thriller.  Unsullied es un largometraje independiente inspirado en una historia real que cuenta la historia de Reagan Farrow, un atleta secuestrado y que debe luchar por sobrevivir después de escapar de sus capturas y huir a la gran oscuridad salvaje desconocido",
+      "director": "Simeon Rice",
+      "reparto": "Rusty Joiner, Murray Gray, James Gaudioso, Erin Boyes, Cindy Karr, Nicole Paris Williams, Malone Thomas, Michelle Gracie, Ward G. Smith, Gene Michael, Derek Roberts, Bo Youngblood",
+      "embedUrl": "https://vids.st/storage/uploads/video223962/VW5zdWxsaWVkLjIwMTU-.VOSE.mp4"
+    },
+    {
+      "titulo": "Angry Birds 3: La Pelicula",
+      "poster": "https://image.tmdb.org/t/p/w500/Ac6pEfyqB2Aqvw5VQ2gYwESWHNz.jpg",
+      "rating": "6.4",
+      "anio": 2026,
+      "duracion": "1h 36min",
+      "genero": "Aventura, Animación, Comedia, Familia, Ciencia ficción",
+      "descripcion": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
+      "director": "John Rice",
+      "reparto": "Jason Sudeikis, Josh Gad, Rachel Bloom, Emma Myers, Walker Scobell, Danny McBride, Marcello Hernández, Tim Robinson, Anna Cathcart, Maitreyi Ramakrishnan, Nikki Glaser, Psalm West",
+      "embedUrl": "https://vids.st/storage/uploads/video223130/VGhlIEFuZ3J5IEJpcmRzIE1vdmllIDMuMjAyNg-.d.VOSE.mp4"
+    },
+    {
       "titulo": "Confinement",
       "poster": "https://image.tmdb.org/t/p/w500/i92X6pBSqZgHAvIX28p0AZJU8xz.jpg",
       "rating": "5.8",
@@ -7998,6 +8034,12 @@
               "nombre": "Regreso a casa",
               "duracion": "44 min",
               "embedUrl": "https://cdn.vids.st/video219427/TkNJUyBOZXcgWW9yay4yMDI2.1x04.LAT.mp4"
+            },
+            {
+              "numero": 5,
+              "nombre": "Amor verdadero",
+              "duracion": "43 min",
+              "embedUrl": "https://vids.st/storage/uploads/video223068/TkNJUyBOZXcgWW9yay4yMDI2.1x05.LAT.mp4"
             }
           ]
         }
@@ -9156,6 +9198,12 @@
               "nombre": "Una invitación a Europa",
               "duracion": "1h",
               "embedUrl": "https://cdn.vids.st/video220243/TmluZSB0byBTaXguMjAyNg-.1x08.LAT.mp4"
+            },
+            {
+              "numero": 9,
+              "nombre": "Una relación bajo amenaza",
+              "duracion": "1h 1min",
+              "embedUrl": "https://vids.st/storage/uploads/video223065/TmluZSB0byBTaXguMjAyNg-.1x09.LAT.mp4"
             }
           ]
         }
