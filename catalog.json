@@ -1,6 +1,42 @@
 {
   "movies": [
     {
+      "titulo": "Misiones cruzadas 2",
+      "poster": "https://image.tmdb.org/t/p/w500/ym2DZMaUA9slGG18LGN7OfvbXeV.jpg",
+      "rating": "6.5",
+      "anio": 2026,
+      "duracion": "1h 53min",
+      "genero": "Acción, Comedia",
+      "descripcion": "Justo cuando la vida vuelve a la normalidad, una misión secreta irrumpe en la vida de un ex agente y su esposa, una detective: recuperar un tesoro real perdido de la dinastía Joseon.",
+      "director": "이명훈",
+      "reparto": "황정민, 염정아, 정만식, 윤경호, 임성재, 차인표, 김국희, Cha Rae-hyung, 이호철, 전효성, 김인하",
+      "embedUrl": "http://bysetayico.com/e/pz2hglmuihkv"
+    },
+    {
+      "titulo": "The Beast",
+      "poster": "https://image.tmdb.org/t/p/w500/krxWJGdrys4wsGxd4UNSEWNjcQK.jpg",
+      "rating": "5.0",
+      "anio": 2026,
+      "duracion": "1h 39min",
+      "genero": "Acción, Suspense",
+      "descripcion": "Cuando una milicia de hostiles no identificados coordina un golpe contra Estados Unidos, el presidente descubre el alcance de las capacidades ofensivas altamente clasificadas de La Bestia para salvar su vida y la de Estados Unidos.",
+      "director": "Renny Harlin",
+      "reparto": "Samuel L. Jackson, Joel Kinnaman, Guy Burnet, Eoin Macken, LaTanya Richardson Jackson, Ken Myles, Jamie Effros, Alberto Pérez Socas, Borja Saavedra, Yeyo Gutiérrez Medina, Mike Santana, Francisco González Leal",
+      "embedUrl": "https://bysetayico.com/e/eu4vlddhpx75"
+    },
+    {
+      "titulo": "NEW GROUP",
+      "poster": "https://image.tmdb.org/t/p/w500/fNFNsJ8cDmwHw6GxCJSQWD6IEbl.jpg",
+      "rating": "7.1",
+      "anio": 2026,
+      "duracion": "1h 22min",
+      "genero": "Ciencia ficción, Suspense, Terror",
+      "descripcion": "Ai es una chica de secundaria que se siente asfixiada por la presión social, pero le resulta difícil luchar contra la corriente. Un día, la gente de su escuela inexplicablemente comienza a formar una pirámide humana. El director y otros profesores empiezan a comportarse de forma extraña y a animar a participar en ella, y las distintas formaciones gimnásticas empiezan a extenderse y a apoderarse de toda la ciudad. Al final, sólo Ai y Yuu, un estudiante transferido al que le resulta difícil encajar, quedan para rebelarse contra la locura del conformismo",
+      "director": "下津優太",
+      "reparto": "山田杏奈, 青木柚, ピエール瀧, 駒井蓮, Danhi Kinoshita, 佐々木ありさ, ロジャース歌乃, 細井じゅん, Ryo Matsumoto, 足立智充, 坂倉なつこ, 清水崇",
+      "embedUrl": "http://bysetayico.com/e/ckwylqlfapso"
+    },
+    {
       "titulo": "El descendiente",
       "poster": "https://image.tmdb.org/t/p/w500/3tO8SSlRxrZrJStbX2nPr5u7dCQ.jpg",
       "rating": "5.6",
@@ -7253,6 +7289,36 @@
     }
   ],
   "series": [
+    {
+      "titulo": "Harry Potter",
+      "poster": "https://image.tmdb.org/t/p/w500/a2GxWR4986mkv2xBsl4xrf85eHj.jpg",
+      "rating": "6.0",
+      "anio": 2026,
+      "genero": "Sci-Fi & Fantasy, Action & Adventure",
+      "descripcion": "Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puerta a un mundo oculto de magia, amistad y aventura. Sin embargo, tras los muros encantados de Hogwarts se esconden oscuros secretos. Harry debe encontrar el coraje para demostrar su valía frente al mago más oscuro de todos.",
+      "creador": "Francesca Gardiner",
+      "reparto": "Dominic McLaughlin, Arabella Stanton, Alastair Stout, John Lithgow, Janet McTeer, Paapa Essiedu, Nick Frost, Rory Wilmot, Lox Pratt, Leo Earley, Elijah Oshin, Tristan Harland",
+      "temporadas": [
+        {
+          "numero": 1,
+          "anio": 2026,
+          "capitulos": [
+            {
+              "numero": 1,
+              "nombre": "El niño que vivió",
+              "duracion": "1h 2min",
+              "embedUrl": "https://vids.st/storage/uploads/video224316/SGFycnkgUG90dGVyLjIwMjY-.1x01.LAT.mp4"
+            },
+            {
+              "numero": 2,
+              "nombre": "El sombrero seleccionador",
+              "duracion": "1h 6min",
+              "embedUrl": "https://vids.st/storage/uploads/video224324/SGFycnkgUG90dGVyLjIwMjY-.1x02.LAT.mp4"
+            }
+          ]
+        }
+      ]
+    },
     {
       "titulo": "Joya sagrada",
       "poster": "https://image.tmdb.org/t/p/w500/l6pTdr1rxXcJKN5iGEKRrreTMgi.jpg",
