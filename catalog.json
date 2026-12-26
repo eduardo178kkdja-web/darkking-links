@@ -1,6 +1,42 @@
 {
   "movies": [
     {
+      "titulo": "Frutas prohibidas",
+      "poster": "https://image.tmdb.org/t/p/w500/96anMc6ParYbwJzC5hiZvyR43Ep.jpg",
+      "rating": "5.8",
+      "anio": 2026,
+      "duracion": "1h 43min",
+      "genero": "Terror, Comedia",
+      "descripcion": "Apple, empleada de Free Eden, dirige en secreto una secta de brujas en el sótano de la tienda del centro comercial después del horario laboral, junto con sus compañeras Cherry y Fig. Cuando Pumpkin, una nueva empleada, desafía su hermandad performativa, las mujeres se ven obligadas a enfrentarse a sus propios venenos o sucumbir a un destino sangriento.",
+      "director": "Meredith Alloway",
+      "reparto": "Lili Reinhart, Alexandra Shipp, Victoria Pedretti, Lola Tung, Siddharth Sharma, Emma Chamberlain, Gabrielle Union, Jordan Duarte, Jacqueline Byers, Zack Thompson, R Austin Ball, Harrison Byers",
+      "embedUrl": "https://bysetayico.com/e/dx5ss5j0wnjg"
+    },
+    {
+      "titulo": "Niños grandes 2",
+      "poster": "https://image.tmdb.org/t/p/w500/6TRhV0E6wDQjMEtvYru0Kel6juW.jpg",
+      "rating": "6.2",
+      "anio": 2013,
+      "duracion": "1h 40min",
+      "genero": "Comedia",
+      "descripcion": "Lenny se ha trasladado con su familia a la pequeña ciudad donde tanto él como sus amigos se criaron. En esta ocasión, los adultos serán quienes reciban toda una lección de sus propios hijos.",
+      "director": "Dennis Dugan",
+      "reparto": "Adam Sandler, Kevin James, Chris Rock, David Spade, Salma Hayek Pinault, Maya Rudolph, Maria Bello, Nick Swardson, Steve Buscemi, Colin Quinn, Tim Meadows, Shaquille O'Neal",
+      "embedUrl": "http://bysetayico.com/e/rmu6uw49y2mb"
+    },
+    {
+      "titulo": "Niños grandes",
+      "poster": "https://image.tmdb.org/t/p/w500/r1mDA1SLjw2yiYhhLiAjrd2Pt1l.jpg",
+      "rating": "6.4",
+      "anio": 2010,
+      "duracion": "1h 42min",
+      "genero": "Comedia",
+      "descripcion": "Después de muchos años, su antiguo entrenador de basquet muere y cincos amigos deciden pasar un fin de semanas -ahora con sus respectivas familias- en la casa donde celebraron, antaño, el campeonato.",
+      "director": "Dennis Dugan",
+      "reparto": "Adam Sandler, Kevin James, Chris Rock, David Spade, Rob Schneider, Salma Hayek Pinault, Maria Bello, Maya Rudolph, Joyce Van Patten, Ebony Jo-Ann, Di Quon, Steve Buscemi",
+      "embedUrl": "https://bysetayico.com/e/gnu5s23zmgkg"
+    },
+    {
       "titulo": "Hantu dalam Sel",
       "poster": "https://image.tmdb.org/t/p/w500/gF6Ijrq5bixh4qemCuroRwXtbBc.jpg",
       "rating": "6.9",
