@@ -1,6 +1,18 @@
 {
   "movies": [
     {
+      "titulo": "Hantu dalam Sel",
+      "poster": "https://image.tmdb.org/t/p/w500/gF6Ijrq5bixh4qemCuroRwXtbBc.jpg",
+      "rating": "6.9",
+      "anio": 2026,
+      "duracion": "1h 46min",
+      "genero": "Terror, Comedia",
+      "descripcion": "En una conocida prisión, una fuerza invisible comienza a matar brutalmente a los reclusos, obligando a las bandas enemigas y a los guardias corruptos a trabajar juntos mientras intentan sobrevivir al creciente derramamiento de sangre.",
+      "director": "Joko Anwar",
+      "reparto": "Abimana Aryasatya, Almanzo Konoralma, Aming, Arswendy Bening Swara, Bront Palarae, Dimas Danang, Dewa Dayana, Endy Arfian, Faiz Vishal, Haydar Salishz, Ical Tanjung, Kiki Narendra",
+      "embedUrl": "https://vids.st/storage/uploads/video224704/SGFudHUgZGFsYW0gU2VsLjIwMjY-.VOSE.mp4"
+    },
+    {
       "titulo": "La conspiración del pánico",
       "poster": "https://image.tmdb.org/t/p/w500/o7CK2NaNEjnTc4Oh8ZdkNwAl8OX.jpg",
       "rating": "6.5",
@@ -7962,6 +7974,48 @@
               "nombre": "Apenas comienzo, Min-hui",
               "duracion": "47 min",
               "embedUrl": "https://cdn.vids.st/video220971/VGFudGFyYS4yMDI2.1x15.LAT.mp4"
+            },
+            {
+              "numero": 16,
+              "nombre": "Ser buena no basta 1",
+              "duracion": "51 min",
+              "embedUrl": "https://vids.st/storage/uploads/video224835/VGFudGFyYS4yMDI2.1x16.LAT.mp4"
+            },
+            {
+              "numero": 17,
+              "nombre": "Ser buena no basta 2",
+              "duracion": "50 min",
+              "embedUrl": "https://vids.st/storage/uploads/video224728/VGFudGFyYS4yMDI2.1x17.LAT.mp4"
+            },
+            {
+              "numero": 18,
+              "nombre": "Pase lo que pase",
+              "duracion": "54 min",
+              "embedUrl": "https://vids.st/storage/uploads/video224833/VGFudGFyYS4yMDI2.1x18.LAT.mp4"
+            },
+            {
+              "numero": 19,
+              "nombre": "¿Nuestra madre vive?",
+              "duracion": "48 min",
+              "embedUrl": "https://vids.st/storage/uploads/video224783/VGFudGFyYS4yMDI2.1x19.LAT.mp4"
+            },
+            {
+              "numero": 20,
+              "nombre": "Imparables",
+              "duracion": "49 min",
+              "embedUrl": "https://vids.st/storage/uploads/video224731/VGFudGFyYS4yMDI2.1x20.LAT.mp4"
+            },
+            {
+              "numero": 21,
+              "nombre": "Nada nuevo si todo sale mal",
+              "duracion": "50 min",
+              "embedUrl": "https://vids.st/storage/uploads/video224733/VGFudGFyYS4yMDI2.1x21.LAT.mp4"
+            },
+            {
+              "numero": 22,
+              "nombre": "Salir a flote no es nada nuevo",
+              "duracion": "1 h 1min",
+              "embedUrl": "https://vids.st/storage/uploads/video224735/VGFudGFyYS4yMDI2.1x22.LAT.mp4"
             }
           ]
         }
