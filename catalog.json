@@ -1,6 +1,78 @@
 {
   "movies": [
     {
+      "titulo": "Age Of Kill",
+      "poster": "https://image.tmdb.org/t/p/w500/lakV5DkroRMrAKrU2GNpS42uYsh.jpg",
+      "rating": "4.9",
+      "anio": 2015,
+      "duracion": "1h 25min",
+      "genero": "Acción",
+      "descripcion": "Un francotirador de operaciones encubiertas es chantajeado por un terrorista internacional psicótico para que mate a 6 personas no relacionadas en 6 horas pero las víctimas son mucho más de lo que parece",
+      "director": "Neil Jones",
+      "reparto": "Martin Kemp, Patrick Bergin, April Pearson, Nick Moran, Anouska Mond, Bruce Payne, Dexter Fletcher, Phil Davis, Lucy Pinder, Chris Brazier, Donna Air, Lee Wakefield",
+      "embedUrl": "https://vids.st/storage/uploads/video224848/QWdlIE9mIEtpbGwuMjAxNQ-.LAT.mp4"
+    },
+    {
+      "titulo": "Los juegos del hambre: Amanecer en la cosecha",
+      "poster": "https://image.tmdb.org/t/p/w500/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
+      "rating": "7.6",
+      "anio": 2026,
+      "duracion": "2h 39min",
+      "genero": "Ciencia ficción, Acción, Aventura",
+      "descripcion": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
+      "director": "Francis Lawrence",
+      "reparto": "Joseph Zada, Jesse Plemons, Mckenna Grace, Ralph Fiennes, Glenn Close, Whitney Peak, Elle Fanning, Kieran Culkin, Kelvin Harrison Jr., Maya Hawke, Lili Taylor, Ben Wang",
+      "embedUrl": "https://vids.st/storage/uploads/video225305/VGhlIEh1bmdlciBHYW1lcyBTdW5yaXNlIG9uIHRoZSBSZWFwaW5n.LAT.mp4"
+    },
+    {
+      "titulo": "Soldado fantasma",
+      "poster": "https://image.tmdb.org/t/p/w500/tqiST8qoz4XIYfCDrNskNzlDNq5.jpg",
+      "rating": "7.6",
+      "anio": 2026,
+      "duracion": "1h 30min",
+      "genero": "Acción, Suspense",
+      "descripcion": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversiones multimillonaria empieza a utilizar policías corruptos y mercenarios extranjeros para expulsar a los ganaderos de sus tierras, este veterano de los Boinas Verdes decide emplear sus prototipos de armas para ayudar a sus vecinos.",
+      "director": "William Eubank",
+      "reparto": "Jim Caviezel, Cameron Gayden, Olivia Thirlby, Shea Whigham, Beau Knapp, Michael Ironside, Garret Dillahunt, Carlos Gómez, Ricky Whittle, Alexej Manvelov, Jaina Lee Ortiz, Steven Cree",
+      "embedUrl": "https://vids.st/storage/uploads/video225311/R2hvc3QgU29sZGllci4yMDI2.LAT.mp4"
+    },
+    {
+      "titulo": "Enjambre",
+      "poster": "https://image.tmdb.org/t/p/w500/kcRsKLIYiFI9L9F1ukhuRfImLPl.jpg",
+      "rating": "5.9",
+      "anio": 2026,
+      "duracion": "1h 40min",
+      "genero": "Suspense, Misterio",
+      "descripcion": "Lluc  lo ha perdido todo cuando Alba  le ofrece una salida: integrarse en una aldea aislada donde un grupo de desheredados convive en aparente armonía. Lluc se agarra a esta segunda oportunidad, aprende a vivir bajo las normas comunitarias y encuentra el amor de Silvia. Pero el espejismo se resquebraja, revelando la perversión del sistema creado por Alba y los oscuros secretos de su origen. En su intento por recuperar su libertad, Lluc se juega lo único que le queda: su vida.",
+      "director": "Óscar Bernàcer",
+      "reparto": "Cristina Fernández Pintado, Pablo Molinero, María Maroto, Pablo Derqui, Gloria March, Marta Belenguer, Abdelatif Hwidar, Angél Figols, Neus Asensi, Sergio Caballero, Elías Hwidar, June Bernàcer Martínez",
+      "embedUrl": "https://vids.st/storage/uploads/video225743/RWl4YW0uMjAyNg-.VOSE.mp4"
+    },
+    {
+      "titulo": "The Gates",
+      "poster": "https://image.tmdb.org/t/p/w500/zGrVrokVCP6nvSnJeI905aw1nWz.jpg",
+      "rating": "6.9",
+      "anio": 2024,
+      "duracion": "1h 51min",
+      "genero": "Terror",
+      "descripcion": "Un asesino en serie fue condenado a muerte en silla eléctrica en Londres en la década de 1890, pero en sus últimas horas lanza una maldición sobre la prisión en la que se encuentra y sobre todos los que están en ella",
+      "director": "Stephen Hall",
+      "reparto": "John Rhys-Davies, Michael Yare, Elena Delia, Richard Brake, David Pearse, Peter Coonan, Brian Fortune, Esther Woods, Sarah Noll, Donal O'Shea, Matthew O'Brien, Graeme Coughlan",
+      "embedUrl": "https://vids.st/storage/uploads/video225767/VGhlIEdhdGVzLjIwMjQ-.LAT.mp4"
+    },
+    {
+      "titulo": "In Isolation",
+      "poster": "https://image.tmdb.org/t/p/w500/soFwaW0ZX0bWrRCzRmwNgMfzMPX.jpg",
+      "rating": "4.2",
+      "anio": 2022,
+      "duracion": "1h 27min",
+      "genero": "Suspense, Terror",
+      "descripcion": "Durante una pequeña reunión con sus amigos cercanos por su cumpleaños, Jane encuentra a un extraño gravemente herido en su puerta pidiendo ayuda. Ella decide ayudarlo y, al hacerlo, atraer a los dos asesinos tras él a su casa de campo.",
+      "director": "Alexey Meets",
+      "reparto": "Davina Reeves, Мария Абрамова, Kira Cahill, Илья Ильиных, Владислав Ценёв, Kanu Chinazam, Дарья Авратинская, Антон Макуха, Сергей Широчин, George Rakito, Mikhail Kaminsky, Valeria Lugai",
+      "embedUrl": "https://vids.st/storage/uploads/video225780/SW4gSXNvbGF0aW9uLjIwMjI-.LAT.mp4"
+    },
+    {
       "titulo": "Frutas prohibidas",
       "poster": "https://image.tmdb.org/t/p/w500/96anMc6ParYbwJzC5hiZvyR43Ep.jpg",
       "rating": "5.8",
@@ -14196,6 +14268,12 @@
               "nombre": "El caso final de Minami",
               "duracion": "45 min",
               "embedUrl": "https://cdn.vids.st/video222350/RXh0cmFvcmRpbmFyeSBBdHRvcm5leSBNaW5hbWkuMjAyNg-.1x10.LAT.mp4"
+            },
+            {
+              "numero": 11,
+              "nombre": "Cambiando de versión",
+              "duracion": "45 min",
+              "embedUrl": "https://vids.st/storage/uploads/video225477/RXh0cmFvcmRpbmFyeSBBdHRvcm5leSBNaW5hbWkuMjAyNg-.1x11.LAT.mp4"
             }
           ]
         }
