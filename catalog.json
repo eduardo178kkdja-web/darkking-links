@@ -1,6 +1,30 @@
 {
   "movies": [
     {
+      "titulo": "Un espía y medio",
+      "poster": "https://image.tmdb.org/t/p/w500/vOZnX2PXASGjWXJdJSR4RjATDun.jpg",
+      "rating": "6.4",
+      "anio": 2016,
+      "duracion": "1h 47min",
+      "genero": "Acción, Comedia",
+      "descripcion": "Un letal agente del la CIA (Johnson), víctima de acoso escolar en su adolescencia, vuelve a casa para asistir a una reunión de antiguos alumnos. Con la excusa de estar trabajando en un caso secreto, consigue la ayuda del chico popular en los años de Instituto (Hart), que ahora es un aburrido contable y vive añorando sus años de gloria. Para cuando el pobre oficinista se da cuenta del embrollo en el que se está metiendo, es demasiado tarde para desentenderse y su nuevo amigo, con maniobras cada vez más impredecibles, le arrastra a un mundo de tiroteos, traiciones y espionaje que les obligará a jugarse el cuello en incontables ocasiones.",
+      "director": "Rawson Marshall Thurber",
+      "reparto": "Kevin Hart, Dwayne Johnson, Amy Ryan, Danielle Nicolet, Jason Bateman, Aaron Paul, Ryan Hansen, Tim Griffin, Timothy John Smith, Sione Kelepi, Dylan Boyack, Thomas Kretschmann",
+      "embedUrl": "https://vids.st/storage/uploads/video226228/Q2VudHJhbCBJbnRlbGxpZ2VuY2UuMjAxNg-.LAT.mp4"
+    },
+    {
+      "titulo": "Tropa de élite",
+      "poster": "https://image.tmdb.org/t/p/w500/uNmhgNiUzZAknt4sjY1id8nbFCG.jpg",
+      "rating": "8.1",
+      "anio": 2007,
+      "duracion": "1h 54min",
+      "genero": "Drama, Acción, Crimen",
+      "descripcion": "Inspirada en hechos reales del Batallón de Operaciones Policiales Especiales (BOPE). En 1997, el capitán Nascimento tiene que encontrara su sucesor,  entre tanto continúa intentando limpiar las calles de Río de narcos y criminales antes de la llegada del Papa.",
+      "director": "José Padilha",
+      "reparto": "Wagner Moura, André Ramiro, Caio Junqueira, Milhem Cortaz, Fernanda Machado, Maria Ribeiro, Paulo Vilela, Fernanda de Freitas, André Di Mauro, Fábio Lago, Erick Oliveira, Patrick Santos",
+      "embedUrl": "https://vids.st/storage/uploads/video226206/VHJvcGEgZGUgRWxpdGUuMjAwNw-.LAT.mp4"
+    },
+    {
       "titulo": "Age Of Kill",
       "poster": "https://image.tmdb.org/t/p/w500/lakV5DkroRMrAKrU2GNpS42uYsh.jpg",
       "rating": "4.9",
@@ -202,7 +226,7 @@
       "descripcion": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
       "director": "John Rice",
       "reparto": "Jason Sudeikis, Josh Gad, Rachel Bloom, Emma Myers, Walker Scobell, Danny McBride, Marcello Hernández, Tim Robinson, Anna Cathcart, Maitreyi Ramakrishnan, Nikki Glaser, Psalm West",
-      "embedUrl": "https://vids.st/storage/uploads/video223130/VGhlIEFuZ3J5IEJpcmRzIE1vdmllIDMuMjAyNg-.d.VOSE.mp4"
+      "embedUrl": "https://vids.st/storage/uploads/video226971/VGhlIEFuZ3J5IEJpcmRzIE1vdmllIDMuMjAyNg-.LAT.mp4"
     },
     {
       "titulo": "Confinement",
@@ -8292,6 +8316,12 @@
               "nombre": "Amor verdadero",
               "duracion": "43 min",
               "embedUrl": "https://vids.st/storage/uploads/video223068/TkNJUyBOZXcgWW9yay4yMDI2.1x05.LAT.mp4"
+            },
+            {
+              "numero": 6,
+              "nombre": "Mi compañero",
+              "duracion": "43 min",
+              "embedUrl": "https://vids.st/storage/uploads/video227215/TkNJUyBOZXcgWW9yay4yMDI2.1x06.LAT.mp4"
             }
           ]
         }
